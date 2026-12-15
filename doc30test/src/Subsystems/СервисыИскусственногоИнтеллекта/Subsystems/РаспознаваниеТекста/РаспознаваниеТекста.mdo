@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fd73b562-940e-439b-8d87-50c271aa5b3e">
+  <name>РаспознаваниеТекста</name>
+  <synonym>
+    <key>ru</key>
+    <value>Распознавание текста</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>CommonModule.Распознавание</content>
+  <content>CommonModule.РаспознаваниеКлиентСервер</content>
+  <content>ScheduledJob.Распознавание</content>
+  <content>Constant.ГраницаОтключенияНачалаАвтораспознаванияВСервисе</content>
+  <content>Constant.ИспользоватьРаспознавание</content>
+  <content>Constant.ИспользуетсяРаспознаваниеПриПомощиCuneiForm</content>
+  <content>Constant.ИспользуетсяРаспознаваниеПриПомощиСервиса</content>
+  <content>Constant.НачалоАвтоматическогоРаспознаванияФайлов</content>
+  <content>Constant.ПрограммаРаспознавания</content>
+  <content>Constant.СотрудникДляЗаданияРаспознавания</content>
+  <content>Constant.СрокХраненияПротоколаРаботыССервисомРаспознавания</content>
+  <content>Constant.ЯзыкРаспознавания</content>
+  <content>Enum.ВариантыРежимовРаспознаванияФайлов</content>
+  <content>Enum.ЗапросыКСервисуРаспознавания</content>
+  <content>Enum.ПрограммыРаспознавания</content>
+  <content>Enum.СтатусыРаспознаванияТекста</content>
+  <content>Enum.СтратегииРаспознаванияТекста</content>
+  <content>InformationRegister.ПротоколРаботыССервисомРаспознавания</content>
+  <content>InformationRegister.РежимыРаспознаванияФайлов</content>
+  <content>InformationRegister.ФайлыНаРаспознавании</content>
+  <content>CommonPicture.РаспознаваниеДокументов72</content>
+  <content>Constant.ПорогБалансаСтраницСервисаРаспознавания</content>
+  <content>Constant.ПорогСрокаДействияТарифаСервисаРаспознавания</content>
+  <content>ScheduledJob.КонтрольСрокаДействияТарифаСервисаРаспознавания</content>
+  <content>CommonPicture.РаспознаваниеДокументов</content>
+  <content>CommonModule.РаспознаваниеПереопределяемый</content>
+  <content>CommonModule.РаспознаваниеВызовСервера</content>
+  <content>CommonModule.РаспознаваниеКлиентЛокализация</content>
+  <content>CommonModule.РаспознаваниеЛокализация</content>
+  <parentSubsystem>Subsystem.СервисыИскусственногоИнтеллекта</parentSubsystem>
+</mdclass:Subsystem>

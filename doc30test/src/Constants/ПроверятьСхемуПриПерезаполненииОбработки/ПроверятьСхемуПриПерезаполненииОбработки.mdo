@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="03b6e65f-3779-40bf-9c55-76506845e392">
+  <producedTypes>
+    <managerType typeId="bcbe7a9e-e717-47f4-b71a-95af55a20f2f" valueTypeId="d5622c91-809d-4a57-8ea1-c250ab9a9f90"/>
+    <valueManagerType typeId="4700397a-f7bd-4ede-b630-aaaaa20bb3bf" valueTypeId="a0c72941-392b-415b-a3b7-c2e901d1bd75"/>
+    <valueKeyType typeId="aa68c0e5-aa1a-4dd7-80b3-b79fe271193f" valueTypeId="cd8b33ec-c231-4684-a81b-ca8508564ce9"/>
+  </producedTypes>
+  <name>ПроверятьСхемуПриПерезаполненииОбработки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Проверять схему при перезаполнении обработки</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

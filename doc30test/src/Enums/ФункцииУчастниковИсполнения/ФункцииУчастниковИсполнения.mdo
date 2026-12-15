@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="760ff281-7750-4786-a853-76e18eb16ccf">
+  <producedTypes>
+    <refType typeId="42df241d-580c-423f-b5ec-48260d48df75" valueTypeId="772de64c-743e-4f41-ba62-81dd7db2ea8f"/>
+    <listType typeId="8f148eb0-0d96-4ab0-90f9-d5fc566b10b7" valueTypeId="182fdba8-1c9f-4fd7-9a34-ed65b13fa6a0"/>
+    <managerType typeId="b2ff0788-d1c5-4f84-8f2a-8f7d42838411" valueTypeId="969c3c8d-5df8-4677-82eb-c7fe4cd16f43"/>
+  </producedTypes>
+  <name>ФункцииУчастниковИсполнения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Функции участников исполнения</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="7fd5f080-0410-46ac-8d31-9d951547ac92">
+    <name>Исполнитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Исполнитель</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4e79da0d-449e-4bad-b405-8c4f038d018a">
+    <name>ОбрабатывающийРезолюцию</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обрабатывающий резолюцию</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="0b4be63e-989e-4c2e-b01c-81bc8cf18a9b">
+    <name>Рассматривающий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Рассматривающий</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="98a2fe6a-cb1b-4ba2-8d8c-7da0f2599032">
+    <name>ОбрабатывающийРезультат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обрабатывающий результат</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e99a3572-033f-4f60-84af-6fdcb676e3d2">
+    <name>АвтоопределениеФункцииУчастника</name>
+    <synonym>
+      <key>ru</key>
+      <value>Автоопределение</value>
+    </synonym>
+    <comment>Автоопределение функции участника (рассмотрение/исполнение)</comment>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ceb33ac2-6a5d-46fe-8e87-f73dfc3aadf1">
+  <producedTypes>
+    <refType typeId="733b9a7f-a41f-429b-91df-536988ef3653" valueTypeId="b308e8ff-d88f-4df9-b5a9-5f24be0ae28c"/>
+    <listType typeId="0c3f7be2-178d-458e-919e-8d592db261f2" valueTypeId="4e05de3b-664a-4f73-a434-24f75fa42d8d"/>
+    <managerType typeId="e05b68c2-7ff3-4382-9ed6-e479b4eb301b" valueTypeId="be0600bb-c18e-41c7-bb0f-54c47e63db1a"/>
+  </producedTypes>
+  <name>ЦветовыеСхемыРабочегоСтола</name>
+  <synonym>
+    <key>ru</key>
+    <value>Цветовые схемы рабочего стола</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="dfae8d12-0d29-4b25-a189-6cf4c5298a16">
+    <name>Цветная</name>
+    <synonym>
+      <key>ru</key>
+      <value>Цветная</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="bb2f5a32-5c72-4aed-9a73-dca4930d13a4">
+    <name>Серая</name>
+    <synonym>
+      <key>ru</key>
+      <value>Серая</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

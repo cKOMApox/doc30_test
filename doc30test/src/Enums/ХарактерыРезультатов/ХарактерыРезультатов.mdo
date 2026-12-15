@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2049b3c9-80f6-4426-92b2-507a6fc85348">
+  <producedTypes>
+    <refType typeId="1db0ae5a-e191-438c-a3c2-75228c618811" valueTypeId="47540619-e884-4b86-aeca-9e2e7fe46cae"/>
+    <listType typeId="bc5feee0-e587-4059-8d4d-ceb66de50327" valueTypeId="b89cb9a5-5086-455d-907b-586b9d065201"/>
+    <managerType typeId="ef8fb363-a0dd-4fb5-9ef3-f025cb9a9945" valueTypeId="1cba008a-1f78-4824-aca7-cc4c66764baf"/>
+  </producedTypes>
+  <name>ХарактерыРезультатов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Характеры результатов</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="54d5a33b-94ed-4d51-b5c0-757fc283cd5e">
+    <name>Нейтральный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Нейтральный</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a541ae72-5708-4aa1-8e7b-9df0bb762b99">
+    <name>Отрицательный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отрицательный</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="559b4cfa-f5e1-46e4-becc-85798e19fffc">
+    <name>Положительный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Положительный</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ec25fd85-9e31-406f-9518-cbcf7d6c9b82">
+    <name>ПоложительныйСЗамечаниями</name>
+    <synonym>
+      <key>ru</key>
+      <value>Положительный с замечаниями</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

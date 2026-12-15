@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bb28268b-7f76-434b-ac0f-83a6796abdde">
+  <name>ПрозрачныйОтступ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Прозрачный отступ</value>
+  </synonym>
+</mdclass:CommonPicture>

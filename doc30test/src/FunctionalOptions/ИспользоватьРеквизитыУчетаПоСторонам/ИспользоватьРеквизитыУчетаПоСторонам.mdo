@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a01f64ab-befd-4c3f-8815-7aaa90db582a">
+  <name>ИспользоватьРеквизитыУчетаПоСторонам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать реквизиты учета по сторонам</value>
+  </synonym>
+  <location>Catalog.ВидыДокументов.Attribute.ВестиУчетСторон</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.ДокументыПредприятия.Attribute.Контрагент</content>
+  <content>Catalog.ДокументыПредприятия.Attribute.КонтактноеЛицо</content>
+  <content>Catalog.ШаблоныДокументов.Attribute.КонтактноеЛицо</content>
+  <content>Catalog.ШаблоныДокументов.Attribute.Контрагент</content>
+  <content>Catalog.ШаблоныДокументов.TabularSection.Стороны</content>
+  <content>Catalog.ДокументыПредприятия.TabularSection.Стороны</content>
+</mdclass:FunctionalOption>

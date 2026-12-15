@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5e02aa60-0435-49f5-a83c-e2cba4dbf610">
+  <producedTypes>
+    <containerType typeId="726fdc4d-8cb4-4e9a-95bd-a5a84abac499" valueTypeId="fcfbdd83-27cb-4970-8a52-5ea80f0113f8"/>
+  </producedTypes>
+  <name>ПредметЗаданияОчередиДокументооборота</name>
+  <synonym>
+    <key>ru</key>
+    <value>Предмет задания очереди документооборота</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.Сотрудники</types>
+    <types>CatalogRef.ДействияОзнакомления</types>
+    <types>BusinessProcessRef.РешениеВопросовВыполненияЗадач</types>
+    <types>BusinessProcessRef.Исполнение</types>
+    <types>CatalogRef.СтруктураПредприятия</types>
+    <types>CatalogRef.ЗамещающиеИПомощники</types>
+    <types>CatalogRef.ДействияСогласования</types>
+    <types>CatalogRef.ДействияРегистрации</types>
+    <types>TaskRef.ЗадачаИсполнителя</types>
+    <types>BusinessProcessRef.Приглашение</types>
+    <types>CatalogRef.ДействияПодписания</types>
+    <types>CatalogRef.РабочиеГруппы</types>
+    <types>CatalogRef.Файлы</types>
+    <types>CatalogRef.ДействияУтверждения</types>
+    <types>CatalogRef.ШаблоныДвухфакторнойАутентификации</types>
+    <types>DocumentRef.Задача</types>
+    <types>String</types>
+    <types>CatalogRef.ПроектыКонтейнеры</types>
+    <types>BusinessProcessRef.Утверждение</types>
+    <types>CatalogRef.ДокументыПредприятия</types>
+    <types>CatalogRef.ДействияИсполнения</types>
+    <types>DocumentRef.ДействиеЗадачи</types>
+    <types>BusinessProcessRef.КомплексныйПроцесс</types>
+    <types>CatalogRef.ПолныеРоли</types>
+    <types>CatalogRef.Пользователи</types>
+    <types>CatalogRef.ПодразделенияКонтейнеры</types>
+    <types>BusinessProcessRef.Подписание</types>
+    <types>BusinessProcessRef.Рассмотрение</types>
+    <types>CatalogRef.ОбработкиОбъектов</types>
+    <types>BusinessProcessRef.Согласование</types>
+    <types>BusinessProcessRef.Ознакомление</types>
+    <types>BusinessProcessRef.Регистрация</types>
+    <stringQualifiers>
+      <length>36</length>
+    </stringQualifiers>
+  </type>
+</mdclass:DefinedType>

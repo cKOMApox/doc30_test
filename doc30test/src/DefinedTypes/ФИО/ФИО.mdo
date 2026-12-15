@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="97aec03b-f6e0-458f-83e5-21f33cebfb5f">
+  <producedTypes>
+    <containerType typeId="442c3e2b-9134-49b9-bbc1-379736d619a4" valueTypeId="085ee128-a97f-4226-a34e-e6dcb95aa497"/>
+  </producedTypes>
+  <name>ФИО</name>
+  <synonym>
+    <key>ru</key>
+    <value>ФИО</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>100</length>
+    </stringQualifiers>
+  </type>
+</mdclass:DefinedType>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="78545cd1-7743-4f9b-8b76-8957b8d93ec7">
+  <producedTypes>
+    <managerType typeId="0b265e6e-0cd1-491a-b54b-1c4d24097d4c" valueTypeId="337a3533-1d0d-4557-bb3b-6424be8d8d14"/>
+    <valueManagerType typeId="7205dbd5-f159-41fb-ae3d-976db832242a" valueTypeId="002131d7-d373-44ab-80b9-2959f1235cb2"/>
+    <valueKeyType typeId="addc33d5-665a-4f07-b4db-72d2d6a5542c" valueTypeId="e8203da0-af68-4def-853c-c805f3f9b44c"/>
+  </producedTypes>
+  <name>ДатаКонтроляПроблемВыполненияЗаданий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Дата контроля проблем выполнения заданий</value>
+  </synonym>
+  <type>
+    <types>Date</types>
+    <dateQualifiers/>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="afb0f65f-e4f1-4727-a3c9-847121e77818">
+  <producedTypes>
+    <selectionType typeId="1e5508d7-2f50-4bce-ad48-eb05728a03eb" valueTypeId="f9f595d4-4ea0-4e07-bbe7-e8d7c987b7bf"/>
+    <listType typeId="b00f9d24-7a19-43fc-81f3-75c9d870310f" valueTypeId="ead5d6da-7b0b-497a-850f-d9f4523f8a8a"/>
+    <managerType typeId="09129f56-27ad-4f23-a5c1-45bad976842d" valueTypeId="32b69732-7e71-4143-99a5-f2879b519bfd"/>
+    <recordSetType typeId="af6c5ae8-6aa1-4c27-8b68-63c1537754b1" valueTypeId="dcf562ec-131f-4dd8-ad10-fef993798754"/>
+    <recordKeyType typeId="049e325a-77a3-4c57-86dc-9cb25e0cac66" valueTypeId="a9353e45-3c63-4ee4-aad0-7b376053624e"/>
+    <recordType typeId="660276f8-f720-4edb-882a-f790d0dc05ae" valueTypeId="fc6f6777-40f4-41c5-ae58-9a61ef09360a"/>
+    <recordManagerType typeId="f074b767-96f5-4449-9556-cfca70dc54e5" valueTypeId="e4fb0398-e28e-4128-a40b-220ca4e026f4"/>
+  </producedTypes>
+  <name>СотрудникиВКонтейнерах</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сотрудники в контейнерах</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <defaultListForm>InformationRegister.СотрудникиВКонтейнерах.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Сотрудник в контейнере</value>
+  </recordPresentation>
+  <extendedRecordPresentation>
+    <key>ru</key>
+    <value>Сотрудник в контейнере</value>
+  </extendedRecordPresentation>
+  <dimensions uuid="6c41ab10-6821-4752-b334-a623dee9becd">
+    <name>Контейнер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контейнер</value>
+    </synonym>
+    <type>
+      <types>DefinedType.КонтейнерыСотрудников</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="8fadc25e-9055-4b5f-8a45-cecdbb73b33d">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="0a538a2b-5427-4e86-8f1d-29c8c6421619">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

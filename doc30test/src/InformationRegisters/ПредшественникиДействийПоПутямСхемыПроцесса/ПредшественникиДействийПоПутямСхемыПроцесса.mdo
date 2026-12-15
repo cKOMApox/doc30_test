@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e268c018-28e5-44cf-b01e-00485d37dbc8">
+  <producedTypes>
+    <selectionType typeId="5bf10aa3-5133-4fba-a5b9-7bd05f608429" valueTypeId="ac12f9c6-c46d-43da-91ef-d485ffe44f47"/>
+    <listType typeId="142fe0b9-31cd-443a-aca2-3390785aea5c" valueTypeId="d48ca31d-e2fb-4dc7-854f-6fe13d4ca7bb"/>
+    <managerType typeId="b2b51337-dc1f-4ca6-be10-7509e9973781" valueTypeId="a3044a5a-92ad-4fa2-88ee-8692a48264b9"/>
+    <recordSetType typeId="4816cb84-6923-4e28-85ec-1b6574ad61e6" valueTypeId="d108c6bf-aec7-41d6-9b9a-0670128331f0"/>
+    <recordKeyType typeId="992c6e8a-bae8-4d59-b9b6-a5913555b7b3" valueTypeId="ca013c42-0c24-4185-88bb-e116c116b6f7"/>
+    <recordType typeId="c08edd27-0bd4-45fd-94b8-224f605f4177" valueTypeId="13ea5889-6e3c-4d56-a57f-3ab4893ce191"/>
+    <recordManagerType typeId="943d245c-ecac-49a4-8cd8-9a28a292b3b8" valueTypeId="b173ae21-fc5e-43fd-9bcb-81d4b6e33b77"/>
+  </producedTypes>
+  <name>ПредшественникиДействийПоПутямСхемыПроцесса</name>
+  <synonym>
+    <key>ru</key>
+    <value>Предшественники действий по путям схемы процесса</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <dimensions uuid="8b04fb75-fd3c-41cb-8bca-735b12dcb48f">
+    <name>Схема</name>
+    <synonym>
+      <key>ru</key>
+      <value>Схема</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СхемыПроцессов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="7dc27677-2d52-431c-926b-7c26099708b0">
+    <name>Предшественник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Предшественник</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </dimensions>
+  <dimensions uuid="b1c0086d-f24d-4a71-abd8-1bd1b764e16d">
+    <name>Последователь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Последователь</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </dimensions>
+</mdclass:InformationRegister>

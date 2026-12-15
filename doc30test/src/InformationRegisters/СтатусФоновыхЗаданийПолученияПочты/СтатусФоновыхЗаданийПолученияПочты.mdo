@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="41de902c-c115-42a2-a4a2-fd3993aa7224">
+  <producedTypes>
+    <selectionType typeId="fee64ace-5b58-4507-84b7-2d13c0a8c888" valueTypeId="81c93197-916c-4059-ac33-5111fc7abccd"/>
+    <listType typeId="b6d2a991-d431-47e0-844f-ee586b3619a7" valueTypeId="df649b5c-e89f-4777-91cb-6e45f14704a0"/>
+    <managerType typeId="f271e5dc-fbe8-4e13-90d6-6b01929d524c" valueTypeId="7cc9163e-4a16-423f-b6df-9dba624d15a2"/>
+    <recordSetType typeId="893031ae-a799-4111-ae85-ae68f4f13eca" valueTypeId="0e1441fd-5bf0-4330-bdfa-75a83e417df2"/>
+    <recordKeyType typeId="bfcabc60-cee1-42c9-b2be-787dec465e47" valueTypeId="32672f03-2498-43a0-8334-822f44ff874d"/>
+    <recordType typeId="485f2e9e-bfa2-4338-95bd-f8e5b05adaf9" valueTypeId="3a7c207d-24cd-4b1d-b9c2-2fd912542eff"/>
+    <recordManagerType typeId="570d4bb5-ec5a-4ddc-98f7-656bca47c48b" valueTypeId="999d24a4-fd6f-45cc-805b-cd812a6dd914"/>
+  </producedTypes>
+  <name>СтатусФоновыхЗаданийПолученияПочты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статус фоновых заданий получения почты</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="b91035ef-01ce-4883-8c1e-81b75658500e">
+    <name>ДатаНачала</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата начала</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="8d6b846b-50e6-45d2-b471-edd2ee85298f">
+    <name>ДатаПоследнейАктивности</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата последней активности</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </resources>
+  <resources uuid="39bb402d-aa4b-446f-977d-5b8f897bcfb0">
+    <name>ТекущаяОбрабатываемаяУчетнаяЗапись</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текущая обрабатываемая учетная запись</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УчетныеЗаписиЭлектроннойПочты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="b847c0dc-d677-4647-8dee-12b862389ede">
+    <name>Поток</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поток</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

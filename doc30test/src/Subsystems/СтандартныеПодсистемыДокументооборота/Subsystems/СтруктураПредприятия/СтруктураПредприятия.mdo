@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="81c072f7-0673-4400-8baa-f2c308ea649d">
+  <name>СтруктураПредприятия</name>
+  <synonym>
+    <key>ru</key>
+    <value>Структура предприятия</value>
+  </synonym>
+  <content>Catalog.СтруктураПредприятия</content>
+  <content>CommonCommand.СотрудникиИПодразделения</content>
+  <content>CommonForm.СотрудникиИПодразделения</content>
+  <content>StyleItem.ПодразделениеБезРуководителя</content>
+  <content>Catalog.ВидыПодразделений</content>
+  <content>Catalog.ПодразделенияКонтейнеры</content>
+  <content>InformationRegister.ПодчиненностьПодразделений</content>
+  <content>Enum.СпособВключенияСотрудниковПодразделения</content>
+  <content>CommonModule.СтруктураПредприятия</content>
+  <content>CommonModule.СтруктураПредприятияВызовСервера</content>
+  <content>InformationRegister.ПодразделенияОрганизаций</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

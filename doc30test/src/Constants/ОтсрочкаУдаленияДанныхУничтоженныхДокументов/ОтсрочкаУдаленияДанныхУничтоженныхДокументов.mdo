@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="90eb9ee0-f4d0-4f4a-91f5-8339e30c96a8">
+  <producedTypes>
+    <managerType typeId="2faff6cd-4291-43a9-97fc-110edf2fb8d2" valueTypeId="150679ef-8b51-485d-80e9-c8bc5842059c"/>
+    <valueManagerType typeId="7193eea9-6dad-43f7-ae3c-46db5c6fbd8a" valueTypeId="4f64e4e8-2b19-4cbd-a59f-2ed621637a9c"/>
+    <valueKeyType typeId="95c76550-3838-4023-ba78-1f461a0688cd" valueTypeId="192d577b-0e75-4dfd-9793-a2c6430a627a"/>
+  </producedTypes>
+  <name>ОтсрочкаУдаленияДанныхУничтоженныхДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отсрочка удаления данных уничтоженных или переданных в 1С:Архив документов</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>10</precision>
+    </numberQualifiers>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

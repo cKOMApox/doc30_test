@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="02c2d30a-2f4e-4eeb-ab81-88ba393a6e7c">
+  <producedTypes>
+    <selectionType typeId="2914cac8-ec31-4b63-b6cc-63221978f1a3" valueTypeId="5b9aae72-5e62-4a5b-bcfa-73ee7a73385a"/>
+    <listType typeId="dbde24da-fb50-4d27-8c6b-f223b1527bdb" valueTypeId="52b1ec50-d9d7-4b28-a6fe-e31325baf4b6"/>
+    <managerType typeId="6c5afc17-8480-475f-afc3-e3b5868bc6d2" valueTypeId="021eebf8-bc3f-4011-b1f1-4f3ec57b814c"/>
+    <recordSetType typeId="a2bb471d-4668-4278-8cac-6be5544f976e" valueTypeId="2d1edc10-d750-4f61-a0f2-cd40acfb66fc"/>
+    <recordKeyType typeId="844e6b7a-e5f0-4cae-a73a-aa58ca657b1b" valueTypeId="4d127b2c-a972-4c6a-b6d9-d4eca0db42bb"/>
+    <recordType typeId="07cf6f3d-d8fe-4221-bb67-6bb2ec5ae47c" valueTypeId="85866d72-782b-400e-a52f-894128a2e298"/>
+    <recordManagerType typeId="9f91ced7-40d6-40fc-b43c-8ce5572bcf0a" valueTypeId="3c4d0c23-3fe3-488e-b552-dcb1842c2664"/>
+  </producedTypes>
+  <name>ПроцессыДействий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Процессы действий</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="5303cf82-3e8d-4d83-8712-fca7994b227a">
+    <name>Действие</name>
+    <synonym>
+      <key>ru</key>
+      <value>Действие</value>
+    </synonym>
+    <type>
+      <types>DefinedType.Действия</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </resources>
+  <attributes uuid="7816a1cb-9252-4230-b171-0d0ab21256f1">
+    <name>ИдентификаторПункта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор пункта</value>
+    </synonym>
+    <type>
+      <types>UUID</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="cc128bde-b36e-480e-a065-da1e9049bdb2">
+    <name>Процесс</name>
+    <synonym>
+      <key>ru</key>
+      <value>Процесс</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ПроцессДействия</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

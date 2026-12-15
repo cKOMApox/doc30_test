@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ad17e7bf-1d6b-4177-bacc-ab283aa66906">
+  <name>СканПоворотВлево</name>
+  <synonym>
+    <key>ru</key>
+    <value>Скан поворот влево</value>
+  </synonym>
+</mdclass:CommonPicture>

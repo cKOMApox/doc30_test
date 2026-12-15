@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="70f70a72-5496-4ef0-b7b0-3ecce3c79253">
+  <name>ИспользоватьДвухфакторнуюАутентификацию</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать двухфакторную аутентификацию</value>
+  </synonym>
+  <location>Constant.ИспользоватьДвухфакторнуюАутентификацию</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.ШаблоныДвухфакторнойАутентификации</content>
+</mdclass:FunctionalOption>

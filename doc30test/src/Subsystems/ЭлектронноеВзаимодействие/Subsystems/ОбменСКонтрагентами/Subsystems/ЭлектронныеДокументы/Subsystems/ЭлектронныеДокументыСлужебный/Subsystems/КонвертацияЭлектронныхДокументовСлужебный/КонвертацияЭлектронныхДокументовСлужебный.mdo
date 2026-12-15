@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="94ff195f-2056-48c1-87a2-64ec138d2cd3">
+  <name>КонвертацияЭлектронныхДокументовСлужебный</name>
+  <synonym>
+    <key>ru</key>
+    <value>Конвертация электронных документов служебный</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>CommonModule.КонвертацияЭДОПовтИсп</content>
+  <content>CommonModule.КонвертацияЭДО</content>
+  <parentSubsystem>Subsystem.ЭлектронноеВзаимодействие.Subsystem.ОбменСКонтрагентами.Subsystem.ЭлектронныеДокументы.Subsystem.ЭлектронныеДокументыСлужебный</parentSubsystem>
+</mdclass:Subsystem>

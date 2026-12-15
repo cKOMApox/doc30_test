@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c2fdc4c7-432f-4d1e-85a6-c08eee93ca40">
+  <producedTypes>
+    <refType typeId="4bbdda8e-fd5f-4b47-961f-bde46dfc4437" valueTypeId="0af2bac6-a45b-4e58-be89-19a155dbeef6"/>
+    <listType typeId="2d464405-ff65-4987-ae72-e335b6f514b7" valueTypeId="12e59a7f-ee30-4d12-91ed-a505b380767e"/>
+    <managerType typeId="67089a5e-2d92-471e-8a9e-3bb0a6cfd34c" valueTypeId="94563962-580c-4f16-85f3-59016027c72e"/>
+  </producedTypes>
+  <name>РезультатыРассмотрения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Результаты рассмотрения</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="5bc09b2e-2692-4d76-b1cf-caebe6594a9b">
+    <name>Рассмотрено</name>
+    <synonym>
+      <key>ru</key>
+      <value>Рассмотрено</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4879caa4-5977-4b7d-93b1-cdabb2214c21">
+    <name>Отказ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отказ</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

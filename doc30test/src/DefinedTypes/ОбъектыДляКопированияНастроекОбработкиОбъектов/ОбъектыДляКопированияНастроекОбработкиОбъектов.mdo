@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1bf16981-78fa-4c99-a51c-7bfe30b46bcc">
+  <producedTypes>
+    <containerType typeId="27e9179a-db1a-4f23-8818-c76d5654fa51" valueTypeId="42b43637-4f75-4dca-9855-778d1550278e"/>
+  </producedTypes>
+  <name>ОбъектыДляКопированияНастроекОбработкиОбъектов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Объекты для копирования настроек обработки объектов</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.НастройкиДействийПодписания</types>
+    <types>CatalogRef.НастройкиДействийСогласования</types>
+    <types>CatalogRef.НастройкиДействийОзнакомления</types>
+    <types>CatalogRef.ПравилаОбработки</types>
+    <types>CatalogRef.ПравилаЭскалации</types>
+    <types>CatalogRef.ПараметрыСхемДляОбработокОбъектов</types>
+    <types>CatalogRef.НастройкиДействийИсполнения</types>
+    <types>CatalogRef.СхемыПроцессов</types>
+    <types>CatalogRef.НастройкиДействийУтверждения</types>
+    <types>CatalogRef.НастройкиОбработкиВидовОбъектов</types>
+    <types>CatalogRef.НастройкиДействийРегистрации</types>
+  </type>
+</mdclass:DefinedType>

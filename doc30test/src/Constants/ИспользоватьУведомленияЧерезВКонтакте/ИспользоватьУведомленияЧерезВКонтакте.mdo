@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0e582d0d-10a0-4460-b354-4ffd44e19497">
+  <producedTypes>
+    <managerType typeId="cbadfb0c-c23f-4ae7-85ee-3b6aaf216858" valueTypeId="b83c3863-4f53-43ad-a17e-e3dbdec50933"/>
+    <valueManagerType typeId="ec8bcf1f-6b30-4587-893a-c8999c1dbe1b" valueTypeId="7b1e4ed9-45fb-4112-abef-515c920048de"/>
+    <valueKeyType typeId="0d872103-3c65-4e99-a67c-4e45d26e5d2c" valueTypeId="e650bd78-cca5-4d65-ab04-620e8ad8ad1c"/>
+  </producedTypes>
+  <name>ИспользоватьУведомленияЧерезВКонтакте</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать уведомления ВКонтакте</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

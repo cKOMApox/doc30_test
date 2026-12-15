@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="028a0373-0baf-455f-bc7d-0ed8738a57b1">
+  <name>ОбменЭДОДокументооборотПереопределяемый</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обмен ЭДО-Документооборот переопределяемый</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

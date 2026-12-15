@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0487eddd-7acc-4068-91c4-07bdc593377a">
+  <producedTypes>
+    <selectionType typeId="b802d866-6b7b-4d08-a8de-e4c2fdff2cf9" valueTypeId="27428551-4cb2-4112-95e6-75957b42a758"/>
+    <listType typeId="ae328b03-0411-48f0-bcfb-5404bd403107" valueTypeId="5183613b-1add-420e-8079-f0f906ce2bd8"/>
+    <managerType typeId="1f406d8a-38e2-47fa-93f6-04ca3d2bc5b9" valueTypeId="bad2e0f8-372a-4886-99ae-09f4b6c54781"/>
+    <recordSetType typeId="ee8eb213-193e-4cb2-9b23-e03f5e946545" valueTypeId="fa15fd16-0cee-4123-a30d-700f2a84b70e"/>
+    <recordKeyType typeId="d9f314f0-9a20-4047-b10f-c190783f0fdf" valueTypeId="742537c8-d817-43ab-86c2-d0d5ed828a36"/>
+    <recordType typeId="53278651-a8c8-46a9-bc70-6c730195975d" valueTypeId="60e66ff2-29ee-4c36-af2c-872a4be36dee"/>
+    <recordManagerType typeId="df5e1166-6246-4c34-8f85-e9557269a942" valueTypeId="a1846d05-3e46-4679-9878-2ddbce61c205"/>
+  </producedTypes>
+  <name>МаксимальныеНомераПравок</name>
+  <synonym>
+    <key>ru</key>
+    <value>Максимальные номера правок</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="c762f3be-fc96-4dc2-b647-c7428da23277">
+    <name>МаксимальныйНомер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Максимальный номер</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="d5cc984e-3789-4cfd-86a8-bfe0947a0549">
+    <name>Файл</name>
+    <synonym>
+      <key>ru</key>
+      <value>Файл</value>
+    </synonym>
+    <comment>HTML файл</comment>
+    <type>
+      <types>CatalogRef.Файлы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c6901b34-a7fd-43a9-ae3c-53db9a69c083">
+  <producedTypes>
+    <managerType typeId="d4a2ed83-cd01-4ebb-854b-15d4dc9096fa" valueTypeId="d5f0e5d1-2f1c-422d-b7f3-cab9c88e80b8"/>
+    <valueManagerType typeId="2f34f920-b78c-42dc-95b4-063b7acce63a" valueTypeId="1b3ee104-963a-4324-94c9-c076a6210041"/>
+    <valueKeyType typeId="ab41197f-654c-4b3d-825d-347e6d172c79" valueTypeId="571dde51-ddec-4df1-9e67-4c82bcf18cc5"/>
+  </producedTypes>
+  <name>РазмерПорцииОбработкиМЭДО</name>
+  <synonym>
+    <key>ru</key>
+    <value>Размер порции обработки МЭДО</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>4</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <toolTip>
+    <key>ru</key>
+    <value>Количество сообщений, принимаемых/отправляемых по расписанию за один раз. 
+Если задание отправки/приема выполняется редко, то имеет смысл размер порции увеличить и наоборот.</value>
+  </toolTip>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

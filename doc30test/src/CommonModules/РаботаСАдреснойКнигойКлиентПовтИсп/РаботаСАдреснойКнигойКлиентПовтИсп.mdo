@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b644e873-8683-4600-b8b2-506817667cdc">
+  <name>РаботаСАдреснойКнигойКлиентПовтИсп</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работа с адресной книгой (клиент повт. исп.)</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+  <returnValuesReuse>DuringSession</returnValuesReuse>
+</mdclass:CommonModule>

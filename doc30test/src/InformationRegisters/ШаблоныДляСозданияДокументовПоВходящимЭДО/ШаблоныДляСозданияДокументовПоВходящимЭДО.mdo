@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1d212efb-cdab-4533-af25-caa81b028d43">
+  <producedTypes>
+    <selectionType typeId="7a2a2f91-88ed-416f-ba60-0c4f541ec9bf" valueTypeId="7fcae905-32b7-44e4-8359-7e8a9a833a10"/>
+    <listType typeId="7393a254-267d-4919-b856-6dfc63a7a1f8" valueTypeId="bf96797b-5534-41ef-bec0-370e76d2b94f"/>
+    <managerType typeId="2941228a-05f9-4df1-8264-a376a82a57dc" valueTypeId="1b59c5e4-30ef-461c-80cd-66b503486644"/>
+    <recordSetType typeId="3aa8ef78-5345-43f4-9413-c556d69e2bfc" valueTypeId="c312336c-7fd8-4bbd-9637-b2f3eb6992b3"/>
+    <recordKeyType typeId="b9124813-54e1-48c1-96b5-af9e58a6ee91" valueTypeId="4aff2f67-10a5-4077-87e0-159295be54bd"/>
+    <recordType typeId="50369efe-68fa-48ee-b7f1-bee324c7c4df" valueTypeId="8dc5c213-cd09-436a-bcfc-124cf7afbd33"/>
+    <recordManagerType typeId="96a4f195-ed4f-4cee-a31d-b35b29233f5d" valueTypeId="1d2bec63-f3c7-48fc-a5be-b823e08d661d"/>
+  </producedTypes>
+  <name>ШаблоныДляСозданияДокументовПоВходящимЭДО</name>
+  <synonym>
+    <key>ru</key>
+    <value>Шаблоны для создания документов по входящим документам ЭДО</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <dimensions uuid="5dc7156d-43cc-4098-9c39-5de2946424f9">
+    <name>Получатель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Получатель</value>
+    </synonym>
+    <type>
+      <types>DefinedType.Организация</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="91d97fac-21cd-4968-b667-40ff9ef58230">
+    <name>Отправитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отправитель</value>
+    </synonym>
+    <type>
+      <types>DefinedType.УчастникЭДО</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </dimensions>
+  <dimensions uuid="95d88031-0692-409a-9e4c-3a2ad5d73ec5">
+    <name>ИдентификаторОтправителя</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор отправителя</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>70</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </dimensions>
+  <dimensions uuid="97fdc3bb-8017-4681-a087-053b0aae9600">
+    <name>ИдентификаторПолучателя</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор получателя</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>70</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </dimensions>
+  <dimensions uuid="4bf50825-230c-48b3-a390-bc3126f48103">
+    <name>ВидЭДО</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид ЭДО</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВидыДокументовЭДО</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </dimensions>
+  <dimensions uuid="b8487e4f-d83b-48d8-a646-f477d9bc2558">
+    <name>Шаблон</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаблон</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ШаблоныДокументов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </dimensions>
+  <dimensions uuid="e46c3611-dee7-488c-b9ad-bae5b36e9572">
+    <name>Тематика</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тематика</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ТематикиДокументов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </dimensions>
+  <forms uuid="cd3ffe9d-c338-48a9-b7ec-dbc87228c596">
+    <name>ВыборШаблоновДляСозданияДокументовПоВходящимЭДО</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выбор шаблонов для создания документов по входящим ЭДО</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

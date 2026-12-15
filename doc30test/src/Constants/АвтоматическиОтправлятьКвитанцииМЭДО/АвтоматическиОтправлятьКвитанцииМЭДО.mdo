@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7d7acf61-6edc-4456-9463-0ef8fc0cb7a6">
+  <producedTypes>
+    <managerType typeId="ebfb0727-f862-49e5-a65b-47e3ae9cc91f" valueTypeId="7ff969a6-a8cc-412b-9602-ba21abdba233"/>
+    <valueManagerType typeId="5daba7f2-483a-46a8-985a-fc05e543f31f" valueTypeId="2a53ee18-2127-446c-aeeb-84390c85c622"/>
+    <valueKeyType typeId="74bd6186-5f31-4fc5-ab27-232787a484db" valueTypeId="1e1d8801-1c6f-44ba-9b95-1e3741ff9254"/>
+  </producedTypes>
+  <name>АвтоматическиОтправлятьКвитанцииМЭДО</name>
+  <synonym>
+    <key>ru</key>
+    <value>Автоматически отправлять квитанции МЭДО</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <toolTip>
+    <key>ru</key>
+    <value>Квитанции отправляются сами, пользователь не отмечает ее готовность к отправке для дополнительного контроля вручную.</value>
+  </toolTip>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

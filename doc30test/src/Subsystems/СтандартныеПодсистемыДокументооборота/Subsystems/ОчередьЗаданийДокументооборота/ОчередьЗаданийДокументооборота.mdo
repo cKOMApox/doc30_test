@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4f50855d-767a-4cc2-be05-97b5093f5eb4">
+  <name>ОчередьЗаданийДокументооборота</name>
+  <synonym>
+    <key>ru</key>
+    <value>Очередь заданий документооборота</value>
+  </synonym>
+  <content>Constant.ИспользоватьЗадания</content>
+  <content>FunctionalOption.ИспользоватьЗадания</content>
+  <content>Catalog.ОчередьЗаданийДокументооборота</content>
+  <content>Enum.ТипыЗаданий</content>
+  <content>Enum.СтатусыЗаданий</content>
+  <content>InformationRegister.ПротоколВыполненияЗаданий</content>
+  <content>Constant.ЧислоПотоковВыполненияЗаданийНаСервере</content>
+  <content>Constant.ЧислоПотоковВыполненияДолгихЗаданийНаСервере</content>
+  <content>Constant.ПериодКонтроляПроблемВыполненияЗаданий</content>
+  <content>Constant.ДатаКонтроляПроблемВыполненияЗаданий</content>
+  <content>Constant.ПредельноеОжиданиеВыполненияЗадания</content>
+  <content>Constant.ПредельноеОжиданиеВыполненияДолгогоЗадания</content>
+  <content>Constant.СрокХраненияЗавершенныхЗаданий</content>
+  <content>Constant.ХранитьЗавершенныеЗадания</content>
+  <content>DataProcessor.ВыполнениеЗаданийНаКлиенте</content>
+  <content>Role.ВыполнениеЗаданийНаКлиенте</content>
+  <content>Constant.ВыполнятьЗаданияНаКлиенте</content>
+  <content>Constant.ПоследняяАктивностьОбработчикаЗаданийНаКлиенте</content>
+  <content>Constant.ИнтервалВыполненияЗаданийНаКлиенте</content>
+  <content>Constant.РазмерПорцииЗаданийДляВыполненияНаКлиенте</content>
+  <content>ScheduledJob.ДиспетчерОбработкиОчередиЗаданий</content>
+  <content>CommonModule.ДиспетчерОбработкиОчередиЗаданийВызовСервера</content>
+  <content>CommonModule.ДиспетчерОбработкиОчередиЗаданийПолныеПрава</content>
+  <content>CommonModule.ОбработкаОчередиЗаданийВызовСервера</content>
+  <content>CommonModule.ОбработкаОчередиЗаданийКлиент</content>
+  <content>CommonModule.ОбработкаОчередиЗаданийКлиентПовтИсп</content>
+  <content>CommonModule.ОбработкаОчередиЗаданийСервер</content>
+  <content>CommonModule.ДиспетчерОбработкиОчередиЗаданийКлиент</content>
+  <content>CommonModule.ОбработкаОчередиЗаданийКлиентСервер</content>
+  <content>Constant.ДатаСбросаПопытокОбработкиОчередиЗаданий</content>
+  <content>CommonPicture.КоллекцияОчередьЗаданий</content>
+  <content>CommonModule.ДиспетчерОбработкиОчередиЗаданийПереопределяемый</content>
+  <content>DefinedType.ПредметЗаданияОчередиДокументооборота</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

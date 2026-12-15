@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cdca100d-4599-4b71-b6b0-185facb87cb2">
+  <producedTypes>
+    <selectionType typeId="3a5f7d5a-66f8-4fd3-90f7-1ed7aa0c13f1" valueTypeId="d9833ccb-0c79-476e-ae0c-5d3ee3610ea9"/>
+    <listType typeId="9eff0fdd-3757-4d7c-a35b-a73311e0d868" valueTypeId="8c637188-49fb-46f0-97e8-c7e62f5d8b25"/>
+    <managerType typeId="d5263b8c-06df-43a5-8241-388a0dc6836f" valueTypeId="4aacdf3c-e87b-4c79-9f56-67058b2449a5"/>
+    <recordSetType typeId="ea166801-3894-4d9f-a3df-f527510add67" valueTypeId="95657816-b290-4a1a-a59a-c6cc4900eec8"/>
+    <recordKeyType typeId="d99795ca-4374-45f4-93bc-2792f912ca10" valueTypeId="d0b2e86f-843f-4421-a617-110e4660a07b"/>
+    <recordType typeId="30b22ea5-1b26-4d9d-837b-9e4ed992b1f0" valueTypeId="c81a4518-617d-4940-acee-49d9b009fdb6"/>
+    <recordManagerType typeId="b107a512-4cc8-4694-9ee1-c4c3d62f8b15" valueTypeId="f5830027-0801-4870-9a16-e8412886071d"/>
+  </producedTypes>
+  <name>ОсновныеКонтактныеЛицаКонтрагентов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Основные контактные лица контрагентов</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="727971a0-9547-495c-a7cd-ab53b538e0ba">
+    <name>КонтактноеЛицо</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контактное лицо</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.КонтактныеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </resources>
+  <dimensions uuid="d91d654b-e539-485b-93da-4214f90a65df">
+    <name>Контрагент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контрагент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Контрагенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

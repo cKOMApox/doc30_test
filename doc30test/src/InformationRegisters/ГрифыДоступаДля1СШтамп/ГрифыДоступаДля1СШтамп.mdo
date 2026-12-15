@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4a33a130-5184-4ee3-9f2d-3fbd4aba3b4c">
+  <producedTypes>
+    <selectionType typeId="e99b6ba9-c3a9-4162-8a8c-10d0a2386054" valueTypeId="802370e6-cc08-4065-addd-d4f3e5a56fb1"/>
+    <listType typeId="9f248cde-5b2d-493d-a66a-2a957e383c32" valueTypeId="917c1dfe-cdba-4869-b88a-779632ab4b6a"/>
+    <managerType typeId="7292d5ea-349b-482b-9e0b-25dd520b541c" valueTypeId="71f18455-2950-4e98-bdce-806ab303bbac"/>
+    <recordSetType typeId="764210ab-47b1-4022-97ab-2637694f5074" valueTypeId="42c9d2a8-5901-457f-8577-f1c06411f99c"/>
+    <recordKeyType typeId="5b5ee61c-5460-4c99-b79a-96faacdb0ca6" valueTypeId="6ac070f3-0652-4088-8ed3-3f804110ce0b"/>
+    <recordType typeId="dab7cedd-c13f-46d1-a466-a0c1e34a069d" valueTypeId="3330cec2-a4b9-4361-aea4-a8a70501e4fb"/>
+    <recordManagerType typeId="73b4216f-43da-46be-9c97-83698bbfd3b2" valueTypeId="665d78bd-7e24-419a-bd6d-7a08909d1bd2"/>
+  </producedTypes>
+  <name>ГрифыДоступаДля1СШтамп</name>
+  <synonym>
+    <key>ru</key>
+    <value>Грифы доступа передаваемые в 1С Штамп</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <dimensions uuid="9d3598b6-e282-4105-9b1b-ddeec3eaf8f0">
+    <name>ГрифДоступа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Гриф доступа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ГрифыДоступа</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

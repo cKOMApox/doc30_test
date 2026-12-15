@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2c095639-2484-49b1-93ad-4ae8daf8c080">
+  <producedTypes>
+    <containerType typeId="01867f76-0c4c-4340-89fb-4b28d9a21f24" valueTypeId="ad312801-f125-4aa1-9ceb-18dd02715d1e"/>
+  </producedTypes>
+  <name>КонтейнерыСотрудников</name>
+  <synonym>
+    <key>ru</key>
+    <value>Контейнеры сотрудников</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.Сотрудники</types>
+    <types>CatalogRef.СтруктураПредприятия</types>
+    <types>CatalogRef.РабочиеГруппы</types>
+    <types>CatalogRef.ПроектыКонтейнеры</types>
+    <types>CatalogRef.ПолныеРоли</types>
+    <types>CatalogRef.Пользователи</types>
+    <types>CatalogRef.ПодразделенияКонтейнеры</types>
+  </type>
+</mdclass:DefinedType>

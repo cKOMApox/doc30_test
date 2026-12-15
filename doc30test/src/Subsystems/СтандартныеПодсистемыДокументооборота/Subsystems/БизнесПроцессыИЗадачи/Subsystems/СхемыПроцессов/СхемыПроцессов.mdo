@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4585e3e6-90dd-4c28-8962-ea33da4f213b">
+  <name>СхемыПроцессов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Схемы процессов</value>
+  </synonym>
+  <content>Catalog.СхемыПроцессов</content>
+  <content>Enum.ТипыЭлементовСхемПроцессов</content>
+  <content>CommonModule.СхемыПроцессовСервер</content>
+  <content>CommonModule.СхемыПроцессовКлиентСервер</content>
+  <content>CommonModule.СхемыПроцессовКлиент</content>
+  <content>CommonForm.УточнениеТипаДляЭлементаОбработкаГрафическойСхемы</content>
+  <content>CommonModule.СхемыПроцессовКлиентПовтИсп</content>
+  <content>CommonModule.СхемыПроцессовВызовСервера</content>
+  <content>CommonPicture.ЭлементОбработкаСхемыПроцесса</content>
+  <content>InformationRegister.РезультатыВыполненияУсловийСхемПроцессов</content>
+  <content>CommonForm.МК_КарточкаСхемыОбработки</content>
+  <content>CommonModule.СхемыПроцессовКлиентСерверЛокализация</content>
+  <content>InformationRegister.ДанныеСхемыПроцесса</content>
+  <content>InformationRegister.ПредшественникиДействийПоПутямСхемыПроцесса</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота.Subsystem.БизнесПроцессыИЗадачи</parentSubsystem>
+</mdclass:Subsystem>

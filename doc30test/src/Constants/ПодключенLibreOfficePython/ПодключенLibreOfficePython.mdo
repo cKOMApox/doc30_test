@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="40fed8da-c668-4360-aa10-0a27575a8802">
+  <producedTypes>
+    <managerType typeId="8d275e9f-be1c-43fc-85d8-ddea4cd0d1d7" valueTypeId="e2717152-a8d4-4d2b-a005-799fb473069c"/>
+    <valueManagerType typeId="0239749a-e327-4228-8715-ec988b17a109" valueTypeId="d4e2ae99-0a7e-4b39-9285-3a5011abcd2a"/>
+    <valueKeyType typeId="6b4eb638-210b-4d88-b526-148970855375" valueTypeId="8cc35c49-800f-4163-831e-d22de50ee7e4"/>
+  </producedTypes>
+  <name>ПодключенLibreOfficePython</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подключен libre office python</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="168b0694-cd93-478a-86b5-56772c8b9812">
+  <producedTypes>
+    <selectionType typeId="06e75104-a1d3-4e06-9117-14cfc3acdf2f" valueTypeId="cef2b142-7391-43b8-9cc0-1a9fcddf69a5"/>
+    <listType typeId="c8af2228-869a-459d-a359-114782707ebe" valueTypeId="0cd60b7e-4369-4936-b5db-4e1592db2a3a"/>
+    <managerType typeId="6485a295-be08-427f-8d25-3a8c1e33b235" valueTypeId="8787e3ad-8722-4e86-8fc6-a09979b9d166"/>
+    <recordSetType typeId="779d0014-c717-4a21-8746-fc084aa2d5a7" valueTypeId="b1d93a76-1cec-4a1f-b8e0-68cb6d589eec"/>
+    <recordKeyType typeId="f023ca77-791d-41e8-b4ae-85aed6b6b417" valueTypeId="76d9c4ca-c77e-42c8-bf29-cb22cee8309a"/>
+    <recordType typeId="c5405008-027d-449e-b185-1d2baef86d2e" valueTypeId="10a85b3c-3931-4f71-b658-0d041f3ef062"/>
+    <recordManagerType typeId="a1c98446-5ef6-4211-bf55-ce25b42b292a" valueTypeId="1e4dafbe-211a-4c1f-9c79-46ba507391eb"/>
+  </producedTypes>
+  <name>Сервис1СShareКэшФайловОтправки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сервис &quot;1С:Share&quot; Кэш файлов отправки</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <dimensions uuid="b28fcd0b-ccca-41f1-a313-97025ba23cef">
+    <name>ДокументОтправки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ отправки</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ДокументыПредприятия</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="3028f50d-379b-436a-8832-1ef257bbdaad">
+    <name>Файл</name>
+    <synonym>
+      <key>ru</key>
+      <value>Файл</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Файлы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

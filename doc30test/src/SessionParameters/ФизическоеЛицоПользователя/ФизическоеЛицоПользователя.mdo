@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:SessionParameter xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a84741a4-32db-498d-9399-9e4f7d7869e4">
+  <name>ФизическоеЛицоПользователя</name>
+  <synonym>
+    <key>ru</key>
+    <value>Физическое лицо пользователя</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.ФизическиеЛица</types>
+  </type>
+</mdclass:SessionParameter>

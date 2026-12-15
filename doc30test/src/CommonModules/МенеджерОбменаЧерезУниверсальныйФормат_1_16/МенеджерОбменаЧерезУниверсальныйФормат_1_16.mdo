@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c157a226-a81b-4092-9bde-0243888673e5">
+  <name>МенеджерОбменаЧерезУниверсальныйФормат_1_16</name>
+  <synonym>
+    <key>ru</key>
+    <value>Менеджер обмена через универсальный формат 1.16</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

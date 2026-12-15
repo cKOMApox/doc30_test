@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="87ae7422-d6a8-4a41-873c-91744f5321e2">
+  <name>МК_ФильтрНеПрочтенные</name>
+  <synonym>
+    <key>ru</key>
+    <value>М к фильтр не прочтенные</value>
+  </synonym>
+</mdclass:CommonPicture>

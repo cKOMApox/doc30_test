@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2eaea927-6387-4262-b986-fa4b02a518aa">
+  <name>Сервис1СShareФайлыДляЗагрузки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сервис &quot;1С: Share&quot; файлы для загрузки</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+  <explanation>
+    <key>ru</key>
+    <value>Показывает список файлов с возможностью просмотра перед загрузкой в базу</value>
+  </explanation>
+</mdclass:CommonForm>

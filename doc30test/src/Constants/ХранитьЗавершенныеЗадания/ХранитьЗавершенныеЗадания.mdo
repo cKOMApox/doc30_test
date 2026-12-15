@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f1112c77-9027-4b79-9358-7b606506738d">
+  <producedTypes>
+    <managerType typeId="787386ac-826e-4ccd-81fe-f98cc40126ae" valueTypeId="2a7b6317-0cbf-4158-a9ef-e3d1a2442077"/>
+    <valueManagerType typeId="0fc531a1-064d-46d3-a94c-f0f2d44a7167" valueTypeId="eaff492c-31f4-42ae-9803-a733ae703416"/>
+    <valueKeyType typeId="6c751aae-1daa-4770-ba93-aaa788bf1e4c" valueTypeId="d5557ebe-99ac-4ce0-8eda-35f2bae23371"/>
+  </producedTypes>
+  <name>ХранитьЗавершенныеЗадания</name>
+  <synonym>
+    <key>ru</key>
+    <value>Хранить завершенные задания</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:StyleItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c9b9c052-5314-43ed-9108-c7b49bd7bdf6">
+  <name>ШрифтЖизненногоЦиклаОсновной</name>
+  <synonym>
+    <key>ru</key>
+    <value>Шрифт жизненного цикла основной</value>
+  </synonym>
+  <type>Font</type>
+  <value xsi:type="core:FontValue">
+    <value xsi:type="core:FontRef">
+      <font>Style.NormalTextFont</font>
+    </value>
+  </value>
+</mdclass:StyleItem>

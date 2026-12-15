@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1d8feffa-ec36-4aa7-bcf9-23c71122a610">
+  <producedTypes>
+    <objectType typeId="88202233-977b-4eeb-a7f2-1b006993f378" valueTypeId="39b23290-347c-4312-924f-2d1b0898bcfc"/>
+    <managerType typeId="c92aed16-770f-4350-80c5-5bc816f6593b" valueTypeId="f2c99a31-fb99-4b6e-83d5-ff23fe6e236d"/>
+  </producedTypes>
+  <name>ОзнакомлениеСОбъектом</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ход ознакомления</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.ОзнакомлениеСОбъектом.Form.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.ОзнакомлениеСОбъектом.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <defaultSettingsForm>Report.ОзнакомлениеСОбъектом.Form.ФормаНастроек</defaultSettingsForm>
+  <variantsStorage>SettingsStorage.ХранилищеВариантовОтчетов</variantsStorage>
+  <forms uuid="29171f61-9cd8-4f6f-8590-81dac8a00325">
+    <name>ФормаНастроек</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма настроек</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="3e1aed50-cc5d-4e6a-bd5d-8909bb145503">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="52dd36b9-d782-4e0a-ae46-48c036fc4e45">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

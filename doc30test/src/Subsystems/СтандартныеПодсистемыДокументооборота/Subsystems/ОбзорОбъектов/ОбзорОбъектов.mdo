@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b38885e7-cc16-424a-a1a4-17ba18ba0eec">
+  <name>ОбзорОбъектов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обзор объектов</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>CommonModule.ОбзорОбъектовКлиент</content>
+  <content>CommonModule.ОбзорОбъектов</content>
+  <content>CommonModule.ОбзорОбъектовКлиентСервер</content>
+  <content>CommonModule.ОбзорОбъектовВызовСервера</content>
+  <content>CommonModule.ОбзорОбъектовЛокализация</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

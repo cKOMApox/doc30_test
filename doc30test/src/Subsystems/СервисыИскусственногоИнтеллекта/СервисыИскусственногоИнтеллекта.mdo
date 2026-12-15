@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ea654ecd-9d5d-4c02-9f33-b3d75a5ecac3">
+  <name>СервисыИскусственногоИнтеллекта</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сервисы искусственного интеллекта</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>CommonForm.НастройкиЗаполненияКарточекДокументов</content>
+  <content>CommonCommand.ИмпортФайлов</content>
+  <subsystems>РаспознаваниеДокументов</subsystems>
+  <subsystems>РаспознаваниеТекста</subsystems>
+  <subsystems>Таймлист</subsystems>
+</mdclass:Subsystem>

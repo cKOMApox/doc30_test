@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1ca759a4-cfe4-44c8-a173-65a404f2aba1">
+  <name>ДобавитьВиджет</name>
+  <synonym>
+    <key>ru</key>
+    <value>Добавить виджет</value>
+  </synonym>
+</mdclass:CommonPicture>

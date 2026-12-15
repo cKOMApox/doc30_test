@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b88ae666-91cb-46d7-a5cd-48c07df5ed22">
+  <producedTypes>
+    <selectionType typeId="3f96bde0-539a-4829-bb74-04e285b63522" valueTypeId="61fe7357-e036-4198-8907-a21b3591bf36"/>
+    <listType typeId="c4878634-2d32-4cf9-9b49-b19f84a03961" valueTypeId="8d43d579-0455-46ff-9a1b-523c6e7dcda3"/>
+    <managerType typeId="ec164db7-5278-4ab3-bab6-8965009cf4c4" valueTypeId="a98bda49-7276-4182-b4d1-220b1331d5a2"/>
+    <recordSetType typeId="b9c9fa15-900b-4d32-8e74-16f55abb4202" valueTypeId="1b363b34-c0ca-4efe-a0c6-1a111f300ee7"/>
+    <recordKeyType typeId="93335cd3-5116-4812-8097-f77550cf4091" valueTypeId="c4639479-c594-49b6-9a8f-3bfd73f12e36"/>
+    <recordType typeId="6cdddfa4-91d9-4e73-9bfa-82fe58b219cd" valueTypeId="1a87d981-110e-4816-841d-1631d412691e"/>
+    <recordManagerType typeId="41baf2d4-5525-4965-817b-0b8a2d297340" valueTypeId="2df247b9-3b6e-4e07-8a6a-4b313b24253a"/>
+  </producedTypes>
+  <name>РаспознанныеДанные</name>
+  <synonym>
+    <key>ru</key>
+    <value>Распознанные данные</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Распознанные данные полей</value>
+  </recordPresentation>
+  <attributes uuid="e8084ea3-5226-4d1c-9909-234ea2d96d27">
+    <name>КоординатаX0</name>
+    <synonym>
+      <key>ru</key>
+      <value>Координата X0</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="c7f72cf8-4c8e-42b7-8fc2-bbaf8c6e62d5">
+    <name>КоординатаX1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Координата X1</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="61568cf6-d0dd-4ee9-840b-5d72157a6a49">
+    <name>КоординатаY0</name>
+    <synonym>
+      <key>ru</key>
+      <value>Координата Y0</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="348aae45-a011-4be3-bfae-49e55b01f545">
+    <name>КоординатаY1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Координата Y1</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="6839c9c9-c5b3-4979-a274-75f14016057d">
+    <name>ОбластьИзображения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Область изображения</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="5312746f-757e-44e2-b47a-f95761dc8908">
+    <name>РаспознанноеЗначение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Распознанное значение</value>
+    </synonym>
+    <type>
+      <types>DefinedType.РаспознаваемыеРеквизитыДокумента</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="e7042b90-6f20-4a93-8b45-e82f15a6e30e">
+    <name>РаспознанныйТекст</name>
+    <synonym>
+      <key>ru</key>
+      <value>Распознанный текст</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </attributes>
+  <attributes uuid="5acb754b-5200-4eea-868e-cb824080a4b8">
+    <name>СтрокВИзображении</name>
+    <synonym>
+      <key>ru</key>
+      <value>Строк в изображении</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="e3bea6d8-cd73-45ec-8412-a6b4d690753c">
+    <name>УверенностьРаспознанногоЗначения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Уверенность распознанного значения</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="6b44d27c-cff6-48a9-b743-7160abc22399">
+    <name>ЭлементСоздан</name>
+    <synonym>
+      <key>ru</key>
+      <value>Элемент создан</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="eb8eef05-b6e7-4c6f-a9fd-e92beaebe728">
+    <name>Файл</name>
+    <synonym>
+      <key>ru</key>
+      <value>Файл</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВерсииФайлов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="56b0a5fe-20cc-4243-b775-b4fb42977335">
+    <name>ИмяРаспознанногоРеквизита</name>
+    <synonym>
+      <key>ru</key>
+      <value>Имя распознанного реквизита</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </dimensions>
+</mdclass:InformationRegister>

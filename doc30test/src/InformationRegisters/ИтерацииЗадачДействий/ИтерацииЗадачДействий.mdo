@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="700c7f84-c344-4622-9b2e-43eb7e33548b">
+  <producedTypes>
+    <selectionType typeId="0cd2ce07-1186-4fc3-8087-dc9b1819fed1" valueTypeId="d9ea07ef-808f-48d1-960b-3579ea624cd2"/>
+    <listType typeId="4925d81c-425f-421b-aa02-6e128a6b1477" valueTypeId="6b055f1c-3e12-4b0f-a10a-51cc41bf458d"/>
+    <managerType typeId="7805571c-a242-4715-9eb5-9a80c9dd5a1d" valueTypeId="4da48a1e-3d2a-4fdf-abc8-f150fb0a99a8"/>
+    <recordSetType typeId="704a9963-6cfe-4966-a492-f9cfb51c40e7" valueTypeId="c6f55fe3-607f-474b-b745-e5ae93847ea3"/>
+    <recordKeyType typeId="fbbe120c-5632-4f85-a123-1dc6f6fc480b" valueTypeId="7b8f42c4-7eca-42bc-af8b-7a4cfb6f2c75"/>
+    <recordType typeId="113032a6-7daa-4457-9ad4-644bc772df66" valueTypeId="f0490d8d-a52d-49ec-a5ad-b1430b28dc6f"/>
+    <recordManagerType typeId="f66a67b2-049a-4ca4-badc-474bb77f9044" valueTypeId="39699672-2b8a-4193-ae4b-585fd15e375c"/>
+  </producedTypes>
+  <name>ИтерацииЗадачДействий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Итерации задач действий</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="30af465f-58e6-49c1-9af6-8e0241e0df02">
+    <name>НомерИтерации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номер итерации</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="97e7b5d5-f97a-4ee7-9190-fec32f4938a8">
+    <name>Задача</name>
+    <synonym>
+      <key>ru</key>
+      <value>Задача</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.Задача</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

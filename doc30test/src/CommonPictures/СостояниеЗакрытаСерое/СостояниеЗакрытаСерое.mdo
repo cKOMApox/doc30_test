@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1c0ececa-5726-4342-89b0-74b89ff49172">
+  <name>СостояниеЗакрытаСерое</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояние закрыта серое</value>
+  </synonym>
+</mdclass:CommonPicture>

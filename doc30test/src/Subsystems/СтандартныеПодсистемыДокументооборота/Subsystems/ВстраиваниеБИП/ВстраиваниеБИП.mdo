@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="51e51c27-c2d4-4043-81cc-59fd59486b57">
+  <name>ВстраиваниеБИП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Встраивание БИП</value>
+  </synonym>
+  <comment>Объекты, относящиеся к интеграции с БИП. Плюс объекты БИП, взятые из не встроенных в ДО подсистем БИП</comment>
+  <content>CommonModule.СПАРКРискиВызовСервераДокументооборот</content>
+  <content>SessionParameter.ПараметрыКлиентаНаСервереБИП</content>
+  <content>StyleItem.ЦветФонаВниманиеБИП</content>
+  <content>StyleItem.ШрифтЗаголовкаГруппыБИП</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

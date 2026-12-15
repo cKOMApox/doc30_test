@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9bd24187-eee6-4e6d-b520-19866e61fb0d">
+  <producedTypes>
+    <managerType typeId="fb756c0a-a837-4267-bf82-6b6c33a4f0f4" valueTypeId="b300fa12-2922-4468-b805-f633e831855a"/>
+    <valueManagerType typeId="e2e01a2c-68dc-485f-8b54-3e602eb76be1" valueTypeId="832daa71-1ce3-46fd-8bdf-6a28dfd667a7"/>
+    <valueKeyType typeId="7ac8d7f2-5419-4e73-aa99-87e0c2e5fff1" valueTypeId="2a16751d-f922-4613-928e-63520b3b6768"/>
+  </producedTypes>
+  <name>ИспользоватьЗадания</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать задания</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

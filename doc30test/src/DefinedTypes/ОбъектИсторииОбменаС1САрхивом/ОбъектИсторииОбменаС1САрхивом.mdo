@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="12b0893f-3ba6-46be-b171-adcf7b92dc11">
+  <producedTypes>
+    <containerType typeId="6759da4d-f235-4aac-8615-c799add2edb9" valueTypeId="ba70d61f-dcd3-4121-a50a-dbdcb3730319"/>
+  </producedTypes>
+  <name>ОбъектИсторииОбменаС1САрхивом</name>
+  <synonym>
+    <key>ru</key>
+    <value>Объект истории обмена с 1С:Архивом</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.Сотрудники</types>
+    <types>CatalogRef.ФизическиеЛица</types>
+    <types>CatalogRef.Контрагенты</types>
+    <types>CatalogRef.Проекты</types>
+    <types>CatalogRef.НоменклатураДел</types>
+    <types>CatalogRef.СтруктураПредприятия</types>
+    <types>CatalogRef.ГруппыДоступаФизическихЛиц</types>
+    <types>CatalogRef.МЧД003</types>
+    <types>CatalogRef.ВидыДокументов</types>
+    <types>CatalogRef.МашиночитаемыеДоверенностиКонтрагентов</types>
+    <types>CatalogRef.РазделыНоменклатурыДел</types>
+    <types>CatalogRef.МашиночитаемыеДоверенностиОрганизаций</types>
+    <types>CatalogRef.Должности</types>
+    <types>CatalogRef.ДокументыПредприятия</types>
+    <types>CatalogRef.ГрифыДоступа</types>
+    <types>CatalogRef.Организации</types>
+    <types>CatalogRef.ДелаХраненияДокументов</types>
+    <types>DocumentRef.ПередачаДелВАрхив</types>
+    <types>DocumentRef.УничтожениеДел</types>
+  </type>
+</mdclass:DefinedType>

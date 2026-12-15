@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0c2cc483-fb75-46ed-b56b-4e50a50d8537">
+  <producedTypes>
+    <refType typeId="ee41cae5-8f99-4fa8-af93-9d1f8eeca107" valueTypeId="ae5aed8b-cb54-4a8a-8a9c-3e4d35dbeb1a"/>
+    <listType typeId="ba243fd8-da07-495a-b971-3d753372f419" valueTypeId="1d1f1312-62c4-48bc-b4e6-514ae697876f"/>
+    <managerType typeId="5246bdd0-002e-4c35-a6d3-16b0987a984d" valueTypeId="728272e5-d626-4be2-9a27-cc718a698c15"/>
+  </producedTypes>
+  <name>ТипыУзловЖизненногоЦикла</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы узлов жизненного цикла</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="515481e1-aa03-44fc-aed6-03a074bbcada">
+    <name>ПромежуточныйУзел</name>
+    <synonym>
+      <key>ru</key>
+      <value>Промежуточный узел</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="651c8f24-602e-4249-b6ce-4fa16079edd6">
+    <name>УзелСостояния</name>
+    <synonym>
+      <key>ru</key>
+      <value>Узел состояния</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:StyleItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1135233d-c3be-43f7-8da6-655f04366bbe">
+  <name>МК_ФонВиджетаБелый</name>
+  <synonym>
+    <key>ru</key>
+    <value>М к фон виджета белый</value>
+  </synonym>
+  <value xsi:type="core:ColorValue">
+    <value xsi:type="core:ColorDef">
+      <red>172</red>
+      <green>172</green>
+      <blue>186</blue>
+    </value>
+  </value>
+</mdclass:StyleItem>

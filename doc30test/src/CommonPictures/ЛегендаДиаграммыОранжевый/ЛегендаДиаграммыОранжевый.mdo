@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ec5ef0d6-8974-42a6-acf2-4efa5b880bf8">
+  <name>ЛегендаДиаграммыОранжевый</name>
+  <synonym>
+    <key>ru</key>
+    <value>Легенда диаграммы оранжевый</value>
+  </synonym>
+</mdclass:CommonPicture>

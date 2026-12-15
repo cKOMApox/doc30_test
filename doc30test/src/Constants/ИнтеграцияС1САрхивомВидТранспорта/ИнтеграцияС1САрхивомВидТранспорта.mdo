@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2832d293-a3ed-4f19-8a88-484a8924e3c4">
+  <producedTypes>
+    <managerType typeId="c8f26c20-8a78-4867-9a70-4cc78cc6c85b" valueTypeId="c4ff4930-9e84-455b-94cd-7fc58b6d8e73"/>
+    <valueManagerType typeId="8bf9462f-42da-4126-becc-9e1bfc2119e4" valueTypeId="3f18e17f-f0b4-4149-8810-86bea6a6e553"/>
+    <valueKeyType typeId="60645dbe-52f0-4b46-bd69-b23be353c81c" valueTypeId="410d2a5b-e453-4c77-a301-b91008cad4c0"/>
+  </producedTypes>
+  <name>ИнтеграцияС1САрхивомВидТранспорта</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вид транспорта для обмена с 1С:Архивом</value>
+  </synonym>
+  <type>
+    <types>EnumRef.ВидыТранспортаДляОбменаС1САрхивом</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

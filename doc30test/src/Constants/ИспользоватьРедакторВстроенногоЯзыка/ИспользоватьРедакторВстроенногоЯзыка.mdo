@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="63c9daec-6f88-4962-b201-551c512b7694">
+  <producedTypes>
+    <managerType typeId="efd21de5-ff36-4bed-be53-91f425c7ce73" valueTypeId="0372894a-8f1a-4e72-9bdc-6015d954f223"/>
+    <valueManagerType typeId="1811a899-5569-41b1-a0ff-53d12ac60327" valueTypeId="d0c2e248-737e-4c9b-9613-7c3610343ed7"/>
+    <valueKeyType typeId="7b9c8c8c-0b5e-4385-8a48-e5403c1f18fd" valueTypeId="991122f9-7078-42d1-b01a-4ac544482e1d"/>
+  </producedTypes>
+  <name>ИспользоватьРедакторВстроенногоЯзыка</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать редактор встроенного языка</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

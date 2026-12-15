@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5b71b5a3-29be-4b10-be26-cf01800333cd">
+  <producedTypes>
+    <objectType typeId="0dd72d6c-1add-4726-b858-fd6743338017" valueTypeId="abf5333f-6d2e-493d-8023-40d2a14587e1"/>
+    <managerType typeId="37375e30-7edb-4291-8e56-00c94905e9ca" valueTypeId="763e4a88-c5a8-4ccb-bfe8-24467d73a893"/>
+  </producedTypes>
+  <name>РеестрРешенийПротоколов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Реестр решений протоколов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>CommonForm.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.РеестрРешенийПротоколов.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <defaultSettingsForm>CommonForm.ФормаНастроекОтчета</defaultSettingsForm>
+  <defaultVariantForm>CommonForm.ФормаВариантаОтчета</defaultVariantForm>
+  <variantsStorage>SettingsStorage.ХранилищеВариантовОтчетов</variantsStorage>
+  <templates uuid="b440a03c-2389-477c-b47e-da60c24d8bbb">
+    <name>ОбразецОтчетаРеестрПорученийПротоколов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Образец отчета реестр поручений протоколов</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+  <templates uuid="4db3b1a6-a079-430f-b59c-150cd58161a2">
+    <name>ОбразецОтчетаРеестрРешенийПротоколов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Образец отчета реестр решений протоколов</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+  <templates uuid="1cbe1729-732c-4b73-b2d4-51b47243085a">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

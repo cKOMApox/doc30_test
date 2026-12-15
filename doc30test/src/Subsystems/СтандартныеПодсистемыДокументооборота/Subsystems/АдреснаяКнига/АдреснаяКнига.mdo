@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cb19abe0-6dc3-46ca-9554-7aa3ff680d06">
+  <name>АдреснаяКнига</name>
+  <synonym>
+    <key>ru</key>
+    <value>Адресная книга</value>
+  </synonym>
+  <content>Catalog.АдреснаяКнига</content>
+  <content>CommonModule.РаботаСАдреснойКнигой</content>
+  <content>CommonModule.РаботаСАдреснойКнигойКлиент</content>
+  <content>CommonModule.РаботаСАдреснойКнигойПереопределяемый</content>
+  <content>Enum.ТипыДанныхАдреснойКниги</content>
+  <content>Enum.ВидыПросмотраАдреснойКниги</content>
+  <content>CommonPicture.КоллекцияАдреснаяКнига</content>
+  <content>InformationRegister.ОбъектыПоискаВАдреснойКниге</content>
+  <content>CommonModule.РаботаСПользователямиКлиент</content>
+  <content>InformationRegister.УдалитьПоискВАдреснойКниге</content>
+  <content>CommonForm.ВыборРолиИсполнителя</content>
+  <content>CommonPicture.КонтактыПользователя</content>
+  <content>InformationRegister.ОчередьОбновленияАдреснойКниги</content>
+  <content>CommonModule.РаботаСАдреснойКнигойПовтИсп</content>
+  <content>CommonModule.РаботаСАдреснойКнигойСлужебный</content>
+  <content>Enum.ВидыОперацийОбновленияАдреснойКниги</content>
+  <content>Constant.ПараметрыОбновленияАдреснойКниги</content>
+  <content>ScheduledJob.ОбновлениеАдреснойКниги</content>
+  <content>DefinedType.ИсточникДанныхАдреснойКниги</content>
+  <content>DefinedType.ОбъектДоступаАдреснойКниги</content>
+  <content>InformationRegister.АктивныеЗаданияОбновленияАдреснойКниги</content>
+  <content>CommonModule.РаботаСАдреснойКнигойКлиентПовтИсп</content>
+  <content>CommonModule.РаботаСАдреснойКнигойВызовСервера</content>
+  <content>CommonPicture.ОчередьОбновленияАдреснойКниги</content>
+  <content>CommonModule.РаботаСАдреснойКнигойКлиентСервер</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

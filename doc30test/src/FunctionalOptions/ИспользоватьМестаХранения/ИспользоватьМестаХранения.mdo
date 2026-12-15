@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="25bfdde2-2d24-4fe9-9683-c70c20aaf06d">
+  <name>ИспользоватьМестаХранения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать места хранения</value>
+  </synonym>
+  <location>Constant.ИспользоватьМестаХранения</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.ВидыДокументов.Attribute.УчитыватьМестоХранения</content>
+  <content>Catalog.ВидыДокументов.Attribute.УчитыватьОтветственногоЗаХранение</content>
+  <content>Catalog.ДокументыПредприятия.Attribute.ОтветственныйЗаХранение</content>
+  <content>Catalog.ДокументыПредприятия.Attribute.МестоХранения</content>
+  <content>Enum.ВариантыИспользованияПолейХранения</content>
+  <content>Catalog.ШаблоныДокументов.Attribute.ОтветственныйЗаХранение</content>
+  <content>Catalog.ШаблоныДокументов.Attribute.МестоХранения</content>
+</mdclass:FunctionalOption>

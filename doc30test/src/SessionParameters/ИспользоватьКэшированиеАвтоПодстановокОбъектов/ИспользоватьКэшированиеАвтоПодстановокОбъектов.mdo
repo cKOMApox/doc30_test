@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:SessionParameter xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a623e642-6225-4d31-bab0-f4a8b47a79d2">
+  <name>ИспользоватьКэшированиеАвтоПодстановокОбъектов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать кэширование авто подстановок объектов</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+</mdclass:SessionParameter>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="851de153-9d9e-47ec-986e-976ba28b3c39">
+  <name>РаспознаваниеДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Распознавание документов</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>CommonModule.РаспознаваниеДокументов</content>
+  <content>CommonModule.РаспознаваниеДокументовHTTP</content>
+  <content>CommonModule.РаспознаваниеДокументовHTTPПовтИсп</content>
+  <content>CommonModule.РаспознаваниеДокументовSDK</content>
+  <content>CommonModule.РаспознаваниеДокументовSDKПовтИсп</content>
+  <content>CommonModule.РаспознаваниеДокументовSDKПереопределяемый</content>
+  <content>CommonModule.РаспознаваниеДокументовВызовСервера</content>
+  <content>CommonModule.РаспознаваниеДокументовКлиент</content>
+  <content>CommonModule.РаспознаваниеДокументовКлиентСервер</content>
+  <content>CommonModule.РаспознаваниеДокументовКоннекторСлужебный</content>
+  <content>CommonModule.РаспознаваниеДокументовНечеткийПоискСлужебный</content>
+  <content>CommonModule.РаспознаваниеДокументовПереопределяемый</content>
+  <content>CommonModule.РаспознаваниеДокументовСериализацияСлужебныйКлиентСервер</content>
+  <content>CommonModule.РаспознаваниеДокументовСлужебный</content>
+  <content>Role.РаспознаваниеДокументов</content>
+  <content>Role.ПроверкаРаспознанныхДокументов</content>
+  <content>FunctionalOption.ИспользоватьСервисРаспознаванияДокументовДляЗаполненияКарточек</content>
+  <content>Constant.ИспользоватьСервисРаспознаванияДокументовДляЗаполненияКарточек</content>
+  <content>DefinedType.РаспознаваемыеРеквизитыДокумента</content>
+  <content>Enum.СтатусыРаспознаванияДокументов</content>
+  <content>Enum.ТипыФормализованныхДокументов</content>
+  <content>InformationRegister.ВерификацияРеквизитовРаспознанныхДокументов</content>
+  <content>InformationRegister.ВерификацияРеквизитовТЧРаспознанныхДокументов</content>
+  <content>InformationRegister.РезультатыРаспознаванияДокументов</content>
+  <content>InformationRegister.СоответствиеВидовРаспознаваемыхДокументов</content>
+  <content>InformationRegister.СостоянияРаспознаваемыхДокументов</content>
+  <content>InformationRegister.ФайлыДокументовНаРаспознавании</content>
+  <content>CommonForm.НастройкиЗаполненияКарточекДокументов</content>
+  <content>CommonCommand.ИмпортФайлов</content>
+  <content>CommonTemplate.МакетОтображенияКартинкиДокумента</content>
+  <content>CommonModule.РаспознаваниеДокументовСлужебныйКлиент</content>
+  <content>InformationRegister.РаспознанныеДанные</content>
+  <content>InformationRegister.РаспознанныеДанныеТаблиц</content>
+  <content>InformationRegister.СписокВыбораРеквизитовРаспознаваниеДокументов</content>
+  <content>InformationRegister.СписокВыбораТабличныхЧастейРаспознаваниеДокументов</content>
+  <content>CommonModule.РаспознаваниеДокументовСлужебныйКлиентСервер</content>
+  <content>CommonModule.РаспознаваниеДокументовСлужебныйВызовСервераПовтИсп</content>
+  <content>CommonModule.РаспознаваниеДокументовСлужебныйКлиентПовтИсп</content>
+  <content>CommonForm.СообщениеПриОтправкеДокументаНаРаспознавание</content>
+  <content>ScheduledJob.ЗаполнениеКарточекДокументов</content>
+  <parentSubsystem>Subsystem.СервисыИскусственногоИнтеллекта</parentSubsystem>
+</mdclass:Subsystem>

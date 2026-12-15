@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="754551b4-d93a-43ba-95f6-1cc2a905a897">
+  <name>ЭлектроннаяПодписьДокументооборотКлиентСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Электронная подпись документооборот клиент сервер</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

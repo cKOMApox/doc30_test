@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e0cfc436-b7d4-4730-ab71-503c2f8ad2c0">
+  <name>МК_ВиджетКалендарь</name>
+  <synonym>
+    <key>ru</key>
+    <value>М к виджет календарь</value>
+  </synonym>
+</mdclass:CommonPicture>

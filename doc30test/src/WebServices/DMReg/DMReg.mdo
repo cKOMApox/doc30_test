@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:WebService xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5405c492-5093-4aa7-9b5c-d6643fd91fca">
+  <name>DMReg</name>
+  <synonym>
+    <key>ru</key>
+    <value>DMReg</value>
+  </synonym>
+  <namespace>http://www.1c.ru/DMReg</namespace>
+  <xdtoPackages xsi:type="core:ReferenceValue">
+    <value>XDTOPackage.DMReg</value>
+  </xdtoPackages>
+  <descriptorFileName>DMReg.1cws</descriptorFileName>
+  <sessionMaxAge>20</sessionMaxAge>
+  <operations uuid="da35c859-7048-4424-8585-bf00968ee75e">
+    <name>GetNewBarCodeNum</name>
+    <synonym>
+      <key>ru</key>
+      <value>Get new bar code num</value>
+    </synonym>
+    <xdtoReturningValueType>
+      <name>decimal</name>
+      <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+    </xdtoReturningValueType>
+    <procedureName>GetNewBarCodeNum</procedureName>
+    <dataLockControlMode>Managed</dataLockControlMode>
+  </operations>
+  <operations uuid="7c901a5b-b107-4ad3-a70f-0f1d3963ba22">
+    <name>RegisterDocument</name>
+    <synonym>
+      <key>ru</key>
+      <value>Register document</value>
+    </synonym>
+    <xdtoReturningValueType>
+      <name>DMResponse</name>
+      <nsUri>http://www.1c.ru/DMReg</nsUri>
+    </xdtoReturningValueType>
+    <procedureName>RegisterDocument</procedureName>
+    <dataLockControlMode>Managed</dataLockControlMode>
+    <parameters uuid="8a1bd83a-d2a6-4f11-91b8-35aabc0a262b">
+      <name>DocumentInfo</name>
+      <synonym>
+        <key>ru</key>
+        <value>Document info</value>
+      </synonym>
+      <xdtoValueType>
+        <name>DMDocumentInfo</name>
+        <nsUri>http://www.1c.ru/DMReg</nsUri>
+      </xdtoValueType>
+    </parameters>
+  </operations>
+</mdclass:WebService>

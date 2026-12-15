@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8cb5fea9-faae-4abd-b1fb-b91cad259a96">
+  <producedTypes>
+    <managerType typeId="08de7d88-65a9-475d-92a2-c5f3f20da87e" valueTypeId="4d268b2c-ec76-4e20-a53b-92bb7db345ea"/>
+    <valueManagerType typeId="583d027e-be83-4239-8d1c-47f464f4627f" valueTypeId="0de86560-e44c-402e-9f7b-878bfccce173"/>
+    <valueKeyType typeId="857f0f9f-66c1-4f8d-aae7-a88ddcff1f64" valueTypeId="ca199fa8-aa7e-4545-852c-3e11a8d957ee"/>
+  </producedTypes>
+  <name>КоличествоУровнейСвязейДляОтображенияВДокументе</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать уровней связей в документе</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>2</precision>
+    </numberQualifiers>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

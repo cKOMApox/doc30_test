@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="483f7e69-5018-4250-9018-a0d8c4102ece">
+  <name>ИспользоватьПрочтенностьДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать прочтенность документов</value>
+  </synonym>
+  <location>Constant.ИспользоватьПрочтенностьДокументов</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

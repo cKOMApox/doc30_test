@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2124d619-b844-4c9c-aaf3-50164df6626b">
+  <producedTypes>
+    <containerType typeId="2c6db294-04fe-4d9f-b7fc-552ab203956f" valueTypeId="75b1dad0-aa2c-4af5-8297-ef3484ceef37"/>
+  </producedTypes>
+  <name>ИсточникЗадач</name>
+  <synonym>
+    <key>ru</key>
+    <value>Источник задач</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.ДействияОзнакомления</types>
+    <types>BusinessProcessRef.РешениеВопросовВыполненияЗадач</types>
+    <types>BusinessProcessRef.Исполнение</types>
+    <types>BusinessProcessRef.Приглашение</types>
+    <types>BusinessProcessRef.Утверждение</types>
+    <types>BusinessProcessRef.Подписание</types>
+    <types>BusinessProcessRef.Рассмотрение</types>
+    <types>BusinessProcessRef.Согласование</types>
+    <types>BusinessProcessRef.Ознакомление</types>
+    <types>BusinessProcessRef.Регистрация</types>
+  </type>
+</mdclass:DefinedType>

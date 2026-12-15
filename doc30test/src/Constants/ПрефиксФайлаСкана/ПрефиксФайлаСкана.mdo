@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="df356913-9469-4d97-8483-5cd4f045c658">
+  <producedTypes>
+    <managerType typeId="b459f47a-5ce0-4f8f-bdd7-be8015ee3c93" valueTypeId="89881b1c-b9ae-4f7e-8a98-4cca3414f039"/>
+    <valueManagerType typeId="60a1d756-47db-4dd7-b090-13806ffb56c3" valueTypeId="57114e4a-e0e2-4d24-ab9f-60ecd9cc8426"/>
+    <valueKeyType typeId="6a56911e-d297-48b4-9a18-b4f3f12a2393" valueTypeId="ec94b831-6a75-4378-a6f5-393328310b26"/>
+  </producedTypes>
+  <name>ПрефиксФайлаСкана</name>
+  <synonym>
+    <key>ru</key>
+    <value>Префикс сканированногофайла</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>100</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

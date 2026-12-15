@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b5dcbe3d-b6dc-4854-a199-70057b62956e">
+  <producedTypes>
+    <refType typeId="8df92df7-1553-404f-8975-71668ff98322" valueTypeId="cd13b153-ee3c-4797-a914-74f52b28ec9f"/>
+    <listType typeId="11b9d50f-6c0e-48f4-8d7c-1a49b04e1b2d" valueTypeId="094a7f84-0dad-4725-904e-f5c73104f929"/>
+    <managerType typeId="6aff312c-db73-43d5-bfda-44fc2f5e463b" valueTypeId="6dcee8d9-9ae4-445c-84b7-336ec5df19f4"/>
+  </producedTypes>
+  <name>НастройкиРабочегоСтола</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройки рабочего стола</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="1f91a1c4-e5c2-434f-9399-d2f4888de8db">
+    <name>ВариантКомпоновки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вариант компоновки рабочего стола</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="6fc9dbe1-1482-4d45-b149-194f6bcc781a">
+    <name>ВариантРабочегоСтола</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вариант рабочего стола</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7f51d1ab-6abd-46d8-aeca-f722ba573132">
+    <name>Масштаб</name>
+    <synonym>
+      <key>ru</key>
+      <value>Масштаб рабочего стола</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="be0e7dd4-9b8a-4ff4-b625-d83db81e3d88">
+    <name>ПериодАвтоОбновления</name>
+    <synonym>
+      <key>ru</key>
+      <value>Период авто обновления</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="613b04e3-de1d-40a8-be43-b923fce7448e">
+    <name>СхемаРабочегоСтола</name>
+    <synonym>
+      <key>ru</key>
+      <value>Схема рабочего стола</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="38709413-22a7-4d49-8e1b-6a92a9bfa684">
+    <name>ФоновоеОбновление</name>
+    <synonym>
+      <key>ru</key>
+      <value>Фоновое обновление рабочего стола</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d3d8cb0e-be8a-492a-8974-16dd18cf33af">
+    <name>ЦветоваяСхема</name>
+    <synonym>
+      <key>ru</key>
+      <value>Цветовая схема рабочего стола</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

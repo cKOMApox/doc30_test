@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9b40e54c-e09b-4ba1-af0a-fa9e744a9e8e">
+  <name>РаспаковкаРедактораВстроенногоЯзыка</name>
+  <synonym>
+    <key>ru</key>
+    <value>Распаковка редактора встроенного языка</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+  <useStandardCommands>true</useStandardCommands>
+</mdclass:CommonForm>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a6a6e651-b47a-4d46-a988-0ba2d703ee54">
+  <name>ДобавитьФайлИзБазы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Добавить файл из базы</value>
+  </synonym>
+</mdclass:CommonPicture>

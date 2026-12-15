@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f3a99c8b-1680-4df6-a421-56de5eb69aca">
+  <name>ИспользуетсяРаспознаваниеТаймлист</name>
+  <synonym>
+    <key>ru</key>
+    <value>Используется распознавание Таймлист</value>
+  </synonym>
+  <location>Constant.ИспользуетсяРаспознаваниеТаймлист</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>InformationRegister.ТаймлистДанныеРаботыСервиса</content>
+  <content>InformationRegister.ТаймлистОшибкиРаботыССервисом</content>
+  <content>InformationRegister.ТаймлистФайлыВОбработке</content>
+  <content>CommonForm.ТаймлистРазделениеСтрокиРасшифровки</content>
+  <content>CommonForm.ТаймлистРедактор</content>
+  <content>CommonForm.ТаймлистСпикеры</content>
+  <content>InformationRegister.ТаймлистДанныеРаботыСервиса.Command.ТаймлистДанныеРаботыСервиса</content>
+  <content>InformationRegister.ТаймлистФайлыВОбработке.Command.ТаймлистФайлыВОбработке</content>
+  <content>InformationRegister.ТаймлистОшибкиРаботыССервисом.Command.ТаймлистОшибкиРаботыССервисом</content>
+</mdclass:FunctionalOption>

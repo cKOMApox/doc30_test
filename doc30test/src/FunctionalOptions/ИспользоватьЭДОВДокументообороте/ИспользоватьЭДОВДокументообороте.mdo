@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="16aea9df-7b3e-4ba6-898e-b697683d2314">
+  <name>ИспользоватьЭДОВДокументообороте</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать ЭДО в Документообороте</value>
+  </synonym>
+  <location>Constant.ИспользоватьОбменЭД</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>InformationRegister.ШаблоныДляСозданияДокументовПоВходящимЭДО</content>
+  <content>InformationRegister.НастройкиОтправкиДокументовПоЭДО</content>
+  <content>CommonForm.СозданиеИсходящегоЭДВРучномРежиме</content>
+  <content>InformationRegister.НастройкиАвтоматическогоСозданияОбъектов</content>
+  <content>InformationRegister.ФайлыУчаствующиеВЭДО</content>
+  <content>Catalog.ВидыДокументов.Attribute.ИспользоватьЭДО</content>
+  <content>CommonCommand.НастройкиЭДО</content>
+  <content>CommonCommand.ОтправитьИПолучитьЭДО</content>
+</mdclass:FunctionalOption>

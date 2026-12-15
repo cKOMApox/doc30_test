@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="24f99169-64fd-44eb-a72e-37b452fdb804">
+  <producedTypes>
+    <managerType typeId="fe140c86-a475-422e-be76-a6d6cb9cbdbe" valueTypeId="e63c9c5f-ae94-47d3-8480-0e16fbe0a219"/>
+    <valueManagerType typeId="12c26802-8a2a-4eda-a122-c6d5007f589b" valueTypeId="4052feb3-3284-4165-96d2-2a7f353419b4"/>
+    <valueKeyType typeId="23a59a34-0644-4e94-9b43-35cf8c754110" valueTypeId="8a92e908-ccd7-438c-9da7-1d69339b1e67"/>
+  </producedTypes>
+  <name>ИспользоватьВытеснениеУчастников</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать вытеснение участников</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

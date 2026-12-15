@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ea3cd1ef-8d57-402e-ac4e-042ebcdafa76">
+  <producedTypes>
+    <refType typeId="d3a32957-46ba-4fa3-a1c5-5ee5c1934ee8" valueTypeId="40b7d202-61ba-4c78-aa38-4e54590051ca"/>
+    <listType typeId="23de87cc-b759-4965-998b-995e056e4741" valueTypeId="6de31a76-66af-48c9-b6d7-7339c5fb93b4"/>
+    <managerType typeId="7bd4a161-95d1-4034-983c-6875f7243e43" valueTypeId="c47afd92-7dc9-4e07-9330-9c602f2f35bb"/>
+  </producedTypes>
+  <name>ТипыСтрокДереваПриложений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы строк дерева приложений</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="f62dcd4e-08f6-40c3-a15e-5d9fb67d0bb1">
+    <name>ДокументЭДО</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ ЭДО</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="125ecc21-f12c-4b91-a845-db1d08780c1d">
+    <name>ДополнительныеРеквизиты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дополнительные реквизиты</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a5c4edf2-af4b-4b62-b038-25eb3808181b">
+    <name>Задача</name>
+    <synonym>
+      <key>ru</key>
+      <value>Задача</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="26d41af9-f88d-48e6-8bb8-0f52e2cc927b">
+    <name>Инструкция</name>
+    <synonym>
+      <key>ru</key>
+      <value>Инструкция</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d8e76d7e-c956-45f5-bbb5-22df97148bb9">
+    <name>ИсторияВыполнения</name>
+    <synonym>
+      <key>ru</key>
+      <value>История выполнения</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f6e1dc05-e1e8-4db8-91f0-1888f872a5db">
+    <name>Подзадачи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Подзадачи</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="cf12f98b-6b98-47b4-b064-bf07e393add2">
+    <name>Приложение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приложение</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d81edb57-414c-499d-be26-d9b70d3f0b15">
+    <name>РольФайла</name>
+    <synonym>
+      <key>ru</key>
+      <value>Роль файла</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f98ecfe3-9d9a-41c7-a5ca-391689f84304">
+    <name>Соисполнители</name>
+    <synonym>
+      <key>ru</key>
+      <value>Соисполнители</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="34285d04-21bf-4443-8414-6888168662f0">
+    <name>Файл</name>
+    <synonym>
+      <key>ru</key>
+      <value>Файл</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

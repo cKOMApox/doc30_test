@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="69c9ed1d-bd3c-4443-8c5b-14699ca10f2e">
+  <producedTypes>
+    <refType typeId="da7205d2-9b1c-4a3b-9737-c52031589da8" valueTypeId="f17165fd-a270-4fbd-8b4e-a58fa441447d"/>
+    <listType typeId="06925296-9f23-4c80-ae0b-1fcd839c69b8" valueTypeId="2282ea81-ba3f-44ef-b9c1-1fb94201c7d7"/>
+    <managerType typeId="ba7731a9-0866-4b2f-823b-4905bbdf9444" valueTypeId="471d6c02-88f5-4e0c-8a70-0616a6e2342f"/>
+  </producedTypes>
+  <name>ФункцииУчастниковОзнакомления</name>
+  <synonym>
+    <key>ru</key>
+    <value>Функции участников ознакомления</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="7769cf20-b531-45c5-ad51-f858c8ff8638">
+    <name>Ознакомляемый</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ознакомляемый</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="46ab3ee2-e3ab-4d11-81cc-cee118a197f3">
+    <name>Ознакомляющий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ознакомляющий</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="749fcb09-be2f-4433-8b76-c59c09f42fd9">
+  <name>ПроверкаРаспознанныхДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Проверка распознанных документов</value>
+  </synonym>
+</mdclass:Role>

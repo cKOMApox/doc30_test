@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="33ef69b3-6f5d-4410-a2d0-6899af17ab6f">
+  <name>Сотрудники</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сотрудники</value>
+  </synonym>
+  <content>Catalog.Сотрудники</content>
+  <content>CommonModule.Сотрудники</content>
+  <content>CommonModule.СотрудникиСобытия</content>
+  <content>ScheduledJob.ОбновлениеДействияСотрудников</content>
+  <content>CommonModule.СотрудникиВызовСервера</content>
+  <content>CommonModule.СотрудникиПовтИсп</content>
+  <content>SessionParameter.СотрудникиПользователя</content>
+  <content>CommonModule.СотрудникиКлиент</content>
+  <content>InformationRegister.СотрудникиПользователей</content>
+  <content>CommonModule.СотрудникиСобытияКлиент</content>
+  <content>DefinedType.КонтейнерыСотрудников</content>
+  <content>InformationRegister.ОсновныеСотрудники</content>
+  <content>CommonModule.СотрудникиКлиентСервер</content>
+  <content>InformationRegister.СотрудникиВКонтейнерах</content>
+  <content>SessionParameter.ОсновнойСотрудник</content>
+  <content>SessionParameter.РолиТекущегоПользователя</content>
+  <content>CommonModule.СотрудникиКлиентПовтИсп</content>
+  <content>CommonForm.СотрудникиИПодразделения</content>
+  <content>CommonCommand.СотрудникиИПодразделения</content>
+  <content>CommonModule.РаботаСПользователями</content>
+  <content>CommonModule.РаботаСПользователямиКлиент</content>
+  <content>CommonModule.РаботаСПользователямиПовтИспНаВремяВызова</content>
+  <content>CommonModule.ИсторияВыбораВызовСервера</content>
+  <content>CommonPicture.СтрелкаНаСотрудника</content>
+  <content>Enum.ВидыКадровыхСобытий</content>
+  <content>InformationRegister.КадроваяИсторияСотрудников</content>
+  <content>InformationRegister.СоответствиеСотрудниковИССотрудникамДО</content>
+  <content>Document.КадроваяИсторияСотрудников</content>
+  <content>InformationRegister.ПодразделенияОрганизаций</content>
+  <content>Document.ВидыЗанятостиСотрудников</content>
+  <content>InformationRegister.ВидыЗанятостиСотрудников</content>
+  <content>Catalog.ШтатноеРасписание</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

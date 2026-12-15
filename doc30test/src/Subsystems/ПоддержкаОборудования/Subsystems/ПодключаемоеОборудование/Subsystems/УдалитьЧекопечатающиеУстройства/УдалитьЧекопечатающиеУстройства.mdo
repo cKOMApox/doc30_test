@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b7842f18-fb5b-4517-8353-f8b623000091">
+  <name>УдалитьЧекопечатающиеУстройства</name>
+  <synonym>
+    <key>ru</key>
+    <value>Удалить чекопечатающие устройства</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <parentSubsystem>Subsystem.ПоддержкаОборудования.Subsystem.ПодключаемоеОборудование</parentSubsystem>
+</mdclass:Subsystem>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0462ad43-00ab-4da8-9ebd-dbfa74c2fa77">
+  <producedTypes>
+    <selectionType typeId="3d745c38-e63f-43cf-9f28-7db96a44e90b" valueTypeId="77207b1a-eb3a-4fee-950a-1660d66f6bc1"/>
+    <listType typeId="1f636728-7f16-442f-88e5-caf045169602" valueTypeId="d31e03af-c139-4c1b-bc5c-b9291c53fda2"/>
+    <managerType typeId="a2e3a345-157f-4745-99d8-1b8842b9b3d7" valueTypeId="f392ce20-04a6-4e34-aaa8-e2d4ce145ff9"/>
+    <recordSetType typeId="9aab2b72-be1a-4809-a4f8-a7353a0dab5d" valueTypeId="4dc59c41-41e7-4b54-b354-36847b8e3fdb"/>
+    <recordKeyType typeId="33f46027-ddbc-48cf-b336-9e9569fc92c0" valueTypeId="cf2c4c4d-46e3-459b-bc16-69dad06e8875"/>
+    <recordType typeId="a56005a2-cec5-481c-b5a0-3d5f746b6d11" valueTypeId="ce7a19ff-35a3-4175-a593-7839b10f8ff7"/>
+    <recordManagerType typeId="a6ecae94-ffee-48bf-83f9-84d52cbdac73" valueTypeId="68316ad7-703e-476b-9749-5dd36478f304"/>
+  </producedTypes>
+  <name>КэшМобильныхСканов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Кэш мобильных сканов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="3c3c7d16-e741-4e5f-915b-43e965b0d857">
+    <name>ДанныеСканов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Данные сканов</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="62fd291b-b1ac-49f7-8b40-2a21457c8722">
+    <name>Пользователь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пользователь</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

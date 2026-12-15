@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="800807b7-2490-44cc-8963-a496baffcb91">
+  <name>ИспользуетсяВнешнееПодписание</name>
+  <synonym>
+    <key>ru</key>
+    <value>Используется внешнее подписание</value>
+  </synonym>
+  <location>Constant.ИспользоватьВнешнееПодписание</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>InformationRegister.ИдентификаторыОбъектовВСервисахВнешнегоПодписания</content>
+  <content>Enum.ТипыСервисовВнешнегоПодписания</content>
+  <content>Catalog.СервисыВнешнегоПодписания</content>
+  <content>Document.СведенияОВнешнемПодписании</content>
+  <content>InformationRegister.ОчередьОбработкиРезультатовВнешнегоПодписания</content>
+  <content>InformationRegister.ДокументыКВыгрузкеКабинетСотрудника</content>
+  <content>InformationRegister.ДокументыКУдалениюКабинетСотрудника</content>
+  <content>Enum.РезультатыСогласованияКабинетСотрудника</content>
+  <content>Catalog.Организации.Command.ИнтеграцияСКабинетСотрудника</content>
+  <content>Catalog.Сотрудники.Command.ИнтеграцияСКабинетСотрудника</content>
+</mdclass:FunctionalOption>

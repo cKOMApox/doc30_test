@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="34b924e6-e2f7-4a15-b524-12e432aa0889">
+  <producedTypes>
+    <selectionType typeId="d6e578c5-b02b-4171-a968-823d2085dccb" valueTypeId="3ae24f8f-95c6-47c5-be07-452406f571e7"/>
+    <listType typeId="ddddd47c-2c06-4431-b863-8cc8b4064be5" valueTypeId="f351ba4c-342e-4f40-b3bd-85e7a03deecd"/>
+    <managerType typeId="f98dd909-0e2e-4449-bc79-9913a8c18aef" valueTypeId="65472ce4-03ee-4a15-92d4-4519081ac0c0"/>
+    <recordSetType typeId="bdc4384e-a4e5-4b6e-b22d-c70025667f38" valueTypeId="d5ca7314-94a0-49d1-a9e2-d02b43623a83"/>
+    <recordKeyType typeId="744998f5-7c4b-4f70-a627-f25ab43341de" valueTypeId="cc00cc70-7ad2-4623-b9d1-787472cb50d3"/>
+    <recordType typeId="0c08bcd2-1ac7-46f5-85e1-53ce2846df60" valueTypeId="66797cf0-7cac-42e1-a001-8fc48432232e"/>
+    <recordManagerType typeId="0c4fc8bf-13b1-4747-9826-b7ea97fd2d4b" valueTypeId="3007a6a1-0417-4b07-abe5-8390876af514"/>
+  </producedTypes>
+  <name>ПротоколАктуализацииДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Протокол актуализации данных</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <mainFilterOnPeriod>true</mainFilterOnPeriod>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="0ca23d61-cdd4-41af-8662-626441187619">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="3bd280b0-e21c-452b-a045-62f93e37f47b">
+    <name>АктуализируемыйОбъект</name>
+    <synonym>
+      <key>ru</key>
+      <value>Актуализируемый объект</value>
+    </synonym>
+    <type>
+      <types>DefinedType.АктуализируемыйОбъект</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="1e04960b-e51b-42da-9dd5-3087626270bc">
+    <name>ПравилоАктуализации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Правило актуализации</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ПравилаАктуализации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

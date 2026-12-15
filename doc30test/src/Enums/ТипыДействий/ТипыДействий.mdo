@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6e1299b5-28c5-4c6b-9545-0cc38865df42">
+  <producedTypes>
+    <refType typeId="f7f1e177-a5a2-4204-983f-e49258aaf5d8" valueTypeId="1b313844-9468-4102-aadf-89d5d31deb01"/>
+    <listType typeId="902dc118-7c03-4451-92e2-075466109c27" valueTypeId="359f3b15-4854-4185-80ef-4abef5cad2b7"/>
+    <managerType typeId="979f9d7f-9d13-4470-870b-c04dd36c9eb6" valueTypeId="abc6a0f9-d1c7-4fc4-8295-a9084956208e"/>
+  </producedTypes>
+  <name>ТипыДействий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы действий</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="dfe3401e-81e6-4751-82b3-547476eb8504">
+    <name>Исполнение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Исполнение</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="c8d88695-bd6f-4a54-9acf-6ba4d381cd3c">
+    <name>Ознакомление</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ознакомление</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="57145c6e-cb96-4ed6-8eee-6886386f3495">
+    <name>Подписание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Подписание</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="fe3afe74-71cc-4e6d-9cbe-715dce812ad6">
+    <name>Регистрация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Регистрация</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1337ae65-9182-48d3-b836-221a32f01fff">
+    <name>Согласование</name>
+    <synonym>
+      <key>ru</key>
+      <value>Согласование</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4d70aa13-743f-47a5-ab23-ad37c5ff8840">
+    <name>Утверждение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Утверждение</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

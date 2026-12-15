@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="af5cfbcf-25cc-4371-8641-189eceec9860">
+  <name>РаспознаваниеДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Распознавание документов</value>
+  </synonym>
+</mdclass:CommonPicture>

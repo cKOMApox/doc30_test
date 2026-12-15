@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="07a408dc-3872-4251-bbf3-ef2a0c09be54">
+  <producedTypes>
+    <selectionType typeId="973d5b6d-1d4f-4986-b4ff-e61a9604ab9c" valueTypeId="4348db85-52e8-4e16-bfa7-f67d4c5b0526"/>
+    <listType typeId="f978ff67-883b-40af-9105-29e80882f46a" valueTypeId="3b3c1788-23a0-47f9-8040-c59b301c15d0"/>
+    <managerType typeId="41e96f04-286f-461e-8486-f2826ba31e88" valueTypeId="a3917a5e-c014-45b0-8724-58c2b1474a15"/>
+    <recordSetType typeId="2bab4a86-ad20-424d-988e-14ccbd0f39fa" valueTypeId="d57dff3f-9a7e-41ee-945a-546dcb29dca8"/>
+    <recordKeyType typeId="f55f3b73-b383-4f72-8538-3e29100604e0" valueTypeId="f942ad55-e684-4ad1-939c-e2809c24b36c"/>
+    <recordType typeId="e68a0201-c6b6-4374-bb7f-f6b665911032" valueTypeId="01977002-4b65-42cb-9852-0e045edfd9f1"/>
+    <recordManagerType typeId="1759e663-0055-4c84-af2f-dbc4b023cb75" valueTypeId="ec02b760-b41e-4eab-94f2-429301c389cd"/>
+  </producedTypes>
+  <name>АктивныеЗаданияОбновленияКэширующихДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Активные задания обновления кэширующих данных</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <attributes uuid="e3ee4150-5399-4177-9f0f-2e981ae323e1">
+    <name>Долгое</name>
+    <synonym>
+      <key>ru</key>
+      <value>Долгое</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="45f63cb4-4591-4aa1-bb2f-c5572a9fcbce">
+    <name>УникальныйИдентификаторЗадания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Уникальный идентификатор задания</value>
+    </synonym>
+    <type>
+      <types>UUID</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e09f707c-d0eb-4ac7-b4f6-0d3d59205f3f">
+  <name>ИспользоватьЗадачи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать задачи</value>
+  </synonym>
+  <location>Constant.ИспользоватьЗадачи</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Document.ДействиеЗадачи</content>
+  <content>Document.Задача</content>
+  <content>Catalog.ВидыДействийЗадач</content>
+  <content>Catalog.ВидыЗадач</content>
+  <content>Catalog.ВидыУчастниковЗадач</content>
+  <content>Catalog.ГруппировкиЗадач</content>
+  <content>Catalog.НаборыСостоянийЗадач</content>
+  <content>Catalog.ПриоритетыЗадач</content>
+  <content>Catalog.РезультатыДействийЗадач</content>
+  <content>Catalog.РезультатыЗадач</content>
+  <content>Catalog.СостоянияЗадач</content>
+  <content>Catalog.СостоянияУчастниковЗадач</content>
+  <content>InformationRegister.ИсторияЗадач</content>
+  <content>Report.СводкаРабот</content>
+  <content>Enum.ВидыСостоянийЗадач</content>
+  <content>Enum.ВидыСостоянийУчастниковЗадач</content>
+  <content>Catalog.СобытияЗадач</content>
+  <content>Document.Задача.Command.ЗадачиМне</content>
+  <content>InformationRegister.ПоступившиеОбновленияЗадач</content>
+  <content>Catalog.СобытияОбновленияЗадач</content>
+  <content>InformationRegister.ВсеИсполнителиДействийЗадач</content>
+  <content>InformationRegister.РеестрЗадачПоИсполнителям</content>
+  <content>Catalog.РеестрыЗадач</content>
+  <content>Enum.ТипыРеестров</content>
+  <content>InformationRegister.РеестрЗадачПоАвторам</content>
+  <content>AccumulationRegister.КоличествоЗадачПоАвторам</content>
+  <content>AccumulationRegister.КоличествоЗадачПоИсполнителям</content>
+  <content>DataProcessor.ОбновлениеЗадачПриПереходеНаНовуюВерсию</content>
+  <content>Catalog.ШаблоныЗадач</content>
+</mdclass:FunctionalOption>

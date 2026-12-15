@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="23baf10a-7a9e-4985-abf4-8049f1351ab1">
+  <name>ОбработкиОбъектовЛокализация</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обработки объектов локализация</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9107410f-eb34-466e-ba34-fc7bfdfe0761">
+  <producedTypes>
+    <selectionType typeId="529a4c03-2dd5-4f68-afca-1234b5cd6b81" valueTypeId="c11640dc-7d76-434b-af26-b35143a1c86b"/>
+    <listType typeId="9af1f668-d860-47aa-8d09-4bd0c30a2caa" valueTypeId="74503945-690a-4538-85d5-dd429f9e06af"/>
+    <managerType typeId="4b4c3662-823b-4e3b-b0a3-76a7714c09ac" valueTypeId="a57e0453-fd24-45a1-8044-d37219c8f7ba"/>
+    <recordSetType typeId="206d980a-2ee4-406e-a2ca-7ac51c7e7c5c" valueTypeId="f51f6304-2aef-4564-8924-f7d52373544f"/>
+    <recordKeyType typeId="6e2594cf-b6f0-4328-86f6-ab0956606ce3" valueTypeId="e153f284-f2de-41bc-9eeb-7a0a6879fbdb"/>
+    <recordType typeId="4828f656-3efc-424b-867b-a04db26daf49" valueTypeId="9bdd0172-62af-4fb6-b138-51fb2c40c569"/>
+    <recordManagerType typeId="1cccd6a2-ec69-4b11-947c-586dbdb63daf" valueTypeId="42f51775-0ecc-4846-a31b-27954898bf5a"/>
+  </producedTypes>
+  <name>ИсполнителиВместоНедействительных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Исполнители вместо недействительных</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <dimensions uuid="3dc89230-d1b9-416d-8d9b-8dddda99d3b6">
+    <name>НедействительныйИсполнитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Недействительный исполнитель</value>
+    </synonym>
+    <type>
+      <types>DefinedType.УчастникЗадач</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="184a4eec-18a9-40f5-9dc4-4b6e9d3879b7">
+    <name>ИсполнительВместо</name>
+    <synonym>
+      <key>ru</key>
+      <value>Исполнитель вместо</value>
+    </synonym>
+    <type>
+      <types>DefinedType.УчастникЗадач</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

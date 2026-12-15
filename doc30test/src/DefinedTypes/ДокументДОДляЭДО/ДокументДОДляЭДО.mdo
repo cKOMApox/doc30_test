@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8d498ae3-7c16-4f7a-a190-79c4d5e5c702">
+  <producedTypes>
+    <containerType typeId="e0791257-e9fc-4368-8f1e-381b72086dc1" valueTypeId="2acccf21-cad7-4707-a78d-d56bb72edfaa"/>
+  </producedTypes>
+  <name>ДокументДОДляЭДО</name>
+  <synonym>
+    <key>ru</key>
+    <value>Документ ДО для ЭДО</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.ДокументыПредприятия</types>
+  </type>
+</mdclass:DefinedType>

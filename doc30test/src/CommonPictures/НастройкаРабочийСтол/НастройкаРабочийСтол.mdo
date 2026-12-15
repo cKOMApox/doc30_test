@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ff87ab72-982d-4d1d-9035-42cc8851485a">
+  <name>НастройкаРабочийСтол</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройка рабочий стол</value>
+  </synonym>
+</mdclass:CommonPicture>

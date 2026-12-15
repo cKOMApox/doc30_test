@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="09260208-3e6f-4997-b9a0-a4775b9f4ad4">
+  <name>РаботаСПользователямиПовтИспНаВремяВызова</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работа с пользователями повт исп на время вызова</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+  <returnValuesReuse>DuringRequest</returnValuesReuse>
+</mdclass:CommonModule>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6a5a9acb-57e2-487c-b44e-78142b445a33">
+  <name>КонтрольОбработокНаПаузе</name>
+  <synonym>
+    <key>ru</key>
+    <value>Контроль обработок на паузе</value>
+  </synonym>
+  <methodName>CommonModule.ОбработкиОбъектов.КонтрольОбработокНаПаузе</methodName>
+  <use>true</use>
+  <predefined>true</predefined>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

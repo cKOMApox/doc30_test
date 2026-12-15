@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4fbaad6b-e2ca-40e0-b38f-ee22182d1bef">
+  <producedTypes>
+    <containerType typeId="dc05c8ca-4e75-43c9-b22d-307e44ce73ee" valueTypeId="b91d2248-38e9-406f-ba55-4fce30138ea2"/>
+  </producedTypes>
+  <name>СсылочныеОбъектыДокументыКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ссылочные объекты документы КОД</value>
+  </synonym>
+  <type>
+    <types>DocumentObject.Отсутствие</types>
+  </type>
+</mdclass:DefinedType>

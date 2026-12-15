@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:StyleItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6ae8ff9d-5030-4373-b787-1a052e69b6c5">
+  <name>МК_ЦветТекстаПоляФормы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Моб. клиент цвет текста поля формы</value>
+  </synonym>
+  <value xsi:type="core:ColorValue">
+    <value xsi:type="core:ColorRef">
+      <color>Web.Gray</color>
+    </value>
+  </value>
+</mdclass:StyleItem>

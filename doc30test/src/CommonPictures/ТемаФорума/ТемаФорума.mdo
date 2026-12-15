@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="35a4880c-808d-4141-9276-d2215948e741">
+  <name>ТемаФорума</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тема форума</value>
+  </synonym>
+</mdclass:CommonPicture>

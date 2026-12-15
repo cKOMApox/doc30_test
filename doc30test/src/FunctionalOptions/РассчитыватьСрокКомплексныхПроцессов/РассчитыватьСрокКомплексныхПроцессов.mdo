@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="46461acf-5553-4666-8c60-b9e4e693fa4e">
+  <name>РассчитыватьСрокКомплексныхПроцессов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Рассчитывать срок комплексных процессов</value>
+  </synonym>
+  <location>Constant.РассчитыватьСрокКомплексныхПроцессов</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

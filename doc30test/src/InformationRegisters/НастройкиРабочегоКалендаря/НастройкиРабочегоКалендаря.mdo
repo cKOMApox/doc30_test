@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5a6ec708-d49b-4ae3-8d87-638e655ee91a">
+  <producedTypes>
+    <selectionType typeId="77d18f45-51e5-4aaf-aced-51eaee39448b" valueTypeId="d0bd7c71-a88f-4eff-a909-f7dcde98b5c4"/>
+    <listType typeId="8a36cb97-e4bb-436e-92d2-259b4db8b709" valueTypeId="e3770d65-71e9-4d27-acd3-c0a37fdc99b0"/>
+    <managerType typeId="8ad6ece3-7bd0-40df-9653-f6289a00ea42" valueTypeId="64ecd3f2-0414-4a96-ba53-d184c3732988"/>
+    <recordSetType typeId="17c7f602-3c95-4ca9-9941-8f30532e3e45" valueTypeId="c9d60ac1-6de3-4939-ba39-2a83e1743a8d"/>
+    <recordKeyType typeId="45dcfa1f-09f5-43bf-a1f4-ab657715bd1f" valueTypeId="efd2553b-0148-4e85-9253-3a45ee85686c"/>
+    <recordType typeId="351ec5f7-7611-4ce1-9df4-ce4811ef0f2d" valueTypeId="219ff4a8-bf60-4d05-b2bb-c078ecd6b0ef"/>
+    <recordManagerType typeId="2b6e0a1e-9206-4dbf-a24b-f4ffb3476a61" valueTypeId="afa80aae-5b96-46a1-b28b-5360dabcf123"/>
+  </producedTypes>
+  <name>НастройкиРабочегоКалендаря</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройки рабочего календаря</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="6b053393-f7e3-41ab-810b-0c349ac0303d">
+    <name>Значение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Значение</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ДоступностьФизическихЛиц</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="1b18c75f-c9cb-4ec3-b842-b10580e47781">
+    <name>ФизическоеЛицо</name>
+    <synonym>
+      <key>ru</key>
+      <value>Физическое лицо</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="6171a97e-57e6-428f-8297-8e4be071ae11">
+    <name>Настройка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройка</value>
+    </synonym>
+    <type>
+      <types>EnumRef.НастройкиРабочегоКалендаря</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

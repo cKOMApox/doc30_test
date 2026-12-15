@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0b68ebbd-9bf7-470a-81d0-f71a741131b0">
+  <producedTypes>
+    <containerType typeId="a480497b-83b7-4597-8db6-bfc345c9431e" valueTypeId="7a01d692-76ac-4201-be4d-754341254ea5"/>
+  </producedTypes>
+  <name>Юрлицо</name>
+  <synonym>
+    <key>ru</key>
+    <value>Юрлицо</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.Контрагенты</types>
+    <types>CatalogRef.Организации</types>
+  </type>
+</mdclass:DefinedType>

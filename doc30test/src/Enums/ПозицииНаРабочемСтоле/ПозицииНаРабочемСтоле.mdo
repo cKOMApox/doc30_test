@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3fcdd88e-d215-4790-8e18-b88fcfd4b3ae">
+  <producedTypes>
+    <refType typeId="e27c5655-94c9-4daf-9305-f904228e4e83" valueTypeId="8f7a472f-efc4-4c7a-9a68-8490f0b63837"/>
+    <listType typeId="1292a94a-c1e1-409b-b25a-0e6c11208283" valueTypeId="6b6bdd11-24ca-4613-a152-ac7a22d3cd07"/>
+    <managerType typeId="1359cc45-ad66-4c78-9d4a-acb8ae5c72d8" valueTypeId="cb9165a9-b03a-4bb3-a27c-7090298c5920"/>
+  </producedTypes>
+  <name>ПозицииНаРабочемСтоле</name>
+  <synonym>
+    <key>ru</key>
+    <value>Позиции на рабочем столе</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="ce6e1f32-3d50-4f42-8bb2-906536dcef6e">
+    <name>БлокНавигации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Блок навигации</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="87efba0d-58d0-4c8a-90a4-e94722a9a8cf">
+    <name>Виджет1_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Виджет (1, 1)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ab0e826d-2c2f-4429-b746-e6b4b2c48d13">
+    <name>Виджет1_2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Виджет (1, 2)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="56fbbbcc-e990-4ca0-a7fe-1118833c269b">
+    <name>Виджет1_3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Виджет (1, 3)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e5a5fad8-932c-4d45-bf8b-1b8583f8821e">
+    <name>Виджет2_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Виджет (2, 1)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="04676bd5-88db-4a78-87e5-97bdfb8c7d17">
+    <name>Виджет2_2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Виджет (2, 2)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="8e449c3c-67f1-462c-bb16-65c6e01b0eb9">
+    <name>Виджет2_3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Виджет (2, 3)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="874a159d-3932-40ff-81b9-6550e73b29aa">
+    <name>Виджет3_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Виджет (3, 1)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="81f93288-1f36-4e6c-9f5c-2f23b6abc82f">
+    <name>Виджет3_2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Виджет (3, 2)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e86d16b3-9c52-47fa-987e-53be1f903d2f">
+    <name>Виджет3_3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Виджет (3, 3)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d0e3df04-0aff-4bea-8c5e-83a88207266e">
+    <name>Виджет4_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Виджет (4, 1)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b584729e-e732-47a9-aa79-f2e3258a1883">
+    <name>Виджет4_2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Виджет (4, 2)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="664b92ef-65be-4285-935b-9fc20f1ac453">
+    <name>Виджет4_3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Виджет (4, 3)</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

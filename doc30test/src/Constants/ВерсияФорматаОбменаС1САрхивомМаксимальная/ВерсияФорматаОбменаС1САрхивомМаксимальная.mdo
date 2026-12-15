@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a44f3e4b-3974-47fd-a8f5-a0a842b7a87e">
+  <producedTypes>
+    <managerType typeId="cf05dfc4-cca2-4802-a41a-c0ddb091ec36" valueTypeId="08ad3bbe-420c-4238-9591-412817cb42b7"/>
+    <valueManagerType typeId="8f7579f4-3892-4892-b28c-b82655f5a4cf" valueTypeId="1a7a495b-1d99-427f-99ec-55d402d6c13a"/>
+    <valueKeyType typeId="9aa4e299-5d4b-48a7-9d39-3fc59d76544c" valueTypeId="16b838d4-8664-4ecc-af5c-12c9fc5b25c9"/>
+  </producedTypes>
+  <name>ВерсияФорматаОбменаС1САрхивомМаксимальная</name>
+  <synonym>
+    <key>ru</key>
+    <value>Версия формата обмена, поддерживаемая в текущей конфигурации</value>
+  </synonym>
+  <comment>URI пространства имен максимального поддерживаемого формата</comment>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>250</length>
+    </stringQualifiers>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

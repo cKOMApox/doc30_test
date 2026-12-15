@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8e16f0ef-47f6-4d3b-ba0b-15be6fb40ecc">
+  <producedTypes>
+    <selectionType typeId="17ef6592-f1d5-41d7-8df7-4d42de2afeb3" valueTypeId="fa2ea0fe-9571-4e8e-a133-51e88c73dd33"/>
+    <listType typeId="1b3ae0e0-e715-45e3-bd46-dc20bf3bdb93" valueTypeId="fc878abd-6d26-4aaf-9b39-2a0afe9fd9bd"/>
+    <managerType typeId="ab9f26dd-ae33-4c9f-abe9-ad18b2938c61" valueTypeId="6c3c26e9-6fc1-4885-a37b-2bba739dfe92"/>
+    <recordSetType typeId="1bdb51b6-b66a-404b-b7f1-e7269b52e07a" valueTypeId="6432fe8e-e248-477f-ada1-c6381a002cec"/>
+    <recordKeyType typeId="4bd90991-6818-418a-afb9-726d8dde49e1" valueTypeId="76b649a9-8dab-4e47-b9b3-8c6ccc0ae8ab"/>
+    <recordType typeId="11fe91a0-cf0c-494f-b589-60eb1169f7ec" valueTypeId="4401528f-30ac-4d85-97f0-6d3e2f9ee775"/>
+    <recordManagerType typeId="3962853e-6d94-474e-9046-d4715a313194" valueTypeId="c7bd3405-a8ba-479c-ac9c-4d5002966b50"/>
+  </producedTypes>
+  <name>ДокументыКУдалениюКабинетСотрудника</name>
+  <synonym>
+    <key>ru</key>
+    <value>Документы к удалению кабинет сотрудника</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Документ к удалению в кабинете сотрудника</value>
+  </recordPresentation>
+  <dimensions uuid="eb92cae7-6ca7-4a02-bcd7-138694577c73">
+    <name>Документ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.СведенияОВнешнемПодписании</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

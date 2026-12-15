@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bf149d36-51d7-4f6b-a2e1-326a531ee28c">
+  <producedTypes>
+    <selectionType typeId="45179fa6-8c11-4bdc-9ede-43cfa17f8297" valueTypeId="4b6e4104-7a5b-4f21-b93d-6a0ba6a61638"/>
+    <listType typeId="3586e057-a39a-40b4-862c-95e4b267a174" valueTypeId="a6506b30-c8ae-4eb4-875d-4af4242b94c7"/>
+    <managerType typeId="d656b4eb-5997-4d72-a8aa-affe95050035" valueTypeId="0aa3a43f-7edb-4dba-b0e6-4543641bd258"/>
+    <recordSetType typeId="c2e4b77e-e03f-460e-a936-101da80c9962" valueTypeId="9c7d9e6c-2c7f-4f54-9409-ae32f67b71dc"/>
+    <recordKeyType typeId="b5268c3a-f2fb-4078-af97-47a297ddb70b" valueTypeId="fc011cde-f71e-4d28-92e6-74b1241ae5d7"/>
+    <recordType typeId="1e505dfc-0578-49de-a17d-d3ea14edcd74" valueTypeId="f34c8c46-0a6c-48c7-98d1-90a5ca48bb56"/>
+    <recordManagerType typeId="ee680a96-63b1-471d-9bc4-ebe90db30b70" valueTypeId="e2e2d8d1-a838-4d7d-a52b-4068f5c0e4a0"/>
+  </producedTypes>
+  <name>ТаймлистОшибкиРаботыССервисом</name>
+  <synonym>
+    <key>ru</key>
+    <value>Таймлист ошибки работы с сервисом</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <defaultListForm>InformationRegister.ТаймлистОшибкиРаботыССервисом.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="1f407a95-d199-4937-873f-d60de7cc25ec">
+    <name>Дата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="08f85acd-0c9b-4691-b6ec-b0b8e3b22145">
+    <name>КоличествоПопыток</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество попыток</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="01ed7566-96c4-41da-8ee2-d2c86eea002a">
+    <name>ТекстОшибки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текст ошибки</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="038be1c2-3570-4700-b9b9-289639e2d889">
+    <name>ВерсияФайла</name>
+    <synonym>
+      <key>ru</key>
+      <value>Версия файла</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВерсииФайлов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="4f89e965-56f1-4517-9d73-a82dec2c6395">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <commands uuid="988ec441-e156-474c-8bb6-376e586dca2c">
+    <name>ТаймлистОшибкиРаботыССервисом</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ошибки работы с сервисом</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:InformationRegister>

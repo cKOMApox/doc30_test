@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="820690c3-5484-4820-a5a4-61586d126e2f" extendedConfigurationObject="ae67bb20-cf6f-43c2-ac61-762b48efacf2">
+  <producedTypes>
+    <objectType typeId="cdd33e47-e68b-4c3d-aadf-ad83d46dc929" valueTypeId="e8e162f3-01c0-4cdc-a9b2-5bb2d71d7057"/>
+    <refType typeId="cdcdeaf5-3166-47bf-b62d-90425db6085c" valueTypeId="21256b4a-ed07-429a-88f4-222b4eaa098e"/>
+    <selectionType typeId="54b88acd-0298-4a7c-b6d0-29b123468286" valueTypeId="1ee9b475-b216-4ce8-bb4d-fc70f23dbfc9"/>
+    <listType typeId="fcbd8ced-fd1c-4627-a288-64a5d6987885" valueTypeId="7c8c1b16-a13f-4f1b-9427-c80d86864712"/>
+    <managerType typeId="517bbc5d-317d-488a-813a-c5aee5d269ce" valueTypeId="98769f44-1a8a-4559-80b9-3537373418f2"/>
+  </producedTypes>
+  <name>ВидыДокументов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <attributes uuid="1801695c-7618-4802-8d35-b3bff34d14c5">
+    <name>ППГ_ИспользуетсяЛистОзнакомления</name>
+    <synonym>
+      <key>ru</key>
+      <value>Использовать лист ознакомления</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="da5df937-ed69-4eba-9573-349998769a70">
+    <name>ППГ_ИспользоватьПодписаниеВSaby</name>
+    <synonym>
+      <key>ru</key>
+      <value>Использовать подписание в Saby</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="c0295c8c-eaf2-48fb-b2f1-c5f148799140">
+    <name>ППГ_ИспользоватьСписокСотрудников</name>
+    <synonym>
+      <key>ru</key>
+      <value>Использовать список сотрудников</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="d7b57edb-c003-46c9-bc58-fe515d1c9cfe">
+    <name>ППГ_ОбязательноеЗаполнениеСодержания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обязательное заполнение содержания</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="f8b4ff64-331e-4bf4-8687-594a0ef715d4">
+    <name>ППГ_ЯвляетсяДоверенностью</name>
+    <synonym>
+      <key>ru</key>
+      <value>Является доверенностью</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

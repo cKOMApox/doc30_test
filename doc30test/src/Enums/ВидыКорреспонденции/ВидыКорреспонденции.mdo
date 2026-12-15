@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d9f98861-520b-4437-b9b4-fa33deeb4ebb">
+  <producedTypes>
+    <refType typeId="94cc98d0-6275-475a-b648-8383448ba205" valueTypeId="1dd35a8f-2ef1-4042-af3e-3d80c9abafab"/>
+    <listType typeId="9bcf36cc-9123-4e15-a242-df7486d263e9" valueTypeId="5fd7d2af-d304-4457-a277-a29735d2f3fd"/>
+    <managerType typeId="1abb9839-d250-4387-b516-3993f85f6d44" valueTypeId="2fdc7047-d647-4174-a225-b3714a02ffbd"/>
+  </producedTypes>
+  <name>ВидыКорреспонденции</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды корреспонденции</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="fc07e0d3-4110-41e3-85eb-eca95619a88d">
+    <name>Входящая</name>
+    <synonym>
+      <key>ru</key>
+      <value>Входящая</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="8ff0ad08-43d7-43d1-862f-2402307991e2">
+    <name>Исходящая</name>
+    <synonym>
+      <key>ru</key>
+      <value>Исходящая</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d15dbe6f-5c75-4ae0-9ad3-5c9a9a4e3c15">
+  <name>СогласованиеВРежимеЗамечанийHTMLКлиент</name>
+  <synonym>
+    <key>ru</key>
+    <value>Согласование в режиме замечаний HTMLКлиент</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

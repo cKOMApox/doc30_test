@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="db906076-6a78-4e46-b5f3-bf662209f283">
+  <name>МК_ПоискПоШтрихкоду</name>
+  <synonym>
+    <key>ru</key>
+    <value>М к поиск по штрихкоду</value>
+  </synonym>
+</mdclass:CommonPicture>

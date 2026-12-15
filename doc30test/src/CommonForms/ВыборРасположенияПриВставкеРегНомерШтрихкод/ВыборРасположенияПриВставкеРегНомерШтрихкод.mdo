@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="81c9319e-4d42-42f3-a232-fc7a6f21ac27">
+  <name>ВыборРасположенияПриВставкеРегНомерШтрихкод</name>
+  <synonym>
+    <key>ru</key>
+    <value>Выбор расположения при вставке рег номер штрихкод</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+</mdclass:CommonForm>

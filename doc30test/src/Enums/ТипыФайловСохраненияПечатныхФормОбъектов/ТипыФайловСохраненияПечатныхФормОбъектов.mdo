@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c7b838c4-7585-4dbb-be23-47ec3a6d26fe">
+  <producedTypes>
+    <refType typeId="bd59a404-1e28-4910-8c58-06e743b18bb0" valueTypeId="f0433d5a-6a6a-49df-b450-95a7ea3847c9"/>
+    <listType typeId="5ce3d108-0770-48c3-b9cf-e278d0a2d823" valueTypeId="d8453fed-1199-41a3-b549-a67b36f334c2"/>
+    <managerType typeId="fa3a488c-9c6d-4502-b27c-9f80a517d31a" valueTypeId="6959c1f2-a794-4bc1-a199-a22ab877314e"/>
+  </producedTypes>
+  <name>ТипыФайловСохраненияПечатныхФормОбъектов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы файлов сохранения печатных форм объектов</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="eb86ccd7-a3ed-4ffa-b907-0aea68521b93">
+    <name>PDF_A_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>PDF/A-1 (Adobe Reader, архивный)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="beec82cd-8988-4efa-a98a-9a4330ecdaf5">
+    <name>PDF</name>
+    <synonym>
+      <key>ru</key>
+      <value>PDF (Adobe Reader)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="2a0a63e6-03a9-4fd1-a779-d877175cd99b">
+    <name>DOCX</name>
+    <synonym>
+      <key>ru</key>
+      <value>DOCX (Microsoft Word 2007)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f59565f7-a23c-4370-9cea-1ab2848771f3">
+    <name>XLSX</name>
+    <synonym>
+      <key>ru</key>
+      <value>XLSX (Microsoft Excel 2007)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="067aaa74-48db-4fc7-a80b-96925007e702">
+    <name>XLS</name>
+    <synonym>
+      <key>ru</key>
+      <value>XLS (Microsoft Excel)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="42c2e45b-89f8-4efb-abe1-9abcc2fbc465">
+    <name>HTML</name>
+    <synonym>
+      <key>ru</key>
+      <value>HTML</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="0584eaa2-4b57-4572-9e04-f4abcd7a37e0">
+    <name>MXL</name>
+    <synonym>
+      <key>ru</key>
+      <value>MXL (Табличный документ 1C:Предприятия)</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

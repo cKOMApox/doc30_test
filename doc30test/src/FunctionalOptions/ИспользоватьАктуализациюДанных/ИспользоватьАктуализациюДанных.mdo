@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ee1e90d8-fa77-404d-9526-018e537b5552">
+  <name>ИспользоватьАктуализациюДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать актуализацию данных</value>
+  </synonym>
+  <location>Constant.ИспользоватьАктуализациюДанных</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>InformationRegister.ПротоколАктуализацииДанных</content>
+  <content>Enum.ПравилаАктуализации</content>
+  <content>InformationRegister.ИсполнителиВместоНедействительных</content>
+</mdclass:FunctionalOption>

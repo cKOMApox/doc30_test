@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2dd617d5-a986-49b4-99c9-195f525b372f">
+  <name>НачальныйУзелЖизненногоЦиклаКрасный</name>
+  <synonym>
+    <key>ru</key>
+    <value>Начальный узел жизненного цикла красный</value>
+  </synonym>
+</mdclass:CommonPicture>

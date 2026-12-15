@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonTemplate xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ac2f0784-9383-4acd-8480-a6c174022790">
+  <name>КлассификаторОбращенийГраждан</name>
+  <synonym>
+    <key>ru</key>
+    <value>Классификатор обращений граждан</value>
+  </synonym>
+</mdclass:CommonTemplate>

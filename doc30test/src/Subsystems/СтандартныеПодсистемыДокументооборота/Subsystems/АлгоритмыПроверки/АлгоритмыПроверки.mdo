@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="60050a59-f192-4b8d-a34f-ebb66ca83e15">
+  <name>АлгоритмыПроверки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Алгоритмы проверки</value>
+  </synonym>
+  <content>Catalog.АлгоритмыПроверки</content>
+  <content>Enum.ТипыОбъектов</content>
+  <content>CommonModule.РаботаСАлгоритмамиПроверки</content>
+  <content>Enum.СпособыЗаданияУсловия</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

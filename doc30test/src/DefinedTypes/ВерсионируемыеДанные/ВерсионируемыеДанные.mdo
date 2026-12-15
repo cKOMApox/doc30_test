@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="83db1b00-e9e3-41da-8a59-47589dcfd618">
+  <producedTypes>
+    <containerType typeId="5d1dba8c-a53b-4334-ad62-baec2d367d0d" valueTypeId="4929d63f-d79a-44fe-9cfb-11695928a97a"/>
+  </producedTypes>
+  <name>ВерсионируемыеДанные</name>
+  <synonym>
+    <key>ru</key>
+    <value>Версионируемые данные</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.Алгоритмы</types>
+    <types>CatalogRef.Контроль</types>
+    <types>CatalogRef.Контрагенты</types>
+    <types>CatalogRef.Проекты</types>
+    <types>BusinessProcessRef.Исполнение</types>
+    <types>CatalogRef.ДолжностиКонтактныхЛиц</types>
+    <types>CatalogRef.ВидыПодразделений</types>
+    <types>CatalogRef.СтруктураПредприятия</types>
+    <types>CatalogRef.ЗамещающиеИПомощники</types>
+    <types>CatalogRef.ПротоколыМероприятий</types>
+    <types>CatalogRef.НастройкиДействийПодписания</types>
+    <types>CatalogRef.НастройкиДействийСогласования</types>
+    <types>BusinessProcessRef.Приглашение</types>
+    <types>CatalogRef.ПользовательскиеОбработчикиБизнесСобытий</types>
+    <types>CatalogRef.НастройкиДействийОзнакомления</types>
+    <types>CatalogRef.АвтоподстановкиДляОбъектов</types>
+    <types>CatalogRef.ПравилаОбработки</types>
+    <types>CatalogRef.РассылкиОтчетов</types>
+    <types>CatalogRef.СкриптыСхемДляКомплексныхПроцессов</types>
+    <types>CatalogRef.НастройкиДействийИсполнения</types>
+    <types>CatalogRef.СкриптыСхемДляОбработокОбъектов</types>
+    <types>CatalogRef.Должности</types>
+    <types>CatalogRef.СкриптыУсловийСхемДляКомплексныхПроцессов</types>
+    <types>BusinessProcessRef.Утверждение</types>
+    <types>DocumentRef.Корреспонденция</types>
+    <types>CatalogRef.ДокументыПредприятия</types>
+    <types>CatalogRef.ТематикиДокументов</types>
+    <types>BusinessProcessRef.КомплексныйПроцесс</types>
+    <types>CatalogRef.НастройкиДоступностиПоСостоянию</types>
+    <types>CatalogRef.Организации</types>
+    <types>CatalogRef.НастройкиДействийУтверждения</types>
+    <types>BusinessProcessRef.Подписание</types>
+    <types>BusinessProcessRef.Рассмотрение</types>
+    <types>CatalogRef.АвтоподстановкиДляПроцессов</types>
+    <types>CatalogRef.Мероприятия</types>
+    <types>CatalogRef.КонтактныеЛица</types>
+    <types>CatalogRef.ПроектныеЗадачи</types>
+    <types>BusinessProcessRef.Согласование</types>
+    <types>CatalogRef.НастройкиДействийРегистрации</types>
+    <types>BusinessProcessRef.Ознакомление</types>
+    <types>BusinessProcessRef.Регистрация</types>
+    <types>CatalogRef.ШаблоныЗадач</types>
+  </type>
+</mdclass:DefinedType>

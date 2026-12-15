@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d001bb52-faad-41a2-8591-c4c4554c4799">
+  <producedTypes>
+    <managerType typeId="87de9fda-9201-4cbc-894f-b4a0304d28a5" valueTypeId="06ac61f2-ab8b-4e86-9b7e-0e1f52896e14"/>
+    <valueManagerType typeId="43492bc0-ebba-47ef-885a-b83eb868d2a2" valueTypeId="1ddf87ab-c9a3-48a4-848e-465cef065f43"/>
+    <valueKeyType typeId="097d234b-de07-4a1e-a70c-b466b3a0368c" valueTypeId="c0ef9a75-8dd6-4912-bf87-ee0961e4a981"/>
+  </producedTypes>
+  <name>РазрешитьГрупповоеВыполнениеЗадачСЭП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Разрешить групповое выполнение задач с ЭП</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

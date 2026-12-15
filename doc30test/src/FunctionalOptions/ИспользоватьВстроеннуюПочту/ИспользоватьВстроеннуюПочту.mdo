@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="68987eec-e3a8-4e4b-a898-9d661cfc8d6a">
+  <name>ИспользоватьВстроеннуюПочту</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать встроенную почту</value>
+  </synonym>
+  <location>Constant.ИспользоватьВстроеннуюПочту</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>InformationRegister.СведенияОбАдресатах</content>
+  <content>Catalog.АдресатыПочтовыхСообщений</content>
+  <content>Catalog.ПапкиПоиска</content>
+  <content>Catalog.ПравилаОбработкиПисем</content>
+  <content>InformationRegister.ИспользованиеАдресатовПользователями</content>
+  <content>Constant.ПериодХраненияHTMLПредставленияСодержанияПисем</content>
+  <content>Catalog.СпискиАдресовЭлектроннойПочты</content>
+  <content>Constant.ВидЦитированияПриОтветеВФорматеHTML</content>
+  <content>Constant.СворачиватьПрефиксОтветаИПересылкиВТемеПисьма</content>
+  <content>DataProcessor.ПоискПисемПоРеквизитам</content>
+  <content>Enum.ВидыУсловийПоискаПисем</content>
+  <content>Catalog.ЛичныеАдресаты</content>
+  <content>InformationRegister.ПотокиПроверкиПочты</content>
+  <content>InformationRegister.ОбработанныеУчетныеЗаписи</content>
+  <content>InformationRegister.ПротоколДоставкиПочты</content>
+  <content>Catalog.СлужебныйДляОткрытияСпискаПисем</content>
+  <content>Enum.ФорматыОтветныхИПересылаемыхПисем</content>
+  <content>InformationRegister.КоличествоПисемВПапкахДвижения</content>
+  <content>InformationRegister.КоличествоПисемВПапкахИтоги</content>
+  <content>Constant.МаксимальноеЧислоПотоковДляПолучения</content>
+  <content>InformationRegister.ПриемкаВнешнейПочты</content>
+  <content>InformationRegister.СтатусФоновыхЗаданийПолученияПочты</content>
+  <content>InformationRegister.СтатусФоновыхЗаданийПроверкиПочты</content>
+  <content>CommonCommand.ЭлектроннаяПочта</content>
+  <content>InformationRegister.ОчередьВнутреннейПриемкиПисем</content>
+  <content>InformationRegister.СостоянияФоновыхЗаданийПриемкиВнутреннейМаршрутизации</content>
+</mdclass:FunctionalOption>

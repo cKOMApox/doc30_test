@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="facd2490-a6db-4b54-89c7-140fa8576c03">
+  <producedTypes>
+    <containerType typeId="62ee7c9b-9d0f-427d-a638-4c379d966aea" valueTypeId="ac09ae16-4955-4238-a887-f0bb87223ed8"/>
+  </producedTypes>
+  <name>ОбъектДоступаАдреснойКниги</name>
+  <synonym>
+    <key>ru</key>
+    <value>Объект доступа адресной книги</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.Сотрудники</types>
+    <types>CatalogRef.Контрагенты</types>
+    <types>CatalogRef.Проекты</types>
+    <types>CatalogRef.СтруктураПредприятия</types>
+    <types>CatalogRef.РабочиеГруппы</types>
+    <types>CatalogRef.Пользователи</types>
+    <types>CatalogRef.Организации</types>
+    <types>CatalogRef.ГруппыКонтактовПользователей</types>
+    <types>CatalogRef.ПапкиПроектов</types>
+    <types>CatalogRef.Мероприятия</types>
+    <types>CatalogRef.ПапкиМероприятий</types>
+  </type>
+</mdclass:DefinedType>

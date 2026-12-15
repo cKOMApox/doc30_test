@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1e41dc16-6f12-4cfd-b71d-fd3c7efe48e0">
+  <producedTypes>
+    <containerType typeId="9ea31b6f-0684-4f4e-88c9-4c674559a1de" valueTypeId="cd623ab1-77b3-41aa-8129-aa827311cbcb"/>
+  </producedTypes>
+  <name>РезультатыВыполненияДействий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Результаты выполнения действий</value>
+  </synonym>
+  <type>
+    <types>EnumRef.РезультатыРассмотрения</types>
+    <types>EnumRef.РезультатыПроверки</types>
+    <types>EnumRef.РезультатыОзнакомления</types>
+    <types>EnumRef.РезультатыУтверждения</types>
+    <types>EnumRef.РезультатыИсполнения</types>
+    <types>EnumRef.РезультатыПодписания</types>
+    <types>EnumRef.РезультатыРегистрации</types>
+    <types>EnumRef.РезультатыСогласования</types>
+  </type>
+</mdclass:DefinedType>

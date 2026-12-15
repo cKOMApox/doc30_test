@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a87d1901-ead5-4a9d-add4-df15907db71c">
+  <producedTypes>
+    <containerType typeId="3a6b23ad-9c84-4351-913d-f3e9f8741195" valueTypeId="86b2d839-41fd-4b8f-b1a7-ab11c9e3a792"/>
+  </producedTypes>
+  <name>ВидОбъектаСОбработкой</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вид объекта с обработкой</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.ВидыМероприятий</types>
+    <types>CatalogRef.ВидыДокументов</types>
+  </type>
+</mdclass:DefinedType>

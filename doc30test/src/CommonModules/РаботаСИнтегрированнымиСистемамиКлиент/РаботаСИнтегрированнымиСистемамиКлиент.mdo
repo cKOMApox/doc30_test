@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6c195b4f-b3e7-4a30-b9b1-67ad8fc991fd">
+  <name>РаботаСИнтегрированнымиСистемамиКлиент</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работа с интегрированными системами клиент</value>
+  </synonym>
+  <comment>Предназначен для взаимодействия с БИД</comment>
+  <clientManagedApplication>true</clientManagedApplication>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

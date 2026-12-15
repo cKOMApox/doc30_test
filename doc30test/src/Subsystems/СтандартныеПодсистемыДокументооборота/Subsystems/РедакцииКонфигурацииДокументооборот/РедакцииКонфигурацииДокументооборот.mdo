@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8636ff61-c8b2-43cd-8f4b-2c21987041e6">
+  <name>РедакцииКонфигурацииДокументооборот</name>
+  <synonym>
+    <key>ru</key>
+    <value>Редакции конфигурации &quot;Документооборот&quot;</value>
+  </synonym>
+  <comment>Объекты, отличающиеся в разных редакциях ДО</comment>
+  <content>CommonModule.РедакцииКонфигурацииСлужебный</content>
+  <content>CommonModule.РедакцииКонфигурацииКлиентСервер</content>
+  <content>CommonModule.РедакцииКонфигурации</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="64149f4f-5d66-4078-93a0-00b84ae196ef">
+  <name>ИспользоватьГрифыДоступа</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать грифы доступа</value>
+  </synonym>
+  <location>Constant.ИспользоватьГрифыДоступа</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.ГрифыДоступа</content>
+  <content>Constant.ГрифДоступаПоУмолчанию</content>
+  <content>Catalog.ДокументыПредприятия.Attribute.ГрифДоступа</content>
+  <content>Catalog.ШаблоныДокументов.Attribute.ГрифДоступа</content>
+  <content>Catalog.Мероприятия.Attribute.ГрифДоступа</content>
+  <content>Catalog.Проекты.Attribute.ГрифДоступа</content>
+  <content>InformationRegister.ДанныеДокументовПредприятия.Resource.ГрифДоступа</content>
+  <content>InformationRegister.ГрифыДоступаДля1СШтамп</content>
+</mdclass:FunctionalOption>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="37dd4a77-fbf1-4ade-ac7c-b6ce0e0ebdf3">
+  <producedTypes>
+    <managerType typeId="e6329a5f-9e0c-4d97-a34e-6e4e6bf4fb45" valueTypeId="feb14dd6-fee9-4aa8-8a31-b918f37accfb"/>
+    <valueManagerType typeId="affa8769-5dd5-45bc-93b1-955f7d7395d3" valueTypeId="09a1465d-740c-4045-8bf5-a508f3cb702f"/>
+    <valueKeyType typeId="cbf14d90-e090-4ba3-894f-87dca8f1c2e4" valueTypeId="cd174f4a-0ff6-4c7d-b1be-c4bd36081ea2"/>
+  </producedTypes>
+  <name>ПоследняяАктивностьОбработчикаЗаданийНаКлиенте</name>
+  <synonym>
+    <key>ru</key>
+    <value>Последняя активность обработчика заданий на клиенте</value>
+  </synonym>
+  <type>
+    <types>Date</types>
+    <dateQualifiers/>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

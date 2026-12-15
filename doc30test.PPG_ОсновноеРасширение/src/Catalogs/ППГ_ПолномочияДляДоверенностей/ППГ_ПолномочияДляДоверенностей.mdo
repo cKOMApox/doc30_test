@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="25f771a8-b9ed-4e19-bcdb-ab603e65ac67">
+  <producedTypes>
+    <objectType typeId="503303cb-f486-4144-b261-417f61ffc10d" valueTypeId="c64a953e-230f-48d0-b23d-6ebd5870390c"/>
+    <refType typeId="a279c284-319a-4bde-bd1f-9aee6a9649e3" valueTypeId="f8050313-4c83-41ce-8390-62bcd0a4ff2b"/>
+    <selectionType typeId="9910e05b-7455-48d8-b6a6-e9442dae34c4" valueTypeId="ef5d4bcb-debb-4bd2-8aba-a65068354458"/>
+    <listType typeId="59bd1927-02a6-480e-b5ca-dbf7ecf94087" valueTypeId="d88c2492-4749-4af7-820d-a2f412e606a3"/>
+    <managerType typeId="7b38362c-600b-4685-b89b-ef4c4fb70438" valueTypeId="ee586898-d58b-4390-86ad-6a842bc51c47"/>
+  </producedTypes>
+  <name>ППГ_ПолномочияДляДоверенностей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Полномочия (ППГ)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ППГ_ПолномочияДляДоверенностей.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ППГ_ПолномочияДляДоверенностей.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>3</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ППГ_ПолномочияДляДоверенностей.Form.ФормаЭлемента</defaultObjectForm>
+  <attributes uuid="e10c543d-ccdc-4612-9de6-9532e0944508">
+    <name>Действует</name>
+    <synonym>
+      <key>ru</key>
+      <value>Действует</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="7e290eab-1b90-4a47-973b-875806913daa">
+    <name>ТекстПолномочия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текст полномочия</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="6cf4f3c1-2c02-47e9-bfba-7396474443bb">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1024</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="e3790750-28cc-41ed-a8d6-71d87c8e8ed7">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7a9ffb7f-f4d1-40ce-a798-df71315f6fdc">
+  <producedTypes>
+    <managerType typeId="e38048f3-51df-450d-8f46-7dc1cc589935" valueTypeId="de01ae88-ee4e-405f-b328-c55209deb2a0"/>
+    <valueManagerType typeId="e7992aca-190c-4e93-bace-a3b5095b0ec2" valueTypeId="df1a3189-c5bd-4628-b2a2-3c24ee34d245"/>
+    <valueKeyType typeId="28a3d167-1bbe-44e0-b8ac-b5965929708d" valueTypeId="4d226274-3eca-4d8b-ad99-938bf2250e41"/>
+  </producedTypes>
+  <name>ПериодКонтроляПроблемВыполненияЗаданий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Период контроля проблем выполнения заданий</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>4</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

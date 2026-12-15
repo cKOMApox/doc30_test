@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="99cd378b-6bdd-4b11-b264-fa6efc247e81">
+  <name>ОрфографияВызовСервера</name>
+  <synonym>
+    <key>ru</key>
+    <value>Орфография вызов сервера</value>
+  </synonym>
+  <server>true</server>
+  <serverCall>true</serverCall>
+</mdclass:CommonModule>

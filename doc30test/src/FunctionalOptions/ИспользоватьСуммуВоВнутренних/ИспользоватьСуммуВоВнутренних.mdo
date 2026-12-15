@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="78aacd69-e375-4178-b25f-3598a42f2de0">
+  <name>ИспользоватьСуммуВоВнутренних</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать сумму во внутренних</value>
+  </synonym>
+  <location>Catalog.ВидыДокументов.Attribute.УчитыватьСуммуДокумента</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.ДокументыПредприятия.Attribute.Сумма</content>
+  <content>Catalog.ДокументыПредприятия.Attribute.Валюта</content>
+  <content>InformationRegister.ДанныеДокументовПредприятия.Resource.Валюта</content>
+  <content>InformationRegister.ДанныеДокументовПредприятия.Resource.Сумма</content>
+  <content>Catalog.ДокументыПредприятия.Attribute.СуммаНДС</content>
+  <content>Catalog.ДокументыПредприятия.Attribute.СуммаНДСПрописью</content>
+  <content>Catalog.ДокументыПредприятия.Attribute.СуммаПрописью</content>
+</mdclass:FunctionalOption>

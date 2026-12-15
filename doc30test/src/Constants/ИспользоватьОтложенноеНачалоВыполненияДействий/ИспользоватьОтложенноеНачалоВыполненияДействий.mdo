@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e595f327-8679-4a07-9b9b-c7af870b7db3">
+  <producedTypes>
+    <managerType typeId="652fa73b-e95e-4553-a57a-18dc95d0f1e5" valueTypeId="cc82f125-f539-4350-8398-5068a3cc4b5c"/>
+    <valueManagerType typeId="5082afa4-b8c1-4f0a-bd5e-ddd54413621c" valueTypeId="bfc2d1c3-fb36-4333-a13a-d987f1fae8a1"/>
+    <valueKeyType typeId="cb56f2ae-4461-4c51-a082-86ea5b2635ef" valueTypeId="f240f01a-c00f-4a9c-99d7-a57ce328bade"/>
+  </producedTypes>
+  <name>ИспользоватьОтложенноеНачалоВыполненияДействий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать отложенное начало выполнения действий</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <toolTip>
+    <key>ru</key>
+    <value>Позволяет запускать действие в работу с задержкой, отложено</value>
+  </toolTip>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="52d197a9-aecc-4253-897c-2342c61b20bb" extendedConfigurationObject="59d37854-c269-4802-99fc-3817b87eb3c1">
+  <producedTypes>
+    <objectType typeId="4e258768-4709-4d8d-b009-874c9c7416c9" valueTypeId="64c58598-9c2f-401e-81a1-5b94e42f6e32"/>
+    <refType typeId="2e24f218-b27b-4b3e-8b5f-3225b3a6d753" valueTypeId="d589cc5f-23bd-486f-9269-2377132c06ad"/>
+    <selectionType typeId="65af5062-cda4-4c85-a8eb-70473a5ae1ae" valueTypeId="d32fe3b2-7037-481d-8e76-1fb749f47c02"/>
+    <listType typeId="1d9b99ab-7a63-4f09-8cac-65b0fd11d473" valueTypeId="fed59371-cee0-426f-a794-864cb7542271"/>
+    <managerType typeId="0f3d4e07-0217-41e3-b23b-2cec5fa0fbf0" valueTypeId="37938e61-a69d-4104-bbdb-5e28c75fa55c"/>
+  </producedTypes>
+  <name>Сотрудники</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <attributes uuid="f44b50ce-8831-4327-b460-054313db7064">
+    <name>ППГ_ТабельныйНомер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Табельный номер</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="656ef23e-b1e1-4451-a5ff-78e01689bb4d">
+    <name>ИдентификаторЗУП</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор ЗУП</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>128</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cfebb9be-0135-4a8b-8e35-c2f3be49b87c">
+  <name>СостояниеЗадачиЧерновик</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояние задачи черновик</value>
+  </synonym>
+</mdclass:CommonPicture>

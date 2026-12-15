@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="301f8153-34a6-499c-8dc8-7fa792cc3cca">
+  <name>ОбращенияГраждан</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обращения граждан</value>
+  </synonym>
+  <content>CommonModule.ПодборИзКлассификатораОбращенийГражданВызовСервера</content>
+  <content>CommonModule.ПодборИзКлассификатораОбращенийГражданКлиент</content>
+  <content>CommonModule.ПодборИзКлассификатораОбращенийГражданСервер</content>
+  <content>CommonModule.РаботаСОбращениямиВызовСервера</content>
+  <content>CommonModule.РаботаСОбращениямиКлиент</content>
+  <content>CommonModule.РаботаСОбращениями</content>
+  <content>Report.ОбращенияГраждан</content>
+  <content>Report.РегламентированныйОтчетПоРезультатамРассмотренияОбращений</content>
+  <content>FunctionalOption.ВестиУчетОбращенийГраждан</content>
+  <content>FunctionalOption.РегламентированныйУчетОбращений</content>
+  <content>FunctionalOption.УчитыватьКакОбращениеГраждан</content>
+  <content>CommonForm.ПомощникВыбораВопроса</content>
+  <content>CommonTemplate.КлассификаторОбращенийГраждан_2018</content>
+  <content>CommonTemplate.КлассификаторОбращенийГраждан_2017</content>
+  <content>CommonTemplate.КлассификаторОбращенийГражданУправленияПрезидента_2018</content>
+  <content>CommonTemplate.КлассификаторОбращенийГражданУправленияПрезидента_2017</content>
+  <content>Constant.АктуализироватьКлассификаторОбращенийГраждан</content>
+  <content>Constant.ВестиУчетОбращенийГраждан</content>
+  <content>Constant.ДатаРедакцииКлассификатораОбращенийГраждан</content>
+  <content>Constant.РегламентированныйУчетОбращений</content>
+  <content>StyleItem.ПовторноеОбращение</content>
+  <content>Catalog.ВопросыОбращений</content>
+  <content>Catalog.РазделыОбращений</content>
+  <content>Catalog.ТематикиОбращений</content>
+  <content>Catalog.ТемыОбращений</content>
+  <content>Enum.ВидыОбращенийГраждан</content>
+  <content>Enum.РезультатыРассмотренияОбращений</content>
+  <content>Enum.СпособыВыборкиОбращений</content>
+  <content>Enum.СпособыВыгрузкиОбращений</content>
+  <content>DataProcessor.ОбновлениеКлассификатораОбращенийГраждан</content>
+  <content>DataProcessor.ЗагрузкаКлассификатораОбращенийГраждан</content>
+  <content>Constant.ДатаПроверкиНаличияВопросов</content>
+  <content>Document.ВыгрузкаВССТУ</content>
+  <content>Role.ФормированиеИВыгрузкаОтчетовВССТУ</content>
+  <content>CommonModule.РаботаСОбращениямиКлиентСервер</content>
+  <content>Constant.ВремяХраненияЖурналаВыгрузокВССТУ</content>
+  <content>CommonTemplate.КлассификаторОбращенийГраждан</content>
+  <content>CommonTemplate.КлассификаторОбращенийГражданУправленияПрезидента</content>
+  <content>CommonForm.СозданиеДокументаПоШаблону</content>
+  <content>StyleItem.ОченьБольшойЗаголовокНаФорме</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

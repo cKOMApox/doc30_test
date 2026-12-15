@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bf80ce43-a874-494c-bac1-86317b0a6dd9">
+  <producedTypes>
+    <selectionType typeId="697e2636-1a23-4ba8-a867-ead7b6365528" valueTypeId="a5382ed2-b4b4-40fd-85b1-af92fca2e29f"/>
+    <listType typeId="5f8a7ffa-4309-4294-a8a7-7f191d281d73" valueTypeId="51019294-099a-4086-a42a-20d8cb2fbe8e"/>
+    <managerType typeId="e4124064-d9e3-47cb-a5e1-468b2d25e9e9" valueTypeId="e68eda3a-45d2-492a-98b2-04337c20826f"/>
+    <recordSetType typeId="3aa3d8d6-b7b5-413b-a742-6ef5a3e44d1d" valueTypeId="a3035b69-ac16-4fbb-9624-b702cf49148f"/>
+    <recordKeyType typeId="746c8871-0608-4eac-b326-2fa12472196e" valueTypeId="be9648cd-fe15-49a7-88b8-a6c6722a3859"/>
+    <recordType typeId="9ff6bedc-87e8-4066-a515-b62ba59c1482" valueTypeId="98083f3f-e696-4746-a085-ba338ab6cbb7"/>
+  </producedTypes>
+  <name>КоличествоМоихДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Количество моих документов</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>RecordType</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="c37c5b68-33a8-4237-a6b6-7b730f01e1e4">
+    <name>БезОтвета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Без ответа</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="70fe46af-a9bc-4b15-99b9-7883f6dd7d1f">
+    <name>Всего</name>
+    <synonym>
+      <key>ru</key>
+      <value>Всего</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="60c396b3-4bce-4e95-8cad-fe5492534c3a">
+    <name>Истекающих</name>
+    <synonym>
+      <key>ru</key>
+      <value>Истекающих</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="abf4a9f8-0dcf-40ab-ab0b-8a715a079f12">
+    <name>Просроченных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Просроченных</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="4687b5d2-0158-4b47-bf15-a74cd9d23ab9">
+    <name>ДобавленВручную</name>
+    <synonym>
+      <key>ru</key>
+      <value>Добавлен вручную</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="24428d81-1e69-4001-b285-b290a7c09ddc">
+    <name>НазначенаЗадачаМне</name>
+    <synonym>
+      <key>ru</key>
+      <value>Назначена задача мне</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="04af3981-834e-4dad-bf07-9adee0d0fd90">
+    <name>ОтправленаЗадачаОтМеня</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отправлена задача от меня</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="87f60d9f-8101-4907-8128-2e187f913f57">
+    <name>Пользователь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пользователь</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="145051ee-8fc2-4475-9e9a-95ff138e012d">
+    <name>Проект</name>
+    <synonym>
+      <key>ru</key>
+      <value>Проект</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Проекты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="732fcfe1-2555-453a-999a-71760805524e">
+    <name>ЯвляюсьАвторомДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Являюсь автором документа</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="6104a039-6b0b-497f-bde6-ef4e00406894">
+    <name>ЯвляюсьАвторомУтвержденияДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Являюсь автором утверждения документа</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="a614df39-42eb-41e3-ac17-18e20332eca9">
+    <name>ЯвляюсьОтветственнымЗаДокумент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Являюсь ответственным за документ</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="cf62f4a9-8760-4831-a937-aa3f51cc551b">
+    <name>ЯвляюсьПодписантомДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Являюсь подписантом документа</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

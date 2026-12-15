@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="40e0fcb2-5ce3-4366-ad3c-7fdd8adb04b5">
+  <producedTypes>
+    <containerType typeId="018bcbb7-9495-4749-9052-3df1f40217f5" valueTypeId="d04d8cc6-f7b7-49b8-b338-a4b501d2157e"/>
+  </producedTypes>
+  <name>ПриложениеЗадач</name>
+  <synonym>
+    <key>ru</key>
+    <value>Приложение задач</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.ТемыОбсуждений</types>
+    <types>CatalogRef.Сотрудники</types>
+    <types>CatalogRef.Контрагенты</types>
+    <types>CatalogRef.Проекты</types>
+    <types>CatalogRef.ПротоколыМероприятий</types>
+    <types>DocumentRef.ВходящееПисьмо</types>
+    <types>DocumentRef.ИсходящееПисьмо</types>
+    <types>CatalogRef.Файлы</types>
+    <types>DocumentRef.Бронь</types>
+    <types>CatalogRef.ДокументыПредприятия</types>
+    <types>CatalogRef.СообщенияОбсуждений</types>
+    <types>CatalogRef.Мероприятия</types>
+    <types>CatalogRef.ПроектныеЗадачи</types>
+  </type>
+</mdclass:DefinedType>

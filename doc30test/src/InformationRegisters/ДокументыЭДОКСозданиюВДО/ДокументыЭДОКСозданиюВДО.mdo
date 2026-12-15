@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d6900aea-27e0-404f-93f2-c506fea325e9">
+  <producedTypes>
+    <selectionType typeId="7fc5f820-1762-4e80-bd40-3bbc7a032feb" valueTypeId="305c8341-ffe0-406a-8441-ff56536ffd10"/>
+    <listType typeId="4695cd19-6af8-4ac9-a152-ac3e7537c332" valueTypeId="2d844a35-6db1-4a59-8588-b45107069c94"/>
+    <managerType typeId="c315f695-eac4-4cde-9ac0-1a0d2aaa1d54" valueTypeId="544594a2-8a66-47f2-ae1a-4c18f6194f7b"/>
+    <recordSetType typeId="e95eff0c-e843-451a-bbb3-e3d248205e6c" valueTypeId="d263f385-fb0e-426c-9cfa-b46307914059"/>
+    <recordKeyType typeId="23f85bb2-bf90-474d-be2e-570badd0f339" valueTypeId="7882d4d7-e146-4028-ab3f-eba8733fd927"/>
+    <recordType typeId="e8e64df6-f4d8-4bb8-bd1a-81231351cff0" valueTypeId="44b6431f-0263-4532-b907-e8bfa057c835"/>
+    <recordManagerType typeId="e68a2c27-3916-463c-86c9-e43895afcc7c" valueTypeId="8e78af27-3042-4af6-8643-5b078c2f8791"/>
+  </producedTypes>
+  <name>ДокументыЭДОКСозданиюВДО</name>
+  <synonym>
+    <key>ru</key>
+    <value>Документы ЭДО к созданию в ДО</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.ДокументыЭДОКСозданиюВДО.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.ДокументыЭДОКСозданиюВДО.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="2a4a6ba9-ca55-450d-a2c9-c7891971be92">
+    <name>АвтоматическоеСоздание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Автоматическое создание</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="1480b550-a5de-462c-b471-5bbbb6dbf0b9">
+    <name>КоличествоПопытокОбработки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество попыток обработки</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>2</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="0c042bdb-e134-4faa-a549-1b101e6ede6f">
+    <name>ДокументЭДО</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ ЭДО</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ЭлектронныйДокументВходящийЭДО</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="f3f0b2c0-2279-4bf1-97c7-c87ef5dd4ab7">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="d772b7b8-f564-4c29-a15a-c170af3e6685">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

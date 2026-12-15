@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3cc2a930-7cf7-4255-9524-7a33cbb11d1b">
+  <producedTypes>
+    <managerType typeId="c9976529-3062-4e27-9a7f-9cc536c478f5" valueTypeId="deacfc27-b7cb-4c67-968d-84cf4a37bcf1"/>
+    <valueManagerType typeId="c2e21daa-7ea2-4817-a24e-3d206819e676" valueTypeId="3c03d820-337a-4529-81dd-70320b48303f"/>
+    <valueKeyType typeId="e519e86a-1db1-423d-b15c-05adadbe1bbc" valueTypeId="8d27bf85-2e85-4202-a2f6-b3fa8be4ea82"/>
+  </producedTypes>
+  <name>ИспользоватьПапкиМероприятий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать папки мероприятий</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

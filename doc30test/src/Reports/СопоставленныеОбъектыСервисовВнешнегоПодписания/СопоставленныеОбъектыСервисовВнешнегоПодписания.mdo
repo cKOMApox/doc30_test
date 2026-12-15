@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b507a883-4b7e-4d89-bef1-03b0eb3a7b75">
+  <producedTypes>
+    <objectType typeId="e9507cd4-4418-4a49-986d-99ae8ce30ce5" valueTypeId="2aa0aeef-a230-4c0d-8a63-e36484de6d40"/>
+    <managerType typeId="70f9e3b1-0ccf-47a4-893f-4f3b6ee57a13" valueTypeId="2ead8f19-72a8-4b1b-b07c-950a369573ed"/>
+  </producedTypes>
+  <name>СопоставленныеОбъектыСервисовВнешнегоПодписания</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сопоставленные объекты сервисов внешнего подписания</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>CommonForm.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.СопоставленныеОбъектыСервисовВнешнегоПодписания.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <defaultSettingsForm>CommonForm.ФормаНастроекОтчета</defaultSettingsForm>
+  <defaultVariantForm>CommonForm.ФормаВариантаОтчета</defaultVariantForm>
+  <variantsStorage>SettingsStorage.ХранилищеВариантовОтчетов</variantsStorage>
+  <templates uuid="8eb1f433-e165-460d-82be-3bb5a2630214">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

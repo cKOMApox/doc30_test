@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d459e273-bff1-434b-98bb-9f9752abf99f">
+  <name>КомплексныйПроцесс</name>
+  <synonym>
+    <key>ru</key>
+    <value>Комплексный процесс</value>
+  </synonym>
+  <content>BusinessProcess.КомплексныйПроцесс</content>
+  <content>CommonModule.РаботаСКомплекснымиБизнесПроцессамиКлиент</content>
+  <content>CommonModule.РаботаСКомплекснымиБизнесПроцессамиКлиентПереопределяемый</content>
+  <content>CommonModule.РаботаСКомплекснымиБизнесПроцессамиКлиентСервер</content>
+  <content>CommonModule.РаботаСКомплекснымиБизнесПроцессамиСервер</content>
+  <content>CommonModule.РаботаСКомплекснымиБизнесПроцессамиСерверПереопределяемый</content>
+  <content>Catalog.УдалитьСхемыКомплексныхПроцессов</content>
+  <content>Enum.УдалитьТипыЭлементовСхемыКомплексногоПроцесса</content>
+  <content>DefinedType.ДействиеКомплексногоПроцесса</content>
+  <content>DefinedType.ШаблонДействияКомплексногоПроцесса</content>
+  <content>Catalog.ШаблоныКомплексныхБизнесПроцессов</content>
+  <content>CommonModule.РаботаСКомплекснымиБизнесПроцессамиВызовСервера</content>
+  <content>Enum.УдалитьТипыУсловийКомплексныхПроцессов</content>
+  <content>Enum.РезультатыВыполненияДействийКомплексныхПроцессов</content>
+  <content>CommonForm.ВыборВариантаНастройкиКомплексногоПроцесса</content>
+  <content>InformationRegister.УдалитьСкриптыСхемКомплексныхПроцессов</content>
+  <content>CommonTemplate.СхемаКомплексногоПроцесса</content>
+  <content>CommonTemplate.КарточкаКомплексногоПроцесса</content>
+  <content>EventSubscription.ЗадачаКомплексногоПроцессаПриВыполнении</content>
+  <content>CommonForm.НастройкаПредшественниковЭтапаКомплексногоПроцесса</content>
+  <content>CommonCommand.ПечатьКарточкиКомплексногоПроцесса</content>
+  <content>CommonCommand.ПечатьСхемыКомплексногоПроцесса</content>
+  <content>Catalog.СкриптыСхемДляКомплексныхПроцессов</content>
+  <content>Catalog.СкриптыУсловийСхемДляКомплексныхПроцессов</content>
+  <content>Catalog.ПараметрыСхемДляКомплексныхПроцессов</content>
+  <content>CommonModule.РаботаСКомплекснымиБизнесПроцессамиКлиентПовтИсп</content>
+  <content>CommonTemplate.СтруктураУсловияСхемыКомплексногоПроцесса</content>
+  <content>CommonModule.РаботаСКомплекснымиБизнесПроцессамиСобытия</content>
+  <content>CommonForm.НастройкаУсловияСхемыДляКомплексногоПроцесса</content>
+  <content>CommonForm.ВыборРезультатаВыполненияДействияСхемыДляКомплексногоПроцесса</content>
+  <content>CommonForm.ПредупреждениеОПрерыванииПроцессовЭлементовСхемы</content>
+  <content>CommonForm.ВводПричиныПрерыванияПроцессовЭлементовСхемы</content>
+  <content>CommonForm.РедактированиеПредметаЗаполненияКомплексногоПроцесса</content>
+  <content>Enum.УсловияРассмотренияПредшественниковЭтапа</content>
+  <content>FunctionalOption.РассчитыватьСрокКомплексныхПроцессов</content>
+  <content>Constant.РассчитыватьСрокКомплексныхПроцессов</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота.Subsystem.БизнесПроцессыИЗадачи</parentSubsystem>
+</mdclass:Subsystem>

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c0c46e21-e76f-4292-a48b-7d2998be151e">
+  <producedTypes>
+    <selectionType typeId="deaaf36a-38da-427d-a5ef-d5f1ed4d8df6" valueTypeId="0b9b8791-923c-4743-a1b9-c6acf4a5a729"/>
+    <listType typeId="3afd864e-5fda-438b-bdfb-100b66f3c15f" valueTypeId="84929d27-9800-4289-a9b1-84a340631269"/>
+    <managerType typeId="ae56d4cd-514c-485b-8944-916063bd6a6b" valueTypeId="5d7a6547-be1d-4b5e-b67b-72ae6eb2c17c"/>
+    <recordSetType typeId="9d63e36d-0b36-4a39-856b-ae0f1692a3fe" valueTypeId="663d040b-ee3a-49e4-a464-2c3d17943579"/>
+    <recordKeyType typeId="108d820a-4b72-41e4-8295-301924e88328" valueTypeId="90381913-a0a5-4aa6-bcfa-889cc5a19f0c"/>
+    <recordType typeId="6a0a5720-4fa7-49cb-a5fd-4cb3d81e9bf5" valueTypeId="3538800e-56db-4ccc-9280-4eb9ffa3a978"/>
+    <recordManagerType typeId="bfd608e7-c3ba-4bff-8b71-6b2454a1a4ab" valueTypeId="6e58ad5f-85ea-47a8-92e3-d65ccc78bf99"/>
+  </producedTypes>
+  <name>НастройкиРабочихСтолов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройки рабочих столов</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Настройка рабочего стола</value>
+  </recordPresentation>
+  <resources uuid="029ad962-4ef8-4e93-831e-40d611ef09fb">
+    <name>ЗначениеНастройки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Значение настройки</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="1bf36940-0ed6-4d5f-b2f0-6710506fb33b">
+    <name>ПредставлениеНастройки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Представление настройки</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <dimensions uuid="8c02b46e-6275-49cd-9e60-9d28406b600d">
+    <name>Пользователь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пользователь</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="6c486915-69cf-4614-b966-2515d23ece47">
+    <name>Настройка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройка</value>
+    </synonym>
+    <type>
+      <types>EnumRef.НастройкиРабочегоСтола</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="c55f7d5e-fe24-41bf-b440-cd38db24ebf4">
+    <name>НастройкиРабочегоСтола</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки рабочего стола</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <commands uuid="ad20d957-1c52-44e4-9a65-3396c934599e">
+    <name>НастройкиРабочегоСтола</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки рабочего стола</value>
+    </synonym>
+    <group>ActionsPanelTools</group>
+    <representation>Auto</representation>
+    <picture xsi:type="core:PictureRef">
+      <picture>StdPicture.Setting</picture>
+    </picture>
+  </commands>
+</mdclass:InformationRegister>

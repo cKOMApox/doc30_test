@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="07d2ce95-cd63-4ba1-8884-7cc7356f8486">
+  <producedTypes>
+    <managerType typeId="21df10d2-e726-401d-85e9-11462509bbc2" valueTypeId="65f0b487-977c-4771-8b71-f256e3025eff"/>
+    <valueManagerType typeId="59fd1ce3-6ea0-4e29-80f1-aa938aab8511" valueTypeId="27cd5d44-6f22-4878-9557-37c6a77fc00f"/>
+    <valueKeyType typeId="dbdfcde0-0c1c-4f40-822e-23cbc3c0b183" valueTypeId="d3561827-8867-4e8c-990b-2f4910d3ac2c"/>
+  </producedTypes>
+  <name>ПредельныйРазмерДляПредпросмотра</name>
+  <synonym>
+    <key>ru</key>
+    <value>Предельный размер файла для предпросмотра</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>10</precision>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

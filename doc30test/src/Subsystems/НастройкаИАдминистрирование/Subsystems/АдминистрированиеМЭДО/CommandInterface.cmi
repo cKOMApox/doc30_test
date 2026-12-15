@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmi:CommandInterface xmlns:cmi="http://g5.1c.ru/v8/dt/cmi">
+  <commandsPlacement>
+    <placementFragments>
+      <group>NavigationPanelOrdinary</group>
+      <commands>DataProcessor.ТекущиеДелаМЭДО.Command.ОткрытьТекущиеДелаМЭДО</commands>
+    </placementFragments>
+  </commandsPlacement>
+  <commandsOrder>
+    <orderFragments>
+      <group>NavigationPanelOrdinary</group>
+      <commands>Catalog.ВидыДокументовМЭДО.StandardCommand.OpenList</commands>
+      <commands>InformationRegister.ЖурналСобытийМЭДО.StandardCommand.OpenList</commands>
+      <commands>Catalog.МестаСоставленияДокументовМЭДО.StandardCommand.OpenList</commands>
+      <commands>Catalog.ПричиныОтказаВРегистрацииМЭДО.StandardCommand.OpenList</commands>
+      <commands>DataProcessor.ТекущиеДелаМЭДО.Command.ОткрытьТекущиеДелаМЭДО</commands>
+    </orderFragments>
+  </commandsOrder>
+</cmi:CommandInterface>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:StyleItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4f1ecc26-6b30-4ee0-ad50-6b71061be777">
+  <name>ФонВиджетаСерый</name>
+  <synonym>
+    <key>ru</key>
+    <value>Фон виджета серый</value>
+  </synonym>
+  <value xsi:type="core:ColorValue">
+    <value xsi:type="core:ColorDef">
+      <red>241</red>
+      <green>247</green>
+      <blue>252</blue>
+    </value>
+  </value>
+</mdclass:StyleItem>

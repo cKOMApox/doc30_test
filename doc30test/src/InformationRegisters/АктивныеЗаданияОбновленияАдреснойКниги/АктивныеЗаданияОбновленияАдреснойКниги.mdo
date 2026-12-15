@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7b23d4da-5063-4d1c-b73b-12f8c3bc223a">
+  <producedTypes>
+    <selectionType typeId="4f4c5ce1-e7db-4a2b-9aec-caeb982c914a" valueTypeId="c80e7989-92aa-4f57-a1bf-4cc8865e87c5"/>
+    <listType typeId="c7ac268f-e861-4b33-b594-b6e41c9b79d5" valueTypeId="e7ca4b76-fdb9-4cec-b4a2-1f3fd28439c0"/>
+    <managerType typeId="edf61c16-b4d7-422a-be46-22bb16330c1e" valueTypeId="84f614cd-b152-4a41-9b69-52fd60ceb394"/>
+    <recordSetType typeId="53e23dbb-4b12-4edb-bde5-15d1d97930cc" valueTypeId="2693547a-4119-49d9-97a0-fa3c9ba6504c"/>
+    <recordKeyType typeId="3b814c36-3e35-4a21-905b-859dba995097" valueTypeId="979defdb-0613-4a2e-b4f2-58c6a50b1582"/>
+    <recordType typeId="3de08399-02ba-49a7-939d-ff660b9f0486" valueTypeId="5c270a0b-7505-4edf-9b04-28d7e900365d"/>
+    <recordManagerType typeId="684975cc-fa1e-44ca-84c7-20e8eb8c2e20" valueTypeId="429abbe3-a8d4-4bad-98db-65f35b893e18"/>
+  </producedTypes>
+  <name>АктивныеЗаданияОбновленияАдреснойКниги</name>
+  <synonym>
+    <key>ru</key>
+    <value>Активные задания обновления адресной книги</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.АктивныеЗаданияОбновленияАдреснойКниги.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.АктивныеЗаданияОбновленияАдреснойКниги.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Активное задание обновления адресной книги</value>
+  </recordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Активные задания обновления адресной книги</value>
+  </listPresentation>
+  <dimensions uuid="9fa70bf4-58ca-49e4-8d0a-bcd6b0274978">
+    <name>ИдентификаторЗадания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор задания</value>
+    </synonym>
+    <type>
+      <types>UUID</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="3bf0c761-dce0-448e-b790-9ff468981d02">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="c6905d80-08a9-4d43-901d-3f968584f726">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

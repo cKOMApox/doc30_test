@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f79d0b5d-22de-44c5-8b15-93db395b10e0">
+  <producedTypes>
+    <managerType typeId="36a7fb78-8c9e-4afd-afda-5ae60fd80ead" valueTypeId="0d323fb7-7904-455a-942f-5d02fc5b0dd8"/>
+    <valueManagerType typeId="ce7e4949-6f9a-4342-8855-f456508ff39f" valueTypeId="8503254e-c1b2-4014-a255-3b3a1dd5decf"/>
+    <valueKeyType typeId="558b9dde-603c-414a-b17c-cd1493b19d2c" valueTypeId="e4dbe8b0-59cf-49ec-988b-c3c99037d137"/>
+  </producedTypes>
+  <name>ДатаАвтоматическойПодготовкиДокументовКСогласованию</name>
+  <synonym>
+    <key>ru</key>
+    <value>Дата автоматической подготовки документов к согласованию</value>
+  </synonym>
+  <type>
+    <types>Date</types>
+    <dateQualifiers/>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

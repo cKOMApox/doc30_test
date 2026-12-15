@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="adf39efc-d292-42b4-b798-ede94a3783cd">
+  <producedTypes>
+    <managerType typeId="c0017c47-46a5-400f-936f-78e05d8ec69a" valueTypeId="1abbe4ad-ade0-4a51-9a70-b45f46ce1d6b"/>
+    <valueManagerType typeId="10668160-24a8-4b6e-9a97-0b8b75e91bb5" valueTypeId="cd550a00-a4c9-46e6-8848-04df2067478c"/>
+    <valueKeyType typeId="e00611a9-4b3e-496c-b30c-f738fc5f507a" valueTypeId="cb0c2d68-6962-473e-8bdb-08482a6bc0c2"/>
+  </producedTypes>
+  <name>МиграцияДанныхИзВнешнихСистемИменаОстановленныхРегламентныхЗаданий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Миграция данных из внешних систем имена остановленных регламентных заданий</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers/>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

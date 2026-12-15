@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="34127828-bd1f-4817-b8c6-44eafe607a3e">
+  <producedTypes>
+    <managerType typeId="2ffa431a-181d-413e-8592-a9279d037936" valueTypeId="4ab7f02d-e1ec-482b-af79-f1befdc88402"/>
+    <valueManagerType typeId="95abc071-dd5a-4eef-a9a9-01754a570b35" valueTypeId="d1b62d5b-44f7-4620-801d-045494db1104"/>
+    <valueKeyType typeId="07d31246-3fec-4253-9395-2ce971f4ed5d" valueTypeId="40a42ec4-0756-4111-a3b2-577d20fefc26"/>
+  </producedTypes>
+  <name>ВремяХраненияЖурналаСобытийМЭДО</name>
+  <synonym>
+    <key>ru</key>
+    <value>Время хранения журнала событий МЭДО</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>4</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <toolTip>
+    <key>ru</key>
+    <value>Записи журнала старше этого количества дней автоматически удаляются</value>
+  </toolTip>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

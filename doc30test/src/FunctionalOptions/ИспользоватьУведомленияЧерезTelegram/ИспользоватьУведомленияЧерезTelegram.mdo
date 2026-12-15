@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="18caf640-3af5-44ab-8729-74c1301a79b9">
+  <name>ИспользоватьУведомленияЧерезTelegram</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать уведомления через telegram</value>
+  </synonym>
+  <location>Constant.ИспользоватьУведомленияЧерезTelegram</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Constant.ИмяБотаTelegram</content>
+</mdclass:FunctionalOption>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7bcfec3c-fef1-4b13-8bb0-93d3cfbe9d95">
+  <producedTypes>
+    <managerType typeId="9f7a6449-d3c3-43e9-9f96-a803620adcbb" valueTypeId="5640310e-bb88-40a7-9577-9cfce0acca7e"/>
+    <valueManagerType typeId="12d6feb0-c033-4327-9da7-f7d4b6e6481a" valueTypeId="1806387e-9830-4e55-931e-e46d45856acf"/>
+    <valueKeyType typeId="15410d27-96d4-4397-ae1b-7fbc9b5bc382" valueTypeId="e652e41f-b3e2-442f-9827-214fba7d14c6"/>
+  </producedTypes>
+  <name>КоличествоПотоковОчередиПрав</name>
+  <synonym>
+    <key>ru</key>
+    <value>Количество потоков очереди обновления прав</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>3</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <toolTip>
+    <key>ru</key>
+    <value>Многопоточно выполняются задания, от которых не зависят другие задания. Слишком большое количество потоков повышает нагрузку на сервер.</value>
+  </toolTip>
+  <minValue xsi:type="core:StringValue">
+    <value>1</value>
+  </minValue>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <choiceHistoryOnInput>DontUse</choiceHistoryOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

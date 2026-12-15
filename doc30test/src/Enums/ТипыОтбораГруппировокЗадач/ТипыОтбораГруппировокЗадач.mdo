@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1ce9c76c-31f0-4eba-ac04-4d49b463ed0d">
+  <producedTypes>
+    <refType typeId="83d2ce16-2e0e-4a69-8acd-cf9ca84cbf9f" valueTypeId="8248461c-4084-4958-9cf1-f0578dc119a3"/>
+    <listType typeId="08b4bcb5-3200-477e-8b4f-8ae4fad8ba83" valueTypeId="ca52e670-4cb1-4c2a-bf9f-f765af721edb"/>
+    <managerType typeId="bcd11bd1-87f5-4fd7-a4d3-dae8b509f7a4" valueTypeId="6e1ca90f-497b-49ad-9b2b-2d5b8eea41a4"/>
+  </producedTypes>
+  <name>ТипыОтбораГруппировокЗадач</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы отбора группировок задач</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="980f5eab-1e52-4a27-9bcc-c5f163d1042c">
+    <name>Задачи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Задачи</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1b5a40c6-10eb-4151-9fc0-6c15ed1a712c">
+    <name>ДействияЗадач</name>
+    <synonym>
+      <key>ru</key>
+      <value>Действия задач</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

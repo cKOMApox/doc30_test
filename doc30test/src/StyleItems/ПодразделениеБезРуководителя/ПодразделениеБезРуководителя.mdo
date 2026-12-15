@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:StyleItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d6793dcc-81ca-4e6f-9187-09b5d60edc45">
+  <name>ПодразделениеБезРуководителя</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подразделение без руководителя</value>
+  </synonym>
+  <comment>Подразделение, у которого не указан руководитель.</comment>
+  <value xsi:type="core:ColorValue">
+    <value xsi:type="core:ColorRef">
+      <color>Web.FireBrick</color>
+    </value>
+  </value>
+</mdclass:StyleItem>

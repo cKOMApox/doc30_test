@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="94d82ee8-6569-493f-97c8-c97d9e57d8fc">
+  <name>ИспользоватьРеквизитыУчетаПоКонтрагентам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать реквизиты учета по контрагентам</value>
+  </synonym>
+  <location>Catalog.ВидыДокументов.Attribute.ВестиУчетПоКонтрагентам</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.ДокументыПредприятия.Attribute.Контрагент</content>
+  <content>Catalog.ДокументыПредприятия.Attribute.КонтактноеЛицо</content>
+  <content>Catalog.ШаблоныДокументов.Attribute.КонтактноеЛицо</content>
+  <content>Catalog.ШаблоныДокументов.Attribute.Контрагент</content>
+  <content>Catalog.ДокументыПредприятия.Attribute.ПодписалОтКонтрагента</content>
+  <content>Catalog.ДокументыПредприятия.TabularSection.Контрагенты</content>
+  <content>Catalog.ШаблоныДокументов.TabularSection.Контрагенты</content>
+</mdclass:FunctionalOption>

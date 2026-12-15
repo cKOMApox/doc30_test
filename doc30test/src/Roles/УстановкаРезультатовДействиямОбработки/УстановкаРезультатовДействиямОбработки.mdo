@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1f33688b-d7d1-42a3-8e50-51e460bce4fb">
+  <name>УстановкаРезультатовДействиямОбработки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Установка результатов действиям обработки</value>
+  </synonym>
+</mdclass:Role>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonTemplate xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c1a919a5-5490-4942-a242-568d2410eb1f">
+  <name>ШаблонОтметкиЭПСДоверенностьюНепрозрачный</name>
+  <synonym>
+    <key>ru</key>
+    <value>Шаблон отметки ЭПСДоверенностью непрозрачный</value>
+  </synonym>
+  <templateType>BinaryData</templateType>
+</mdclass:CommonTemplate>

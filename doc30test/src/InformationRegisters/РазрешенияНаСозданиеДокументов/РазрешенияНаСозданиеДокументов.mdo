@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="42b60a95-a7fe-4265-8e7a-6bd6dba21746">
+  <producedTypes>
+    <selectionType typeId="f737b34e-df2a-46eb-ae47-0bf8f2b5ae65" valueTypeId="38f982fb-5777-4765-837e-1478b0bbe571"/>
+    <listType typeId="9e45fdf3-6a16-455c-b617-9edcd82c1d51" valueTypeId="a502cb29-0f55-4185-b55a-14ad1ba9e8b5"/>
+    <managerType typeId="60cac9fe-f4bd-4ecf-b357-6bae0801e3f3" valueTypeId="36cb89fe-7bca-43d9-819a-b0386ade6245"/>
+    <recordSetType typeId="3fa2f4ac-a3ec-4125-80f2-b262590ddea8" valueTypeId="7bca5fdf-c45e-4727-b234-df4be31b04c7"/>
+    <recordKeyType typeId="80b968f6-5228-4a38-9a66-c8a991f5bcf6" valueTypeId="f208a95d-1389-4d50-8f64-f8c8e5264adc"/>
+    <recordType typeId="6825017e-28de-41f1-b927-fcec7d6f8a7f" valueTypeId="53df478f-e032-4b79-a172-bf8193bdf834"/>
+    <recordManagerType typeId="80d913ad-fb26-4b73-af50-a88948b3e7b3" valueTypeId="1ba3e539-6d81-4707-b7df-c6781ebfa81e"/>
+  </producedTypes>
+  <name>РазрешенияНаСозданиеДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Разрешения на создание документов</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Разрешение на создание документов</value>
+  </recordPresentation>
+  <dimensions uuid="3c2b3205-2b0f-4b84-9b6f-404e918e76b0">
+    <name>ВидДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид документа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВидыДокументов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="5a583121-ef2f-47d3-97f6-5ed3e9623c3e">
+    <name>Тематика</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тематика</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ТематикиДокументов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="68cbcd55-309a-4b6a-90ee-428913a2cfba">
+    <name>Участник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Участник</value>
+    </synonym>
+    <type>
+      <types>DefinedType.КонтейнерыСотрудников</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

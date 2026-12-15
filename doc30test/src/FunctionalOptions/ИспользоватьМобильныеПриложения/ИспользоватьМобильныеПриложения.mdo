@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="325e05c9-d8b8-4e53-9114-92afe58288cd">
+  <name>ИспользоватьМобильныеПриложения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать мобильные приложения</value>
+  </synonym>
+  <location>Constant.ИспользоватьМобильныеПриложения</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Enum.ВидыНастроекОбменаСМобильнымКлиентом</content>
+  <content>DataProcessor.НастройкиМобильногоПриложения</content>
+  <content>InformationRegister.МП_ИзмененныеНастройкиСинхронизации</content>
+  <content>InformationRegister.СинхронизацияПапокПисемСМобильнымКлиентом</content>
+  <content>InformationRegister.МП_ОчередиСообщенийОбмена</content>
+  <content>Subsystem.НастройкаИАдминистрирование.Subsystem.МобильныйДокументооборот</content>
+  <content>InformationRegister.МП_ПротоколРаботыПользователей</content>
+  <content>InformationRegister.МП_СведенияОПользователях</content>
+  <content>InformationRegister.МП_НастройкиПользователей</content>
+  <content>Enum.МП_ТипыНастроекПользователей</content>
+  <content>Enum.ТипыСобытийПротоколаРаботыСМобильнымКлиентом</content>
+  <content>InformationRegister.РазрешенныеМобильныеПользователи</content>
+</mdclass:FunctionalOption>

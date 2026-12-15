@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1b697a45-3393-4806-b537-980b370e31d8">
+  <producedTypes>
+    <managerType typeId="b8cc490c-5319-4464-927a-0d39a4fad9e1" valueTypeId="38e89679-a692-4780-9acc-a94004c3c31f"/>
+    <valueManagerType typeId="fe53194e-31d6-43db-83ae-cc7e9977da60" valueTypeId="d141be99-e2d1-4d70-8b8f-2ac2bb690857"/>
+    <valueKeyType typeId="282ec704-d8c1-559a-961b-c3a108af2ded" valueTypeId="05e654b4-6201-571a-8801-da5696cb4979"/>
+  </producedTypes>
+  <name>ПоказыватьПротоколРазногласий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Показывать протокол разногласий</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

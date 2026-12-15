@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="08d7adee-ea7d-4097-8bfc-e583016c8cc1">
+  <producedTypes>
+    <refType typeId="eafc841c-3b82-4f80-b67a-c11670703db2" valueTypeId="3488c7de-dd40-4733-9754-7e0f6b1b4a4f"/>
+    <listType typeId="ed74a294-1880-49c5-b5c4-ab056e42a221" valueTypeId="c349793c-a083-48f7-b09b-df2392a4b032"/>
+    <managerType typeId="b5c443f1-4bac-409a-8430-5d4ef8e300ab" valueTypeId="58d31193-dfd5-4757-88d7-4f3ec6c450ca"/>
+  </producedTypes>
+  <name>ТаймлистСтатусы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Таймлист статусы</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="6cf69e70-701d-43cf-ade9-d412b780297c">
+    <name>АвтопротоколГотовКПолучению</name>
+    <synonym>
+      <key>ru</key>
+      <value>Автопротокол готов к получению</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a93dbe3d-7a4a-4e94-ad6f-dfbef6f5242e">
+    <name>ПолучениеАвтопротокола</name>
+    <synonym>
+      <key>ru</key>
+      <value>Получение автопротокола</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="16e6094a-3bd9-45d3-acfe-763476d6c9ec">
+    <name>Загружен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загружен</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1ca91ef1-485f-42c5-b80b-848938347413">
+    <name>ОтправленНаЗагрузку</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отправлен на загрузку</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="cb876820-7e12-4dc8-a915-79679c6028e7">
+    <name>ПолученАвтопротокол</name>
+    <synonym>
+      <key>ru</key>
+      <value>Получен автопротокол</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="8f54d2b7-efa4-412a-b9b0-a07311623e33">
+    <name>Расшифрован</name>
+    <synonym>
+      <key>ru</key>
+      <value>Расшифрован</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="86f957ff-33f4-4844-842a-72bfbce6a3b3">
+    <name>ПолучениеРасшифровки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Получение расшифровки</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

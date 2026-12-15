@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="68997bbe-1c42-4b63-9286-6c5acb5f8d29">
+  <name>ПросмотрРолиИсполнителя</name>
+  <synonym>
+    <key>ru</key>
+    <value>Просмотр роли исполнителя</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+</mdclass:CommonForm>

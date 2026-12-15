@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5bf1cdb7-0030-4e71-abc2-5dcc23b2f93f">
+  <name>РаботаСВиджетами</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работа с виджетами</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

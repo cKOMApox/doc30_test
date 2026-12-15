@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1188d562-b9ee-4725-b493-d05ea48476d4">
+  <name>ЗаявлениеНаСертификатДокументооборот</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заявление на сертификат документооборот</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

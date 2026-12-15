@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:SessionParameter xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="118f1dba-d7c9-4dc3-9dcd-439f4a7c8887">
+  <name>ОлицетворяемыйПользователь</name>
+  <synonym>
+    <key>ru</key>
+    <value>Олицетворяемый пользователь</value>
+  </synonym>
+  <comment>Тот, от имени кого действия выполняем, хотя авторизованы по другим. Например, фоновые задания очереди выполняют задачи от пользователи &quot;&lt;Не указан>&quot;, но в историю задач должно попасть что задачу выполнил тот, кто нажал &quot;Выполнено&quot; и создал это задание в очереди, например, Фролова.</comment>
+  <type>
+    <types>CatalogRef.Пользователи</types>
+  </type>
+</mdclass:SessionParameter>

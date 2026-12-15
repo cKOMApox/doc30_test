@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4dca229b-3256-43b7-82c6-8ae3e243bf2a">
+  <name>СинхронизацияДанныхЧерезУниверсальныйФорматРегистрацияУдаления</name>
+  <synonym>
+    <key>ru</key>
+    <value>Синхронизация данных через универсальный формат регистрация удаления</value>
+  </synonym>
+  <source>
+    <types>CatalogObject.Номенклатура</types>
+    <types>CatalogObject.СтраныМира</types>
+    <types>CatalogObject.КлассификаторБанков</types>
+    <types>CatalogObject.Пользователи</types>
+    <types>CatalogObject.Контрагенты</types>
+    <types>CatalogObject.СтатьиДвиженияДенежныхСредств</types>
+    <types>CatalogObject.ФизическиеЛица</types>
+    <types>CatalogObject.Организации</types>
+    <types>CatalogObject.БанковскиеСчета</types>
+    <types>CatalogObject.Валюты</types>
+    <types>CatalogObject.СтруктураПредприятия</types>
+    <types>CatalogObject.КлассификаторЕдиницИзмерения</types>
+    <types>CatalogObject.КонтактныеЛица</types>
+    <types>CatalogObject.Должности</types>
+  </source>
+  <event>BeforeDelete</event>
+  <handler>CommonModule.ОбменДаннымиСобытияДокументооборот.СинхронизацияДанныхЧерезУниверсальныйФорматПередУдалением</handler>
+</mdclass:EventSubscription>

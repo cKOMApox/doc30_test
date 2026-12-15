@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c3dfbcf5-6cab-4bc3-8b02-8a8c6ba36e62">
+  <producedTypes>
+    <selectionType typeId="1c9d90aa-eb88-40cf-9f90-36934ceb37ae" valueTypeId="587eb51c-2d90-4e75-91b4-272ebde5489a"/>
+    <listType typeId="a72021ab-2823-447e-a2a6-22dc27b94e0a" valueTypeId="10e6dfb3-e188-4a55-acc7-4d5de3f46295"/>
+    <managerType typeId="0ddd7d5c-9165-4d7e-a352-2b40083126ca" valueTypeId="28b4544d-4344-4a61-9453-7bd6a5c1dedd"/>
+    <recordSetType typeId="f0533b08-93ee-4fad-bdcd-d2543cac75d2" valueTypeId="fba92dc8-f928-4444-bb69-33fc0f1047ad"/>
+    <recordKeyType typeId="ddf771ef-50e2-400a-af55-4db6d3b8e0e3" valueTypeId="c2803b6b-ae4b-4dcd-bf8f-f40abac675ae"/>
+    <recordType typeId="156371f9-4059-44c8-a61a-e2341f00856e" valueTypeId="b7575f76-ce2e-4a94-91d1-c6f433b59774"/>
+    <recordManagerType typeId="cf1afb33-bba4-4ffa-a261-d18eb4b6b401" valueTypeId="d81b9682-a205-4058-a973-b263f5b2f467"/>
+  </producedTypes>
+  <name>ОсновныеСотрудники</name>
+  <synonym>
+    <key>ru</key>
+    <value>Основные сотрудники</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.ОсновныеСотрудники.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.ОсновныеСотрудники.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="fcca4f6d-ba6b-4b6b-8ece-737e2f73d662">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="2d1e2b70-5ad0-48c7-b88b-9fb9e255b807">
+    <name>ФизическоеЛицо</name>
+    <synonym>
+      <key>ru</key>
+      <value>Физическое лицо</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="5b527f83-1a6e-466d-93fd-0edd38c29905">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="8bfeb0ff-6031-4b8a-8b99-4aa4e676d008">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="22a0a21e-526d-41a4-88ad-b176714a3030">
+  <producedTypes>
+    <objectType typeId="2f9ea055-e461-4d7e-b72c-4467a76338c0" valueTypeId="ed2ce153-6719-43b1-a3e8-0936dc387ab5"/>
+    <refType typeId="4858b9d8-04e2-414c-8c86-828abb24b808" valueTypeId="d45e4cde-c6ec-405c-b15a-8c5aab52b154"/>
+    <selectionType typeId="b155bcf0-1cbe-453d-88b4-d2809a31e605" valueTypeId="e028398a-c8fd-4c93-9fa1-1693297c3e78"/>
+    <listType typeId="865d72b7-23bb-42ef-934d-ea585c3a2e37" valueTypeId="4673c936-1690-43e8-acc2-0d270fe54756"/>
+    <managerType typeId="37fb98fa-4658-425d-810d-4f0c4b15c131" valueTypeId="f70aac3a-d30c-4463-a773-7c79a2d4dd93"/>
+  </producedTypes>
+  <name>ППГ_СлужебныеРеквизиты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Служебные реквизиты (ППГ)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ППГ_СлужебныеРеквизиты.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ППГ_СлужебныеРеквизиты.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>PredefinedDataName</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Predefined</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>IsFolder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Owner</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Parent</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Description</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Code</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <hierarchical>true</hierarchical>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="d588cd71-a76d-4689-89fe-de8309bcfa55">
+      <name>СлужебныйИмяИБОсновнойПрод</name>
+      <description>Имя ИБ основной (прод)</description>
+      <code xsi:type="core:StringValue">
+        <value>000000007</value>
+      </code>
+    </items>
+    <items id="d75159b2-d1f2-4217-a909-63f4660aaad2">
+      <name>ПВХ_Свойство_ПодписантИсхПисьмо</name>
+      <description>ПВХ Свойство (Подписант исх. письмо)</description>
+      <code xsi:type="core:StringValue">
+        <value>000000005</value>
+      </code>
+    </items>
+    <items id="2e3ceccd-0ecf-4fc5-98cb-8a280763aeb9">
+      <name>СлужебнаяДатаВосстановленияИзDT</name>
+      <description>Служебная дата восстановления из DT</description>
+      <code xsi:type="core:StringValue">
+        <value>000000006</value>
+      </code>
+    </items>
+    <items id="5498748c-787d-4ede-bd16-ea0fd08a0b53">
+      <name>Справочник_ВидДокумента_Довернность</name>
+      <description>Справочник вид документа довернность</description>
+      <code xsi:type="core:StringValue">
+        <value>000000010</value>
+      </code>
+    </items>
+    <items id="b0f2e4ba-428b-473b-81d9-f27fc4d3a751">
+      <name>Справочник_ВидДокумента_ПриказОсновной</name>
+      <description>Справочник вид документа приказ (основной)</description>
+      <code xsi:type="core:StringValue">
+        <value>000000008</value>
+      </code>
+    </items>
+    <items id="37ea12ec-8fb0-41fd-bbf5-4378fde862cb">
+      <name>Справочник_ВидДокумента_Протокол</name>
+      <description>Справочник вид документа протокол</description>
+      <code xsi:type="core:StringValue">
+        <value>000000011</value>
+      </code>
+    </items>
+    <items id="783f75f9-b7e7-4d74-bd5a-64f051ba4835">
+      <name>Справочник_ВидДокумента_СогласиеНаОбработкуПДн</name>
+      <description>Справочник вид документа согласие на обработку ПДн</description>
+      <code xsi:type="core:StringValue">
+        <value>000000013</value>
+      </code>
+    </items>
+    <items id="789c37c7-3cc7-485a-bba3-a4a6620cc414">
+      <name>Справочник_Организация_ППГ</name>
+      <description>Справочник организация (ППГ)</description>
+      <code xsi:type="core:StringValue">
+        <value>000000003</value>
+      </code>
+    </items>
+    <items id="5fdf1ecd-80df-44c8-95a4-261c7f574260">
+      <name>Справочник_Организация_ППГР</name>
+      <description>Справочник организация (ППГР)</description>
+      <code xsi:type="core:StringValue">
+        <value>000000004</value>
+      </code>
+    </items>
+    <items id="d1bab6d1-e1ea-4ec6-8bbb-b24d8d50e66e">
+      <name>Справочник_Подразделение_Дирекция</name>
+      <description>Справочник подразделение дирекция</description>
+      <code xsi:type="core:StringValue">
+        <value>000000009</value>
+      </code>
+    </items>
+    <items id="b2021c2d-da98-40c9-9802-fc316fb9c274">
+      <name>Справочник_РабочаяГруппа_Дирекция</name>
+      <description>Справочник рабочая группа (Дирекция)</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+    </items>
+    <items id="871d66eb-a000-40ab-876d-27af16de0633">
+      <name>Справочник_СпособДоставки_ЭДО</name>
+      <description>Справочник способ доставки (ЭДО)</description>
+      <code xsi:type="core:StringValue">
+        <value>000000002</value>
+      </code>
+    </items>
+    <items id="4d0f9047-c67a-410f-b100-00d20866fa01">
+      <name>Справочник_ШаблоныДокументов_СогласиеНаОбработкуПДн</name>
+      <description>Справочник шаблоны документов согласие на обработку ПДн</description>
+      <code xsi:type="core:StringValue">
+        <value>000000012</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="9720adeb-e539-4830-a5ce-df659a860108">
+    <name>Значение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Значение</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+      <types>String</types>
+      <types>Date</types>
+      <types>AnyRef</types>
+      <stringQualifiers>
+        <length>1024</length>
+      </stringQualifiers>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="58610733-cd54-4d63-82d3-3e16f415f34e">
+    <producedTypes>
+      <objectType typeId="07212be4-2f98-479b-b919-fea67d95eec1" valueTypeId="e576b016-b1a2-4056-86ae-4d24371ca62a"/>
+      <rowType typeId="a891faa4-25ad-4618-8cec-b64dd862334a" valueTypeId="f4833b4c-7ed2-44e9-ba75-0004c905dc72"/>
+    </producedTypes>
+    <name>СписокЗначений</name>
+    <synonym>
+      <key>ru</key>
+      <value>Список значений</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="8acae7c1-7f9e-4202-8609-f429172cf300">
+      <name>Значение</name>
+      <synonym>
+        <key>ru</key>
+        <value>Значение</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+        <types>String</types>
+        <types>Date</types>
+        <types>Number</types>
+        <types>AnyRef</types>
+        <numberQualifiers>
+          <precision>10</precision>
+        </numberQualifiers>
+        <stringQualifiers>
+          <length>150</length>
+        </stringQualifiers>
+        <dateQualifiers>
+          <dateFractions>Date</dateFractions>
+        </dateQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Catalog>

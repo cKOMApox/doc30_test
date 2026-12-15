@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="35ebf315-00cc-4d85-ab88-7379a0fcd07b">
+  <name>МиграцияДанныхИзВнешнихСистемПередЗаписьюОбъекта</name>
+  <synonym>
+    <key>ru</key>
+    <value>Миграция данных из внешних систем перед записью объекта</value>
+  </synonym>
+  <source>
+    <types>CatalogObject.Проекты</types>
+    <types>CatalogObject.ДействияСогласования</types>
+    <types>CatalogObject.Резолюции</types>
+    <types>CatalogObject.ДействияУтверждения</types>
+    <types>CatalogObject.Мероприятия</types>
+    <types>CatalogObject.ДокументыПредприятия</types>
+    <types>CatalogObject.ДействияПодписания</types>
+    <types>CatalogObject.СообщенияОбсуждений</types>
+    <types>CatalogObject.ПроектныеЗадачи</types>
+    <types>CatalogObject.ПротоколыМероприятий</types>
+    <types>CatalogObject.ВизыСогласования</types>
+    <types>CatalogObject.ДействияИсполнения</types>
+    <types>CatalogObject.Файлы</types>
+    <types>CatalogObject.ТомаХраненияФайлов</types>
+    <types>CatalogObject.ПравилаРазмещенияФайловВТомах</types>
+    <types>CatalogObject.ДействияРегистрации</types>
+    <types>CatalogObject.ДействияОзнакомления</types>
+  </source>
+  <event>BeforeWrite</event>
+  <handler>CommonModule.МиграцияДанныхИзВнешнихСистемСервер.ПередЗаписьюОбъекта</handler>
+</mdclass:EventSubscription>

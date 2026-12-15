@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="937a0131-9c1d-4e99-bfc2-ccc3b06b8ab7">
+  <producedTypes>
+    <refType typeId="cf843743-82f5-4c57-b18b-00a5fcf7cb32" valueTypeId="0df38b32-a463-41ff-8aaf-c5da64f76643"/>
+    <listType typeId="67c77415-077b-401e-9495-0733f1589efc" valueTypeId="3f875f5c-5aa0-4f78-ae27-0623ff7f6ba9"/>
+    <managerType typeId="8acf7470-374e-4a56-83b6-91f054f6003f" valueTypeId="dc6a1c12-fb75-495b-ade9-c4ef1326d115"/>
+  </producedTypes>
+  <name>ФункцииУчастниковПодписания</name>
+  <synonym>
+    <key>ru</key>
+    <value>Функции участников подписания</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="bf460720-9bbd-4089-8f4b-10c8fbf527e9">
+    <name>Подписывающий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Подписывающий</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ef8a7e46-b829-4b38-a499-72cb9950577e">
+    <name>ОбеспечивающийПодписание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обеспечивающий подписание</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ecc7c053-33eb-47a4-bfd1-0f6b5f9fc59a">
+    <name>ОбрабатывающийРезультат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обрабатывающий результат</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

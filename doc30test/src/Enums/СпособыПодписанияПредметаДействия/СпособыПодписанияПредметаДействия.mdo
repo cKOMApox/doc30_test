@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f9e67267-6cd1-455a-b7a6-485fc66aa386">
+  <producedTypes>
+    <refType typeId="1002a6cc-7f43-4ecb-b3f1-1b9da968cd5c" valueTypeId="ba876ca1-b94f-47e3-a461-00aa26232611"/>
+    <listType typeId="fe9e888f-7cb6-420e-9972-bae415b66d1d" valueTypeId="694583ea-2677-44b0-b078-1e6fba713f78"/>
+    <managerType typeId="ad8db07d-ecff-4b53-a302-043fa5511043" valueTypeId="ce2cac65-28e3-4195-bef4-9bd85783d95d"/>
+  </producedTypes>
+  <name>СпособыПодписанияПредметаДействия</name>
+  <synonym>
+    <key>ru</key>
+    <value>Способы подписания предмета действия</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="8ca8e4c7-5578-46c5-b071-b58104809de3">
+    <name>НаБумаге</name>
+    <synonym>
+      <key>ru</key>
+      <value>На бумаге</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ae905b0e-1f75-4d37-a060-47dcf37f1f9d">
+    <name>ПЭП</name>
+    <synonym>
+      <key>ru</key>
+      <value>Простая ЭП</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="034b283d-fd0e-4ca5-a490-5b00b4c6d4de">
+    <name>УЭП</name>
+    <synonym>
+      <key>ru</key>
+      <value>Усиленная ЭП</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

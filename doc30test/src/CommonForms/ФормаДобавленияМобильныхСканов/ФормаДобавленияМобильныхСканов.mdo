@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6bad3c2c-6ec6-4ae7-a439-f0ecb7c1c01a">
+  <name>ФормаДобавленияМобильныхСканов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Мобильное приложение. Форма добавление сканов</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+</mdclass:CommonForm>

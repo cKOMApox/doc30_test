@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f50b5375-d8d3-4eaa-90c7-d81d09c09c1a">
+  <producedTypes>
+    <managerType typeId="2deea1c6-e312-4819-8912-0c07d8edde1d" valueTypeId="abe1a073-3873-4fcb-8cfb-025f74d89f21"/>
+    <valueManagerType typeId="c5c2a9e3-ad62-49a0-a4f2-e92412d15a9e" valueTypeId="1bbf008e-236c-48e0-80e6-516ce41edbfa"/>
+    <valueKeyType typeId="82a44409-3d86-426c-a4ee-96ef3efdfbed" valueTypeId="2a875c38-ebd9-4d57-b95a-db480b67fc5e"/>
+  </producedTypes>
+  <name>ПорогСрокаДействияТарифаСервисаРаспознавания</name>
+  <synonym>
+    <key>ru</key>
+    <value>Порог срока действия тарифа сервиса распознавания</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>3</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

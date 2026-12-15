@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6756d02c-f616-4a89-8a5d-080662d3dba5">
+  <name>PPG_ОснРасш_ОсновнаяРоль</name>
+  <synonym>
+    <key>ru</key>
+    <value>Полная роль (Основное расширение)</value>
+  </synonym>
+</mdclass:Role>

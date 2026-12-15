@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d5204d1c-ab95-4926-b524-b9a576350291">
+  <name>ПротоколированиеРаботыСотрудников</name>
+  <synonym>
+    <key>ru</key>
+    <value>Протоколирование работы сотрудников</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>CommonModule.ПротоколированиеРаботыСотрудников</content>
+  <content>CommonModule.ПротоколированиеРаботыСотрудниковКлиентПовтИсп</content>
+  <content>CommonModule.ПротоколированиеРаботыСотрудниковПовтИсп</content>
+  <content>Role.ПросмотрПротоколаРаботыСотрудников</content>
+  <content>Role.РаботаСПротоколомРаботыСотрудников</content>
+  <content>ScheduledJob.ОбработкаПротоколаРаботыСотрудников</content>
+  <content>FunctionalOption.ИспользоватьПротоколированиеРаботыСотрудников</content>
+  <content>DefinedType.ПротоколируемыеДанные</content>
+  <content>CommonCommand.ПротоколРаботы</content>
+  <content>CommonCommand.ПротоколРаботыОбщая</content>
+  <content>Constant.ИспользоватьПротоколированиеРаботыСотрудников</content>
+  <content>Constant.КаталогСохраненияКопииПротоколаРаботыСотрудниковLinux</content>
+  <content>Constant.КаталогСохраненияКопииПротоколаРаботыСотрудниковWindows</content>
+  <content>Enum.ТипыСобытийПротоколаРаботыСотрудников</content>
+  <content>Report.ПротоколРаботы</content>
+  <content>DataProcessor.ПротоколРаботыСотрудников</content>
+  <content>InformationRegister.ПротоколРаботыСотрудников</content>
+  <content>Constant.СрокХраненияПротоколаРаботыСотрудников</content>
+  <content>StyleItem.ВыбранныйОтбор</content>
+  <content>CommonModule.ПротоколированиеРаботыСотрудниковВызовСервера</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

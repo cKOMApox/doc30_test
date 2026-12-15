@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="88ad1595-3df1-4ff9-8b2f-8a7f3a7307c9">
+  <producedTypes>
+    <managerType typeId="88327346-fb93-4044-8c65-bd763af511c5" valueTypeId="a4a05e5c-dc13-40fe-9257-6d72bcf48afe"/>
+    <valueManagerType typeId="7736374b-aa8e-4026-96cb-258529b33867" valueTypeId="27be9ed9-b417-414e-884c-0072b0427448"/>
+    <valueKeyType typeId="79d24f79-c6d7-4d08-9b80-d18ccb42757d" valueTypeId="833c11bc-7110-42b5-8929-6dd5ac62a283"/>
+  </producedTypes>
+  <name>Локализация</name>
+  <synonym>
+    <key>ru</key>
+    <value>Локализация</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

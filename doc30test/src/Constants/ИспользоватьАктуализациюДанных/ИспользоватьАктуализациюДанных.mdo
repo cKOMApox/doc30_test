@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="44aa8d65-2116-410a-a284-57b83eb9b032">
+  <producedTypes>
+    <managerType typeId="4957066c-4034-4d0c-823d-389cdab6e222" valueTypeId="70306fe2-6ff0-4997-b7f3-a689bc1b3be9"/>
+    <valueManagerType typeId="b8ce443c-f8df-47a9-8419-60bc8511a2cb" valueTypeId="bea13a24-1aa9-4dd0-be53-631e849a1980"/>
+    <valueKeyType typeId="45bc5497-1c91-4f18-b523-e9a4f0d909b2" valueTypeId="defe4527-2a35-4f92-b388-4aa8bbc82d16"/>
+  </producedTypes>
+  <name>ИспользоватьАктуализациюДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать актуализацию данных</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

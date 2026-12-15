@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c9326541-b4c8-45f3-af1c-2252d9c391d1">
+  <name>ИспользоватьРеестры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать реестры</value>
+  </synonym>
+  <location>Constant.ИспользоватьРеестры</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.Реестры</content>
+  <content>Enum.ДанныеРеестров</content>
+  <content>InformationRegister.РеестрДокументовПредприятия</content>
+</mdclass:FunctionalOption>

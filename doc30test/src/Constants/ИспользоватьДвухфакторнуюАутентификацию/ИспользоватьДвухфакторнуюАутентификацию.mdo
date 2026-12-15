@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6d3f39e3-f86f-4ffb-b0ec-1631b538d7fb">
+  <producedTypes>
+    <managerType typeId="51dbe4bb-28e7-48d5-9abd-c28c81fb2cb8" valueTypeId="1bdd14c9-5cbc-4418-9846-58dcf7eb3694"/>
+    <valueManagerType typeId="dfb6720b-25f2-4391-8bbb-716dede60019" valueTypeId="e5498767-4add-4f24-9ffe-ac10b44f78fc"/>
+    <valueKeyType typeId="fbd4f563-6755-485a-bbf1-c9109b935752" valueTypeId="1364aca6-91ec-4c43-8e66-a1d1d31530f2"/>
+  </producedTypes>
+  <name>ИспользоватьДвухфакторнуюАутентификацию</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать двухфакторную аутентификацию</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

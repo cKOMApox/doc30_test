@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="939cf2ef-9200-4f25-b830-501c2ef9bde1">
+  <producedTypes>
+    <containerType typeId="c3e06754-e556-4dc8-8bdf-9bfc6c7fc094" valueTypeId="64512730-96a9-4f4d-bb16-032955766b8c"/>
+  </producedTypes>
+  <name>ГрифДоступа</name>
+  <synonym>
+    <key>ru</key>
+    <value>Гриф доступа</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.ГрифыДоступа</types>
+  </type>
+</mdclass:DefinedType>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1092bb83-f9b0-42aa-adf2-d22b92239989">
+  <producedTypes>
+    <managerType typeId="3c7bd752-8be6-48eb-853d-79c149419f0c" valueTypeId="b2df31dc-1566-4d9f-a809-a8884a121f82"/>
+    <valueManagerType typeId="f66fe59a-61dc-4632-8ad9-2047dd027f1c" valueTypeId="9414926d-6bfa-4b43-9a47-33c9ec0f9eb2"/>
+    <valueKeyType typeId="19a624d7-842f-4247-bc9a-f5ff36842649" valueTypeId="9134c943-b964-4305-8f44-f80edb9528c9"/>
+  </producedTypes>
+  <name>ЗаписыватьЗамерыВремениВоВнешнийБуферДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Записывать замеры времени во внешний буфер данных</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

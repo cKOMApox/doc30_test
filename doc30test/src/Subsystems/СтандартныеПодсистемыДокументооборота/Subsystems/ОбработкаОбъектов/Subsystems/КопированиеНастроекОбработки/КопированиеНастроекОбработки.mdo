@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d7d8d060-8370-4c31-b6ab-625eb3e1aa22">
+  <name>КопированиеНастроекОбработки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Копирование настроек обработки</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>CommonModule.КопированиеНастроекОбработки</content>
+  <content>CommonModule.КопированиеНастроекОбработкиВызовСервера</content>
+  <content>CommonModule.КопированиеНастроекОбработкиКлиент</content>
+  <content>CommonModule.КопированиеНастроекОбработкиКлиентСервер</content>
+  <content>DataProcessor.КопированиеНастроекОбработки</content>
+  <content>XDTOPackage.ВыгрузкаНастроекОбработки</content>
+  <content>DefinedType.ОбъектыДляКопированияНастроекОбработкиОбъектов</content>
+  <content>CommonForm.ВыборПредметаОбработки</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота.Subsystem.ОбработкаОбъектов</parentSubsystem>
+</mdclass:Subsystem>

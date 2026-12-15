@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonTemplate xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="63e066dc-5a80-4da1-ade4-49ef06904672">
+  <name>ШаблонОтметкиЭП_svg_ru</name>
+  <synonym>
+    <key>ru</key>
+    <value>Шаблон отметки э п svg ru</value>
+  </synonym>
+  <templateType>TextDocument</templateType>
+</mdclass:CommonTemplate>

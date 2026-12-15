@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d38c553f-0a68-4ca6-b00a-5dfcb4606ee8">
+  <name>ПромежуточныйУзелЖизненногоЦиклаСерый</name>
+  <synonym>
+    <key>ru</key>
+    <value>Промежуточный узел жизненного цикла серый</value>
+  </synonym>
+</mdclass:CommonPicture>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a1055c03-9337-4cb6-91cb-051dfb1cf45c">
+  <name>ОбзорСпискаДокументовКлиентЛокализация</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обзор списка документов клиент локализация</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8b90f1e0-07c4-493f-a241-82588ea63a7a">
+  <name>КопированиеНастроекОбработки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Копирование настроек обработки</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

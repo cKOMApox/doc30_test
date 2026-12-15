@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:StyleItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f41e3737-00ba-412a-8759-d98ecac36991">
+  <name>МК_ЦветФонаГруппы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Мобильный клиент цвет фона группы</value>
+  </synonym>
+  <value xsi:type="core:ColorValue">
+    <value xsi:type="core:ColorRef">
+      <color>Web.White</color>
+    </value>
+  </value>
+</mdclass:StyleItem>

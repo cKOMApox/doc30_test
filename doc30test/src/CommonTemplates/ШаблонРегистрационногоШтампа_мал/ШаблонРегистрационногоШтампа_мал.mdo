@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonTemplate xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="17ce3485-f8a5-453f-9f19-c470d2d4646b">
+  <name>ШаблонРегистрационногоШтампа_мал</name>
+  <synonym>
+    <key>ru</key>
+    <value>Шаблон регистрационного штампа мал</value>
+  </synonym>
+  <templateType>BinaryData</templateType>
+</mdclass:CommonTemplate>

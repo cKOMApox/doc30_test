@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6c8e1504-f3ea-482e-b348-e16075d48a7c">
+  <producedTypes>
+    <selectionType typeId="f9b5c6ca-4436-43a2-9418-a7925abbd76e" valueTypeId="9ff4f0fa-57d3-48a4-be90-e284a92928b9"/>
+    <listType typeId="39370b1b-d164-408e-8745-4252247fdda8" valueTypeId="3209ad89-d78f-48b4-9aa8-d93076060210"/>
+    <managerType typeId="2fdac062-c211-4e6b-8a65-01a24bbb5f61" valueTypeId="4de298ff-9651-46e1-a411-ba5614f2bd6a"/>
+    <recordSetType typeId="537987fd-3b0a-46ea-b4c4-42360627b76a" valueTypeId="02ed9777-36a7-475d-93bf-7267300ff757"/>
+    <recordKeyType typeId="62ee90f9-f83d-4ecf-9cc9-456560741f6f" valueTypeId="a84f79ee-a68c-40c4-98b7-d66e3a6d0770"/>
+    <recordType typeId="0b93829e-1016-4c38-b4c1-a5a1a2bbf769" valueTypeId="b4fb81ef-7785-4f86-b355-ceeb20684b7d"/>
+    <recordManagerType typeId="35e3a2ba-874a-468d-bfd5-bf071a1e6d81" valueTypeId="d08e3781-eea5-4988-a85f-608850e6534e"/>
+  </producedTypes>
+  <name>СотрудникиПользователей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сотрудники пользователей</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Сотрудник пользователя</value>
+  </recordPresentation>
+  <dimensions uuid="734e9496-8ff0-40b2-9972-8689cd2285a6">
+    <name>Пользователь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пользователь</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="cc71a91e-9620-40af-afb7-f70942bb7101">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="79bbe840-fe57-4126-a23a-b1050cd16f69">
+    <name>ФормаСпискаПоПользователю</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка по пользователю</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <commands uuid="c8ec08c5-9e36-44a6-bd90-8d526cf80e21">
+    <name>Сотрудники</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудники</value>
+    </synonym>
+    <group>FormNavigationPanelImportant</group>
+    <commandParameterType>
+      <types>CatalogRef.Пользователи</types>
+    </commandParameterType>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:InformationRegister>

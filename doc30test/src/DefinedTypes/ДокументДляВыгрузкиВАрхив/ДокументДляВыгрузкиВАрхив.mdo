@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ec550345-88b5-4109-bf08-edc7ccae081a">
+  <producedTypes>
+    <containerType typeId="8823613d-654c-454f-91e3-5c86f58d99b9" valueTypeId="a0798532-dc2b-4fdb-96f7-aaa1dee8cfb8"/>
+  </producedTypes>
+  <name>ДокументДляВыгрузкиВАрхив</name>
+  <synonym>
+    <key>ru</key>
+    <value>Документ для выгрузки в архив</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.ДокументыПредприятия</types>
+  </type>
+</mdclass:DefinedType>

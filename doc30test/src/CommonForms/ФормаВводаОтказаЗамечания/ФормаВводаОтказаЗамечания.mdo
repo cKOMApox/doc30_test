@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a8e7626f-e206-480a-9cce-dc0e9015c554">
+  <name>ФормаВводаОтказаЗамечания</name>
+  <synonym>
+    <key>ru</key>
+    <value>Форма ввода отказа замечания</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+  <useStandardCommands>true</useStandardCommands>
+</mdclass:CommonForm>

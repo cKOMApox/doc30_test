@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f4fbd6e2-d2b6-4e64-8b20-898aa2e8a7c5">
+  <producedTypes>
+    <refType typeId="d62b692b-31a0-4b2a-94a3-7b3976b21180" valueTypeId="6c4c2d85-e3bc-4dd6-ad69-a6cdafc15ff0"/>
+    <listType typeId="c727235d-61d3-4cff-9e93-4ea9bc150362" valueTypeId="5aec9e19-1089-411a-86d5-9a333af02c15"/>
+    <managerType typeId="595fd01d-3407-4023-ac9b-ddb5b7058cb5" valueTypeId="a68ca726-63b7-447f-9680-d9719c078e96"/>
+  </producedTypes>
+  <name>ТипыФормализованныхДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы формализованных документов</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="c5478791-3330-4964-8a5c-ba6142c143cd">
+    <name>АктОбОказанииУслуг</name>
+    <synonym>
+      <key>ru</key>
+      <value>Акт об оказании услуг</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="363440b1-e630-4cc8-9060-44f3d3f63b9c">
+    <name>СчетНаОплату</name>
+    <synonym>
+      <key>ru</key>
+      <value>Счет на оплату</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="765af4b4-1abc-41c4-bc37-9357e2161ddd">
+    <name>СчетФактура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Счет-фактура</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="646c574a-706e-45de-a11f-2b5beda1f474">
+    <name>ТОРГ12</name>
+    <synonym>
+      <key>ru</key>
+      <value>ТОРГ-12</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="01f4f62e-2500-4e3a-99ed-08d7aa46af5a">
+    <name>УПД</name>
+    <synonym>
+      <key>ru</key>
+      <value>УПД</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d6e7afe3-e8e6-4dc2-af11-a25ab1df41eb">
+    <name>НеопределенныйДокумент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Неопределенный документ</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

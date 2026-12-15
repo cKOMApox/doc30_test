@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c764f527-a03c-4a85-92fb-ae828fb84f55">
+  <producedTypes>
+    <containerType typeId="9bacbd15-a6ca-4d08-b7c6-603d52c62118" valueTypeId="5ae7d321-1168-4e73-9f60-25460416b7e0"/>
+  </producedTypes>
+  <name>ИсточникДанныхАдреснойКниги</name>
+  <synonym>
+    <key>ru</key>
+    <value>Источник данных адресной книги</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.Сотрудники</types>
+    <types>CatalogRef.Контрагенты</types>
+    <types>CatalogRef.ГруппыЛичныхАдресатов</types>
+    <types>CatalogRef.Проекты</types>
+    <types>CatalogRef.ЛичныеАдресаты</types>
+    <types>CatalogRef.СтруктураПредприятия</types>
+    <types>CatalogRef.РолиИсполнителей</types>
+    <types>CatalogRef.АвтоподстановкиДляОбъектов</types>
+    <types>CatalogRef.РабочиеГруппы</types>
+    <types>CatalogRef.Должности</types>
+    <types>String</types>
+    <types>CatalogRef.Пользователи</types>
+    <types>CatalogRef.Организации</types>
+    <types>CatalogRef.ГруппыКонтактовПользователей</types>
+    <types>CatalogRef.ПапкиПроектов</types>
+    <types>CatalogRef.АвтоподстановкиДляПроцессов</types>
+    <types>CatalogRef.Мероприятия</types>
+    <types>CatalogRef.КонтактныеЛица</types>
+    <types>CatalogRef.ПапкиМероприятий</types>
+    <stringQualifiers>
+      <length>150</length>
+    </stringQualifiers>
+  </type>
+</mdclass:DefinedType>

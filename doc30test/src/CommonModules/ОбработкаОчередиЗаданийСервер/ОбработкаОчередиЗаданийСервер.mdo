@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="078345ff-1506-471c-906f-b345e80d26b9">
+  <name>ОбработкаОчередиЗаданийСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обработка очереди заданий сервер</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

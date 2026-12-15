@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="803201e0-af10-4340-9a66-8712ea11f980">
+  <name>ИспользоватьОтложенноеНачалоВыполненияДействий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать отложенное начало выполнения действий</value>
+  </synonym>
+  <location>Constant.ИспользоватьОтложенноеНачалоВыполненияДействий</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.НастройкиДействийСогласования.Attribute.ОтложенноеНачалоВыполнения</content>
+  <content>Catalog.ДействияСогласования.Attribute.ОтложенноеНачалоВыполнения</content>
+  <content>Catalog.ДействияУтверждения.Attribute.ОтложенноеНачалоВыполнения</content>
+  <content>Catalog.НастройкиДействийОзнакомления.Attribute.СрокИсполненияПроцесса</content>
+  <content>Catalog.ДействияПодписания.Attribute.ОтложенноеНачалоВыполнения</content>
+  <content>Catalog.ДействияИсполнения.Attribute.ОтложенноеНачалоВыполнения</content>
+  <content>Catalog.ДействияРегистрации.Attribute.ОтложенноеНачалоВыполнения</content>
+  <content>Catalog.НастройкиДействийРегистрации.Attribute.СрокИсполненияПроцесса</content>
+  <content>Catalog.ДействияОзнакомления.Attribute.ОтложенноеНачалоВыполнения</content>
+  <content>Catalog.НастройкиДействийПодписания.Attribute.СрокИсполненияПроцесса</content>
+  <content>Catalog.НастройкиДействийИсполнения.Attribute.СрокИсполненияПроцесса</content>
+  <content>Catalog.НастройкиДействийУтверждения.Attribute.СрокИсполненияПроцесса</content>
+  <content>Catalog.ДействияПодписания.Attribute.ОтложенноеВыполнениеДата</content>
+  <content>Catalog.ДействияИсполнения.Attribute.ОтложенноеВыполнениеДата</content>
+  <content>Catalog.ДействияОзнакомления.Attribute.ОтложенноеВыполнениеДата</content>
+  <content>Catalog.ДействияСогласования.Attribute.ОтложенноеВыполнениеДата</content>
+  <content>Catalog.ДействияРегистрации.Attribute.ОтложенноеВыполнениеДата</content>
+  <content>Catalog.ДействияУтверждения.Attribute.ОтложенноеВыполнениеДата</content>
+  <content>CommonForm.НастройкаОтложенногоНачалаВыполнения</content>
+</mdclass:FunctionalOption>

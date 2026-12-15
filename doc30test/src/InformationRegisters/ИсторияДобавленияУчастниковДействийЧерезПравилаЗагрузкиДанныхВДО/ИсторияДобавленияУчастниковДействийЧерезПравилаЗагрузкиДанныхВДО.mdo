@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3b13a4bd-904c-4c3e-ae7b-c5b87e565a58">
+  <producedTypes>
+    <selectionType typeId="d35c4195-bba7-4a5c-a013-ce2e189001a1" valueTypeId="b448f626-2f2b-4b4b-b2b0-f938ed4faaf5"/>
+    <listType typeId="a3492f2e-ecf7-4be8-8397-6138c6a5a0b8" valueTypeId="2baf2b67-705c-4fb2-8ed3-e0ddba7a20d2"/>
+    <managerType typeId="ea33b38a-9ff5-40c8-b90a-1493ddbc46d6" valueTypeId="a2db50f4-2cd1-435f-9a3d-b7488216ccd6"/>
+    <recordSetType typeId="1cfd0565-21aa-4e6b-973b-23543fbde330" valueTypeId="0efb6d19-0190-4101-b3d7-6651a2b58ee4"/>
+    <recordKeyType typeId="511581b2-0215-49c0-aa3c-c97f49a393a5" valueTypeId="4d90745d-73ba-41ed-a8ba-a63fef93514d"/>
+    <recordType typeId="13e913da-d2a5-40db-8464-77bdc5963ba4" valueTypeId="d18ec913-254d-4073-95e7-0326d4b7032d"/>
+    <recordManagerType typeId="1ab1a6ac-a99c-4b37-a4aa-445720aaddea" valueTypeId="afb4c639-66b1-4427-91ff-6e1775531940"/>
+  </producedTypes>
+  <name>ИсторияДобавленияУчастниковДействийЧерезПравилаЗагрузкиДанныхВДО</name>
+  <synonym>
+    <key>ru</key>
+    <value>История добавления участников действий через правила загрузки данных в ДО</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Участник действия, добавленный через правила загрузки данных в ДО</value>
+  </recordPresentation>
+  <attributes uuid="83d7989a-778f-446c-9f86-c878cae35887">
+    <name>Участник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Участник</value>
+    </synonym>
+    <type>
+      <types>DefinedType.УчастникЗадач</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="e5da7fd4-8895-4a79-95bc-c2f4932d2bf0">
+    <name>Предмет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Предмет</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ПредметДействия</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="616e9302-92a4-4bd3-8afc-93963a9733ac">
+    <name>ВидДействия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид действия</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВидыДействий</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="2164ec61-294b-4a90-b54f-141466669ca9">
+    <name>Идентификатор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор</value>
+    </synonym>
+    <type>
+      <types>UUID</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

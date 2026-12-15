@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="95e10271-ae29-4a1a-92b9-33ea5694c903">
+  <name>ППГ_ДобавлениеПолномочий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Добавление полномочий (ППГ)</value>
+  </synonym>
+</mdclass:Role>

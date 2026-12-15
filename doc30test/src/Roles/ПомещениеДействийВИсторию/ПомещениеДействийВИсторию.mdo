@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="542b1791-a59f-4e1d-97c9-5e86a3b2bffa">
+  <name>ПомещениеДействийВИсторию</name>
+  <synonym>
+    <key>ru</key>
+    <value>Помещение действий в историю</value>
+  </synonym>
+</mdclass:Role>

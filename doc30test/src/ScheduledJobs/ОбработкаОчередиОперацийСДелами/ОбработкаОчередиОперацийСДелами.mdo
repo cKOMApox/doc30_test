@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f9a9b954-084b-4720-867d-3a37855ff53c">
+  <name>ОбработкаОчередиОперацийСДелами</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обработка очереди операций с делами</value>
+  </synonym>
+  <methodName>CommonModule.АрхивныеОперацииСервер.ОбработкаОчередиОперацийСДелами</methodName>
+  <use>true</use>
+  <predefined>true</predefined>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

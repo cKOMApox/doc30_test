@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b8bf00f5-c97b-4450-b46f-95cd5fdc3975">
+  <producedTypes>
+    <managerType typeId="69c85e4a-d5f0-4897-b7c2-9f23a190bc36" valueTypeId="65aef4ec-8767-455d-9601-b67d0174bb53"/>
+    <valueManagerType typeId="63855d96-2492-4e06-96d2-4c8d5f387124" valueTypeId="6180c0ac-9509-41e3-b2bf-c95c1674f4ab"/>
+    <valueKeyType typeId="8ba8854d-b7c1-48d1-8530-05fa27e6c2f5" valueTypeId="c728e651-f88f-4ed8-a7c3-191e43dc93c2"/>
+  </producedTypes>
+  <name>МаксимальноеЧислоСтраницДляПредпросмотра</name>
+  <synonym>
+    <key>ru</key>
+    <value>Максимальное число страниц для предпросмотра</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>10</precision>
+    </numberQualifiers>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="02807f24-a57e-4c1b-b6b3-0e0c3007d538" extendedConfigurationObject="017baf6e-d210-4362-b7ae-cbe8236aa7c4">
+  <producedTypes>
+    <objectType typeId="bf8237ca-1694-4967-9af7-307351ca0c36" valueTypeId="fe0384d9-7bac-49ce-b946-e44f183ed49f"/>
+    <refType typeId="cfde5d78-6e56-453f-9ccc-4d84db579e6e" valueTypeId="84154513-faa9-49e3-bb18-0cfff8012a5d"/>
+    <selectionType typeId="9f4738bb-8515-492e-bcfc-c567e732021d" valueTypeId="cdb6aa5e-163a-409b-814a-57f00e4c1e37"/>
+    <listType typeId="eb41273b-1b1b-4e62-ba0e-ddcda62c666a" valueTypeId="1c2f27ec-d8a5-4a24-ad85-8a2c4f403298"/>
+    <managerType typeId="744f5661-fe9e-4bcb-8b28-cba4f5f3e18d" valueTypeId="a87544b4-487c-4a1a-ad5e-079fd11217f5"/>
+  </producedTypes>
+  <name>ДокументыПредприятия</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+  <tabularSections uuid="b9367351-fe2d-411e-8020-6f197c649d05">
+    <producedTypes>
+      <objectType typeId="387762a4-24a4-4e33-9d11-febb563d5a89" valueTypeId="d17f6614-c3b0-43c3-9329-e27e51d5f185"/>
+      <rowType typeId="b6f5e5e4-ab33-4b5f-8698-5311a4582241" valueTypeId="bd702ba6-7744-4cd7-9772-d643220af860"/>
+    </producedTypes>
+    <name>ППГ_ЛистОзнакомления</name>
+    <synonym>
+      <key>ru</key>
+      <value>ППГ лист ознакомления</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <synonym>Extended</synonym>
+    </extension>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="c9c718ed-3059-489c-8ece-78e9ac8c1dad">
+      <name>Сотрудник</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сотрудник</value>
+      </synonym>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <synonym>Extended</synonym>
+        <choiceForm>Extended</choiceForm>
+      </extension>
+      <type>
+        <types>CatalogRef.Сотрудники</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <lineNumberLength>9</lineNumberLength>
+  </tabularSections>
+  <tabularSections uuid="6d840ab1-612b-48c6-a86f-3eb501cf2fd3">
+    <producedTypes>
+      <objectType typeId="7d1abde8-7e0f-4975-95c9-d3d1e7dd19ab" valueTypeId="e4605ca8-a3f1-4267-99bc-915cf4a17401"/>
+      <rowType typeId="58a29c12-7f20-4e80-8d4e-f78a9f16e88d" valueTypeId="f138ee2b-3d20-48fe-bc2b-77d1656ea17e"/>
+    </producedTypes>
+    <name>ППГ_Полномочия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Полномочия</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <synonym>Extended</synonym>
+    </extension>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="b484070c-d84e-461b-88cc-4c0d41809238">
+      <name>Полномочие</name>
+      <synonym>
+        <key>ru</key>
+        <value>Полномочие</value>
+      </synonym>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <synonym>Extended</synonym>
+        <choiceForm>Extended</choiceForm>
+      </extension>
+      <type>
+        <types>CatalogRef.КлассификаторПолномочийФНСМЧД002</types>
+        <types>CatalogRef.КлассификаторПолномочийМЧД003</types>
+        <types>CatalogRef.ППГ_ПолномочияДляДоверенностей</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <lineNumberLength>9</lineNumberLength>
+  </tabularSections>
+  <tabularSections uuid="aeda12f1-c46c-43ef-9d3a-d6301d3987bf">
+    <producedTypes>
+      <objectType typeId="dbfe1a3f-35b8-410c-ba63-e39ff2fccf7e" valueTypeId="7b61a55d-64ae-41d6-bfef-4e6fa3ec5ed8"/>
+      <rowType typeId="929d6a77-3726-40df-be17-7f263b4a1588" valueTypeId="35291309-1e12-4535-b222-484712ea1808"/>
+    </producedTypes>
+    <name>ППГ_Сотрудники</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудники</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <synonym>Extended</synonym>
+    </extension>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="700a98fb-1154-4c13-87ae-fba8382a256c">
+      <name>Сотрудник</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сотрудник</value>
+      </synonym>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <synonym>Extended</synonym>
+        <choiceForm>Extended</choiceForm>
+      </extension>
+      <type>
+        <types>CatalogRef.Сотрудники</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <lineNumberLength>9</lineNumberLength>
+  </tabularSections>
+  <forms uuid="2f7df7e2-ca21-4ea7-84e7-a150cd7a6786" extendedConfigurationObject="467a9f37-e6bc-4523-baa1-fcb1dc4674a0">
+    <name>ФормаЭлемента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Catalog>

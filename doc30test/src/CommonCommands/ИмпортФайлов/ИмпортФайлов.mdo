@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="35356325-d9b0-4fa5-93e0-4b81c4c27ebe">
+  <name>ИмпортФайлов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Импорт файлов в документы</value>
+  </synonym>
+  <group>ActionsPanelTools</group>
+  <representation>Auto</representation>
+  <toolTip>
+    <key>ru</key>
+    <value>Импорт файлов в документы</value>
+  </toolTip>
+  <shortcut>Ctrl+Alt+R</shortcut>
+</mdclass:CommonCommand>

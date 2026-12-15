@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="46e67deb-10ec-4887-8b88-222c727b3268">
+  <producedTypes>
+    <refType typeId="a22b2e56-bddd-4830-be34-8f2ba1da4679" valueTypeId="acc72b0b-b937-4437-95c9-064b0cd442f8"/>
+    <listType typeId="5a1c5dc1-9aaf-4a2f-80ed-b34cee49c345" valueTypeId="d1cf0929-1069-4581-a39d-a5a796eb1ed6"/>
+    <managerType typeId="292a7280-f1df-468f-8481-78535f0fbeb3" valueTypeId="07800105-1022-48e9-b671-0156e79e0f9f"/>
+  </producedTypes>
+  <name>ВариантыАвтосозданияУведомленийМЭДО</name>
+  <synonym>
+    <key>ru</key>
+    <value>Варианты автосоздания уведомлений МЭДО</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="e1a222ba-0245-4b64-9dcc-39d1d4c3c8d4">
+    <name>НеСоздавать</name>
+    <synonym>
+      <key>ru</key>
+      <value>Не создавать</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e66e459f-a922-4d5f-b0c9-08a201699cbf">
+    <name>Создавать</name>
+    <synonym>
+      <key>ru</key>
+      <value>Создавать, но не отправлять</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3b994e18-1d85-4910-820e-76d2f9323dab">
+    <name>СоздаватьИОтправлять</name>
+    <synonym>
+      <key>ru</key>
+      <value>Создавать и сразу отправлять</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

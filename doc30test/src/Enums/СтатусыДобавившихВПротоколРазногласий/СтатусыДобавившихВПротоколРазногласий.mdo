@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1ef7b005-517a-4c1b-b389-038ce39ba2ee">
+  <producedTypes>
+    <refType typeId="91ac14ba-4bc5-476b-88d1-1a510ddf81ca" valueTypeId="71d26f0b-ecbf-49b8-9584-dfe9b3f37c6b"/>
+    <listType typeId="e8beef30-5d08-43d9-ac9f-c811a96ef8d9" valueTypeId="4e8930be-89ca-4939-ab09-7d1d8d434e98"/>
+    <managerType typeId="7d202b17-cc29-4ef1-8afe-f9293d7c1796" valueTypeId="ca25b09a-7ead-4efd-b9fd-6c31892cb57c"/>
+  </producedTypes>
+  <name>СтатусыДобавившихВПротоколРазногласий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы добавивших в протокол разногласий</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="2d5d6309-fcd4-483c-8f1f-8871c18b9327">
+    <name>Инициатор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Инициатор</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b2017ca0-dc90-4cf5-8078-8ffcb690a927">
+    <name>Судья</name>
+    <synonym>
+      <key>ru</key>
+      <value>Судья</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="bb1a1e60-c8bf-4551-91a5-363e43d7f8ed">
+    <name>Согласующий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Согласующий</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

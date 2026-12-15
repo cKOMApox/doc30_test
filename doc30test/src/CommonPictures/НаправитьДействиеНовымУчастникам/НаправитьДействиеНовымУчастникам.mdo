@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a2e62b23-b42f-4fb4-a0d3-26645279e747">
+  <name>НаправитьДействиеНовымУчастникам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Направить действие новым участникам</value>
+  </synonym>
+</mdclass:CommonPicture>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="237ac8e9-d67c-4c61-9c84-f3c0b672c95d">
+  <name>ВыбратьСправа</name>
+  <synonym>
+    <key>ru</key>
+    <value>Выбрать справа</value>
+  </synonym>
+</mdclass:CommonPicture>

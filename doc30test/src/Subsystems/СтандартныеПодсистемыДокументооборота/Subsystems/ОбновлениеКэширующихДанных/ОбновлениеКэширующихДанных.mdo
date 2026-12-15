@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="03118fcd-93e0-4261-b5ae-0aa87e414db9">
+  <name>ОбновлениеКэширующихДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обновление кэширующих данных</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>ScheduledJob.ОбновлениеКэширующихДанных</content>
+  <content>CommonModule.ОбновлениеКэширующихДанных</content>
+  <content>InformationRegister.ОчередьОбновленияКэширующихДанных</content>
+  <content>Constant.ДатаСбросаПопытокОбработкиКэширующихДанных</content>
+  <content>InformationRegister.АктивныеЗаданияОбновленияКэширующихДанных</content>
+  <content>Constant.ЧислоПотоковОбновленияКэширующихДанных</content>
+  <content>Constant.ЧислоПотоковДолгогоОбновленияКэширующихДанных</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

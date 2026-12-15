@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ddef2290-bb0a-400d-ae45-63baf1e88831">
+  <producedTypes>
+    <managerType typeId="74a8c115-ec34-406a-b93e-84194a60e956" valueTypeId="d210be86-d934-4b93-92a3-f6ac6ce56900"/>
+    <valueManagerType typeId="c1d9d0cc-efdd-424f-9bad-1f1ac3e0cd73" valueTypeId="02f83562-dd7e-49fd-bfff-d8867f5de93e"/>
+    <valueKeyType typeId="9dcb160d-13fc-49fc-81dc-4c4fd84e67b4" valueTypeId="8f734033-98b3-4e65-975b-cf22543ee841"/>
+  </producedTypes>
+  <name>ИспользоватьОзнакомлениеСУЭП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать ознакомление с усиленной ЭП</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

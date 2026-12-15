@@ -1,0 +1,1346 @@
+CODE_VALUE;NAME_VALUE;CODE;STARTED;REVOKED;autokey
+LIM_10_07;Кабардино-Балкарская Республика;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_07
+LIM_10_13;Республика Мордовия;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_13
+LIM_01_15;Договор;LIM_01;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_01_15
+LIM_05_943;Мозамбикский метикал;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_943
+LIM_05_032;Аргентинское песо;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_032
+LIM_10_44;Костромская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_44
+LIM_05_776;Паанга;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_776
+LIM_10_73;Ульяновская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_73
+LIM_05_986;Бразильский реал;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_986
+LIM_02_28;Перемена лиц в обязательстве;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_28
+LIM_11_E;УСЛУГИ ПО ВОДОСНАБЖЕНИЮ, ВОДООТВЕДЕНИЮ, УТИЛИЗАЦИИ ОТХОДОВ;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_E
+LIM_05_643;Российский рубль;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_643
+LIM_05_929;Угия;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_929
+LIM_05_516;Доллар Намибии;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_516
+LIM_05_108;Бурундийский франк;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_108
+LIM_10_91;Республика Крым;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_91
+LIM_13_C_12;Изделия табачные;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_C_12
+LIM_01_09;Заказ (заявка) на перевозку;LIM_01;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_01_09
+LIM_11_S;ПРОЧИЕ УСЛУГИ;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_S
+LIM_05_060;Бермудский доллар;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_060
+LIM_05_320;Кетсаль;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_320
+LIM_05_934;Новый туркменский манат;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_934
+LIM_01_13;Договор фрахтования;LIM_01;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_01_13
+LIM_10_18;Удмуртская Республика;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_18
+LIM_05_977;Конвертируемая марка;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_977
+LIM_05_980;Гривна;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_980
+LIM_01_11;Путевой лист;LIM_01;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_01_11
+LIM_05_975;Болгарский лев;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_975
+LIM_10_68;Тамбовская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_68
+LIM_10_57;Орловская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_57
+LIM_11_C;УСЛУГИ ОБРАБАТЫВАЮЩИХ ПРОИЗВОДСТВ;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_C
+LIM_04_01;Сумма с НДС;LIM_04;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_04_01
+LIM_13_A_01;Продукция сельского хозяйства и охоты;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_A_01
+LIM_10_38;Иркутская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_38
+LIM_10_25;Приморский край;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_25
+LIM_10_33;Владимирская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_33
+LIM_10_52;Нижегородская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_52
+LIM_13_B;ПРОДУКЦИЯ ГОРНОДОБЫВАЮЩИХ ПРОИЗВОДСТВ;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_B
+LIM_05_418;Лаосский кип;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_418
+LIM_13_T;ТОВАРЫ РАЗЛИЧНЫЕ, ПРОИЗВОДИМЫЕ ДОМАШНИМИ ХОЗЯЙСТВАМИ ДЛЯ СОБСТВЕННОГО ПОТРЕБЛЕНИЯ;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_T
+LIM_05_728;Южносуданский фунт;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_728
+LIM_05_230;Эфиопский быр;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_230
+LIM_10_53;Новгородская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_53
+LIM_10_26;Ставропольский край;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_26
+LIM_13_A_02;Продукция лесоводства, лесозаготовок;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_A_02
+LIM_05_222;Сальвадорский колон;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_222
+LIM_05_952;Франк КФА ВСЕАО;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_952
+LIM_10_89;Ямало-Ненецкий автономный округ;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_89
+LIM_02_16;Расчеты;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_16
+LIM_02_27;Обеспечение исполнения обязательств;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_27
+LIM_05_938;Суданский фунт;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_938
+LIM_02_24;Простое товарищество (совместная деятельность);LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_24
+LIM_10_35;Вологодская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_35
+LIM_05_971;Афгани;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_971
+LIM_05_170;Колумбийское песо;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_170
+LIM_05_932;Доллар Зимбабве;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_932
+LIM_05_188;Коста-риканский колон;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_188
+LIM_05_422;Ливанский фунт;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_422
+LIM_13_C_32;Изделия готовые прочие;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_C_32
+LIM_02_09;Возмездное оказание услуг;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_09
+LIM_05_752;Шведская крона;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_752
+LIM_10_99;Иные территории, включая город и космодром Байконур;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_99
+LIM_05_784;Дирхам ОАЭ;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_784
+LIM_05_398;Тенге;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_398
+LIM_05_388;Ямайский доллар;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_388
+LIM_05_048;Бахрейнский динар;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_048
+LIM_05_426;Лоти;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_426
+LIM_11_A_01;Услуги сельского хозяйства и охоты;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_A_01
+LIM_05_446;Патака;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_446
+LIM_13_C_10;Продукты пищевые;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_C_10
+LIM_05_012;Алжирский динар;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_012
+LIM_13_A_03;Рыба и прочая продукция рыболовства и рыбоводства;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_A_03
+LIM_02_12;Заем, кредит;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_12
+LIM_10_77;г. Москва;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_77
+LIM_10_01;Республика Адыгея (Адыгея);LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_01
+LIM_10_30;Астраханская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_30
+LIM_05_132;Эскудо Кабо-Верде;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_132
+LIM_13_C_16;"Древесина и изделия из дерева и пробки, кроме мебели; изделия из соломки и материалов для плетения";LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_C_16
+LIM_10_32;Брянская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_32
+LIM_11_H;УСЛУГИ ТРАНСПОРТА И СКЛАДСКОГО ХОЗЯЙСТВА;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_H
+LIM_10_58;Пензенская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_58
+LIM_10_19;Республика Хакасия;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_19
+LIM_10_39;Калининградская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_39
+LIM_05_036;Австралийский доллар;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_036
+LIM_11_T;УСЛУГИ РАЗЛИЧНЫЕ, ПРОИЗВОДИМЫЕ ДОМАШНИМИ ХОЗЯЙСТВАМИ ДЛЯ СОБСТВЕННОГО ПОТРЕБЛЕНИЯ, ВКЛЮЧАЯ УСЛУГИ РАБОТОДАТЕЛЯ ДЛЯ ДОМАШНЕГО ПЕРСОНАЛА;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_T
+LIM_05_364;Иранский риал;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_364
+LIM_05_392;Иена;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_392
+LIM_10_87;Чукотский автономный округ;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_87
+LIM_02_04;Рента и пожизненное содержание с иждивением;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_04
+LIM_05_008;Лек;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_008
+LIM_02_29;Прекращение обязательств;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_29
+LIM_05_408;Северокорейская вона;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_408
+LIM_13_C_14;Одежда;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_C_14
+LIM_05_068;Боливиано;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_068
+LIM_05_780;Доллар Тринидада и Тобаго;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_780
+LIM_10_72;Тюменская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_72
+LIM_11_K;УСЛУГИ СТРАХОВЫЕ;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_K
+LIM_13_C_15;Кожа и изделия из кожи;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_C_15
+LIM_10_28;Амурская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_28
+LIM_10_65;Сахалинская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_65
+LIM_01_04;Товарная накладная по форме ТОРГ-12;LIM_01;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_01_04
+LIM_10_55;Омская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_55
+LIM_10_27;Хабаровский край;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_27
+LIM_01_20;Технические акты (акты осмотра, акты оценки);LIM_01;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_01_20
+LIM_05_242;Доллар Фиджи;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_242
+LIM_02_10;Перевозка;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_10
+LIM_05_214;Доминиканское песо;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_214
+LIM_05_417;Сом;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_417
+LIM_05_978;Евро;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_978
+LIM_05_960;СДР (специальные права заимствования);LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_960
+LIM_13_C;ПРОДУКЦИЯ ОБРАБАТЫВАЮЩИХ ПРОИЗВОДСТВ;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_C
+LIM_10_74;Челябинская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_74
+LIM_11_A_03;Услуги, связанные с рыболовством и рыбоводством;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_A_03
+LIM_02_18;"Условное депонирования (эскроу)
+";LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_18
+LIM_02_20;Поручение. Комиссия. Агентирование;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_20
+LIM_05_144;Шри-ланкийская рупия;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_144
+LIM_05_946;Румынский лей;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_946
+LIM_05_484;Мексиканское песо;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_484
+LIM_10_71;Тульская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_71
+LIM_05_967;Замбийская квача;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_967
+LIM_10_59;Пермский край;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_59
+LIM_05_748;Лилангени;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_748
+LIM_05_690;Сейшельская рупия;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_690
+LIM_02_31;Отчуждение исключительного права на РИД и средства индивидуализации;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_31
+LIM_10_79;Еврейская автономная область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_79
+LIM_10_66;Свердловская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_66
+LIM_05_858;Уругвайское песо;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_858
+LIM_13_C_17;Бумага и изделия из бумаги;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_C_17
+LIM_13_C_13;Текстиль и изделия текстильные;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_C_13
+LIM_10_15;Республика Северная Осетия — Алания;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_15
+LIM_05_953;Франк КФП;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_953
+LIM_10_09;Карачаево-Черкесская Республика;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_09
+LIM_13_B_05;Уголь;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_B_05
+LIM_05_600;Гуарани;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_600
+LIM_05_496;Тугрик;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_496
+LIM_01_01;Универсальный передаточный документ;LIM_01;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_01_01
+LIM_05_090;Доллар Соломоновых Островов;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_090
+LIM_11_G;"УСЛУГИ ПО ОПТОВОЙ И РОЗНИЧНОЙ ТОРГОВЛЕ; УСЛУГИ ПО РЕМОНТУ АВТОТРАНСПОРТНЫХ СРЕДСТВ И МОТОЦИКЛОВ";LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_G
+LIM_05_332;Гурд;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_332
+LIM_01_19;Расшифровка;LIM_01;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_01_19
+LIM_05_840;Доллар США;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_840
+LIM_05_985;Злотый;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_985
+LIM_05_044;Багамский доллар;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_044
+LIM_10_14;Республика Саха (Якутия);LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_14
+LIM_05_694;Леоне;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_694
+LIM_13_C_31;Мебель;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_C_31
+LIM_01_03;Акт приемки-сдачи работ или услуг;LIM_01;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_01_03
+LIM_05_116;Риель;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_116
+LIM_11_P;УСЛУГИ В ОБЛАСТИ ОБРАЗОВАНИЯ;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_P
+LIM_11_D;УСЛУГИ ПО ЭЛЕКТРОЭНЕРГИИ, ГАЗУ, ПАРУ И КОНДИЦИОНИРОВАНИЮ ВОЗДУХА;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_D
+LIM_10_51;Мурманская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_51
+LIM_10_10;Республика Карелия;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_10
+LIM_05_950;Франк КФА ВЕАС;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_950
+LIM_05_348;Форинт;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_348
+LIM_02_19;Страхование;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_19
+LIM_05_532;Нидерландский антильский гульден;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_532
+LIM_02_13;Финансирование под уступку денежного требования (факторинг);LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_13
+LIM_10_17;Республика Тыва;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_17
+LIM_05_970;Единица реальной стоимости;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_970
+LIM_05_238;Фунт Фолклендских островов;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_238
+LIM_05_512;Оманский риал;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_512
+LIM_10_12;Республика Марий Эл;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_12
+LIM_05_976;Конголезский франк;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_976
+LIM_10_75;Забайкальский край;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_75
+LIM_05_886;Йеменский риал;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_886
+LIM_05_933;Белорусский рубль;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_933
+LIM_11_A;УСЛУГИ СЕЛЬСКОГО, ЛЕСНОГО И РЫБНОГО ХОЗЯЙСТВА;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_A
+LIM_12_F;РЕМОНТНО-СТРОИТЕЛЬНЫЕ РАБОТЫ;LIM_12;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_12_F
+LIM_05_410;Вона;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_410
+LIM_13_B_06;Нефть и газ природный;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_B_06
+LIM_04_02;Сумма без НДС;LIM_04;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_04_02
+LIM_02_02;Мена, бартер;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_02
+LIM_01_14;Расходный ордер на заправку воздушных судов;LIM_01;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_01_14
+LIM_05_756;Швейцарский франк;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_756
+LIM_13_E;"ВОДОСНАБЖЕНИЕ; ВОДООТВЕДЕНИЕ; ОТХОДЫ";LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_E
+LIM_05_901;Новый тайваньский доллар;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_901
+LIM_05_860;Узбекский сум;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_860
+LIM_01_12;Акт по форме КС-2;LIM_01;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_01_12
+LIM_05_376;Новый израильский шекель;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_376
+LIM_11_K_64;Услуги по добровольному страхованию гражданской ответственности перевозчиков и экспедиторов за причинение вреда третьим лицам;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_64
+LIM_05_052;Барбадосский доллар;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_052
+LIM_05_704;Донг;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_704
+LIM_02_32;Неразглашение охраняемой (коммерческой) информации;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_32
+LIM_05_706;Сомалийский шиллинг;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_706
+LIM_01_06;Акт приемки и/или расхождений;LIM_01;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_01_06
+LIM_13_C_24;Металлы основные;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_C_24
+LIM_05_702;Сингапурский доллар;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_702
+LIM_02_07;Подряд;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_07
+LIM_02_08;Выполнение научно-исследовательских, опытно-конструкторских и технологических работ;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_08
+LIM_05_203;Чешская крона;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_203
+LIM_02_11;Транспортная экспедиция;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_11
+LIM_10_29;Архангельская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_29
+LIM_05_458;Малайзийский ринггит;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_458
+LIM_05_232;Накфа;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_232
+LIM_05_930;Добра;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_930
+LIM_11_N;УСЛУГИ АДМИНИСТРАТИВНЫЕ И ВСПОМОГАТЕЛЬНЫЕ;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_N
+LIM_05_548;Вату;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_548
+LIM_05_566;Найра;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_566
+LIM_10_67;Смоленская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_67
+LIM_05_604;Соль;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_604
+LIM_05_951;Восточно-карибский доллар;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_951
+LIM_05_340;Лемпира;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_340
+LIM_11_A_02;Услуги лесоводства и лесозаготовок;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_A_02
+LIM_05_174;Коморский франк;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_174
+LIM_10_21;Чувашская Республика — Чувашия;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_21
+LIM_02_30;Предоставление права использования РИД и средствами индивидуализации;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_30
+LIM_11_K_66;Услуги по добровольному страхованию гражданской ответственности таможенных представителей;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_66
+LIM_05_882;Тала;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_882
+LIM_02_17;Хранение;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_17
+LIM_11_M;УСЛУГИ, СВЯЗАННЫЕ С НАУЧНОЙ, ИНЖЕНЕРНО-ТЕХНИЧЕСКОЙ И ПРОФЕССИОНАЛЬНОЙ ДЕЯТЕЛЬНОСТЬЮ;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_M
+LIM_13_F;СООРУЖЕНИЯ, СТРОИТЕЛЬНЫЕ ОБЪЕКТЫ, ЗЕМЕЛЬНЫЕ УЧАСТКИ;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_F
+LIM_05_404;Кенийский шиллинг;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_404
+LIM_10_11;Республика Коми;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_11
+LIM_10_05;Республика Дагестан;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_05
+LIM_05_152;Чилийское песо;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_152
+LIM_05_800;Угандийский шиллинг;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_800
+LIM_10_16;Республика Татарстан (Татарстан);LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_16
+LIM_05_454;Малавийская квача;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_454
+LIM_05_356;Индийская рупия;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_356
+LIM_05_764;Бат;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_764
+LIM_11_B;УСЛУГИ ГОРНОДОБЫВАЮЩИХ ПРОИЗВОДСТВ;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_B
+LIM_05_654;Фунт Святой Елены;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_654
+LIM_13_C_20;Вещества химические и продукты химические;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_C_20
+LIM_10_23;Краснодарский край;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_23
+LIM_13_C_26;Оборудование компьютерное, электронное и оптическое;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_C_26
+LIM_02_06;Безвозмездное пользование;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_06
+LIM_01_08;Договорный документ PDF/A-3;LIM_01;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_01_08
+LIM_05_710;Рэнд;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_710
+LIM_10_46;Курская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_46
+LIM_13_C_21;Средства лекарственные и материалы, применяемые в медицинских целях;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_C_21
+LIM_10_02;Республика Башкортостан;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_02
+LIM_13_C_19;Кокс и нефтепродукты;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_C_19
+LIM_05_084;Белизский доллар;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_084
+LIM_10_04;Республика Алтай;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_04
+LIM_10_34;Волгоградская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_34
+LIM_10_03;Республика Бурятия;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_03
+LIM_10_06;Республика Ингушетия;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_06
+LIM_10_43;Кировская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_43
+LIM_10_63;Самарская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_63
+LIM_01_16;Универсальный корректировочный документ;LIM_01;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_01_16
+LIM_10_45;Курганская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_45
+LIM_05_586;Пакистанская рупия;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_586
+LIM_10_95;Херсонская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_95
+LIM_10_94;Луганская Народная Республика;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_94
+LIM_05_533;Арубанский флорин;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_533
+LIM_05_969;Малагасийский ариари;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_969
+LIM_10_48;Липецкая область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_48
+LIM_01_10;Транспортная накладная;LIM_01;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_01_10
+LIM_10_41;Камчатский край;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_41
+LIM_11_O;"УСЛУГИ В СФЕРЕ ГОСУДАРСТВЕННОГО УПРАВЛЕНИЯ И ОБЕСПЕЧЕНИЯ ВОЕННОЙ БЕЗОПАСНОСТИ; УСЛУГИ ПО ОБЯЗАТЕЛЬНОМУ СОЦИАЛЬНОМУ ОБЕСПЕЧЕНИЮ";LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_O
+LIM_05_834;Танзанийский шиллинг;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_834
+LIM_11_R;УСЛУГИ В ОБЛАСТИ ИСКУССТВА, РАЗВЛЕЧЕНИЙ, ОТДЫХА И СПОРТА;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_R
+LIM_01_17;Счет на оплату;LIM_01;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_01_17
+LIM_10_36;Воронежская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_36
+LIM_10_69;Тверская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_69
+LIM_05_192;Кубинское песо;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_192
+LIM_05_156;Юань;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_156
+LIM_05_554;Новозеландский доллар;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_554
+LIM_10_49;Магаданская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_49
+LIM_02_26;Проведение игр и пари;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_26
+LIM_05_352;Исландская крона;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_352
+LIM_10_76;Ярославская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_76
+LIM_05_208;Датская крона;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_208
+LIM_05_578;Норвежская крона;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_578
+LIM_01_07;Акт сверки взаимных расчетов;LIM_01;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_01_07
+LIM_05_324;Гвинейский франк;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_324
+LIM_01_02;Счет-фактура;LIM_01;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_01_02
+LIM_10_86;Ханты-Мансийский автономный округ — Югра;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_86
+LIM_13_C_28;Машины и оборудование, не включенные в другие группировки;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_C_28
+LIM_05_262;Франк Джибути;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_262
+LIM_10_78;г. Санкт-Петербург;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_78
+LIM_05_940;Уругвайское песо в индексированных единицах;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_940
+LIM_02_21;Доверительное управление имуществом;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_21
+LIM_05_292;Гибралтарский фунт;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_292
+LIM_05_124;Канадский доллар;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_124
+LIM_05_925;Леоне;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_925
+LIM_11_L;УСЛУГИ, СВЯЗАННЫЕ С НЕДВИЖИМЫМ ИМУЩЕСТВОМ;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_L
+LIM_05_400;Иорданский динар;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_400
+LIM_05_826;Фунт стерлингов;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_826
+LIM_05_634;Катарский риал;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_634
+LIM_05_191;Куна;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_191
+LIM_11_U;УСЛУГИ, ПРЕДОСТАВЛЯЕМЫЕ ЭКСТЕРРИТОРИАЛЬНЫМИ ОРГАНИЗАЦИЯМИ И ОРГАНАМИ;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_U
+LIM_12_H;РАБОТЫ В ОБЛАСТИ ТРАНСПОРТА И СКЛАДСКОГО ХОЗЯЙСТВА;LIM_12;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_12_H
+LIM_05_949;Турецкая лира;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_949
+LIM_05_414;Кувейтский динар;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_414
+LIM_10_61;Ростовская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_61
+LIM_10_20;Чеченская Республика;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_20
+LIM_05_558;Золотая кордоба;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_558
+LIM_02_25;Публичный конкурс;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_25
+LIM_05_050;Така;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_050
+LIM_13_C_25;Изделия металлические готовые, кроме машин и оборудования;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_C_25
+LIM_10_40;Калужская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_40
+LIM_05_646;Франк Руанды;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_646
+LIM_05_981;Лари;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_981
+LIM_05_072;Пула;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_072
+LIM_10_62;Рязанская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_62
+LIM_10_83;Ненецкий автономный округ;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_83
+LIM_13_C_30;Средства транспортные и оборудование, прочие;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_C_30
+LIM_05_682;Саудовский риял;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_682
+LIM_05_270;Даласи;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_270
+LIM_13_C_22;Изделия резиновые и пластмассовые;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_C_22
+LIM_05_926;Боливар Соберано;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_926
+LIM_10_31;Белгородская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_31
+LIM_02_22;Коммерческая концессия;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_22
+LIM_05_136;Доллар Островов Кайман;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_136
+LIM_05_360;Рупия;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_360
+LIM_05_941;Сербский динар;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_941
+LIM_13_C_29;Средства автотранспортные, прицепы и полуприцепы;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_C_29
+LIM_10_92;г. Севастополь;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_92
+LIM_10_64;Саратовская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_64
+LIM_05_430;Либерийский доллар;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_430
+LIM_05_608;Филиппинское песо;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_608
+LIM_05_972;Сомони;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_972
+LIM_05_368;Иракский динар;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_368
+LIM_10_22;Алтайский край;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_22
+LIM_05_524;Непальская рупия;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_524
+LIM_10_08;Республика Калмыкия;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_08
+LIM_10_54;Новосибирская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_54
+LIM_02_14;Банковский вклад;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_14
+LIM_12_S;ПРОЧИЕ РАБОТЫ;LIM_12;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_12_S
+LIM_12_E;РАБОТЫ В ОБЛАСТИ ОТХОДОВ;LIM_12;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_12_E
+LIM_05_096;Брунейский доллар;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_096
+LIM_02_05;Аренда;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_05
+LIM_05_968;Суринамский доллар;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_968
+LIM_10_42;Кемеровская область — Кузбасс;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_42
+LIM_05_498;Молдавский лей;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_498
+LIM_05_931;Конвертируемое песо;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_931
+LIM_13_C_33;Специализированная техника, производственная передвижная и самоходная машина и иное оборудование;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_C_33
+LIM_12_M;РАБОТЫ, СВЯЗАННЫЕ С НАУЧНОЙ, ИНЖЕНЕРНО-ТЕХНИЧЕСКОЙ И ПРОФЕССИОНАЛЬНОЙ ДЕЯТЕЛЬНОСТЬЮ;LIM_12;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_12_M
+LIM_05_944;Азербайджанский манат;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_944
+LIM_13_C_23;Продукты минеральные неметаллические прочие;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_C_23
+LIM_10_47;Ленинградская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_47
+LIM_05_504;Марокканский дирхам;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_504
+LIM_05_973;Кванза;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_973
+LIM_05_328;Гайанский доллар;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_328
+LIM_10_60;Псковская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_60
+LIM_10_93;Донецкая Народная Республика;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_93
+LIM_10_50;Московская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_50
+LIM_10_56;Оренбургская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_56
+LIM_05_104;Кьят;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_104
+LIM_01_05;Корректировочный счет-фактура;LIM_01;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_01_05
+LIM_05_051;Армянский драм;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_051
+LIM_05_936;Ганский седи;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_936
+LIM_11_K_65;Услуги по добровольному страхованию гражданской ответственности при транспортировании радиоактивных веществ, ядерных материалов, изделий на их основе и их отходов;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_65
+LIM_11_Q;УСЛУГИ В ОБЛАСТИ ЗДРАВООХРАНЕНИЯ И СОЦИАЛЬНЫЕ УСЛУГИ;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_Q
+LIM_01_18;Прейскурант;LIM_01;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_01_18
+LIM_10_70;Томская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_70
+LIM_05_598;Кина;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_598
+LIM_10_24;Красноярский край;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_24
+LIM_05_760;Сирийский фунт;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_760
+LIM_05_462;Руфия;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_462
+LIM_05_480;Маврикийская рупия;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_480
+LIM_13_C_27;Оборудование электрическое;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_C_27
+LIM_13_A;ПРОДУКЦИЯ СЕЛЬСКОГО, ЛЕСНОГО И РЫБНОГО ХОЗЯЙСТВА;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_A
+LIM_05_818;Египетский фунт;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_818
+LIM_05_590;Бальбоа;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_590
+LIM_02_01;Купля-продажа;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_01
+LIM_02_03;Дарение, пожертвование;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_03
+LIM_11_J;УСЛУГИ В ОБЛАСТИ ИНФОРМАЦИИ И СВЯЗИ;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_J
+LIM_05_344;Гонконгский доллар;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_344
+LIM_05_788;Тунисский динар;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_788
+LIM_10_37;Ивановская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_37
+LIM_11_I;УСЛУГИ ГОСТИНИЧНОГО ХОЗЯЙСТВА И ОБЩЕСТВЕННОГО ПИТАНИЯ;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_I
+LIM_05_064;Нгултрум;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_064
+LIM_05_807;Денар;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_807
+LIM_13_D;ЭЛЕКТРОЭНЕРГИЯ, ГАЗ, ПАР И КОНДИЦИОНИРОВАНИЕ ВОЗДУХА;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_D
+LIM_13_C_11;Напитки;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_C_11
+LIM_05_434;Ливийский динар;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_434
+LIM_10_90;Запорожская область;LIM_10;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_10_90
+LIM_02_15;Банковский счет;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_15
+LIM_05_928;Боливар Соберано;LIM_05;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_05_928
+LIM_01_21;Уведомление (о смене реквизитов, тарифа и прочее);LIM_01;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_01_21
+LIM_02_33;Трудовые отношения;LIM_02;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_02_33
+LIM_15_16;Министерство культуры Российской Федерации (Минкультуры России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_16
+LIM_15_19;Федеральная служба по гидрометеорологии и мониторингу окружающей среды (Росгидромет);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_19
+LIM_15_1;Правительство Российской Федерации;LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_1
+LIM_15_2;Председатель Правительства Российской Федерации;LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_2
+LIM_15_3;Министерство внутренних дел Российской Федерации (МВД России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_3
+LIM_15_4;ГУ МВД России по г. Москве;LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_4
+LIM_15_5;Министерство Российской Федерации по делам гражданской обороны, чрезвычайным ситуациям и ликвидации последствий стихийных бедствий (МЧС России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_5
+LIM_15_6;Министерство иностранных дел Российской Федерации (МИД России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_6
+LIM_15_7;Федеральное агентство по делам Содружества Независимых Государств, соотечественников, проживающих за рубежом, и по международному гуманитарному сотрудничеству (Россотрудничество);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_7
+LIM_15_8;Министерство обороны Российской Федерации (Минобороны России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_8
+LIM_15_9;Федеральная служба по военно-техническому сотрудничеству (ФСВТС России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_9
+LIM_15_10;Федеральная служба по техническому и экспортному контролю (ФСТЭК России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_10
+LIM_15_11;Министерство юстиции Российской Федерации (Минюст России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_11
+LIM_15_12;Федеральная служба исполнения наказаний (ФСИН России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_12
+LIM_15_13;Федеральная служба судебных приставов (ФССП России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_13
+LIM_15_14;Министерство здравоохранения Российской Федерации (Минздрав России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_14
+LIM_15_15;Федеральная служба по надзору в сфере здравоохранения (Росздравнадзор);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_15
+LIM_15_17;Министерство науки и высшего образования Российской Федерации (Минобрнауки России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_17
+LIM_15_18;Министерство природных ресурсов и экологии Российской Федерации (Минприроды России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_18
+LIM_15_20;Федеральная служба по надзору в сфере природопользования (Росприроднадзор);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_20
+LIM_15_21;Федеральное агентство водных ресурсов (Росводресурсы);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_21
+LIM_15_22;Федеральное агентство лесного хозяйства (Рослесхоз);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_22
+LIM_15_23;Федеральное агентство по недропользованию (Роснедра);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_23
+LIM_15_24;Министерство промышленности и торговли Российской Федерации (Минпромторг России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_24
+LIM_15_25;Федеральное агентство по техническому регулированию и метрологии (Росстандарт);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_25
+LIM_15_26;Министерство просвещения Российской Федерации (Минпросвещения России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_26
+LIM_15_27;Министерство Российской Федерации по развитию Дальнего Востока и Арктики (Минвостокразвития России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_27
+LIM_15_28;Министерство сельского хозяйства Российской Федерации (Минсельхоз России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_28
+LIM_15_29;Федеральная служба по ветеринарному и фитосанитарному надзору (Россельхознадзор);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_29
+LIM_15_30;Федеральное агентство по рыболовству (Росрыболовство);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_30
+LIM_15_31;Министерство спорта Российской Федерации (Минспорт России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_31
+LIM_15_32;Министерство строительства и жилищно-коммунального хозяйства Российской Федерации (Минстрой России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_32
+LIM_15_33;Министерство транспорта Российской Федерации (Минтранс России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_33
+LIM_15_34;Федеральная служба по надзору в сфере транспорта (Ространснадзор);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_34
+LIM_15_35;Федеральное агентство воздушного транспорта (Росавиация);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_35
+LIM_15_36;Федеральное дорожное агентство (Росавтодор);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_36
+LIM_15_37;Федеральное агентство железнодорожного транспорта (Росжелдор);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_37
+LIM_15_38;Федеральное агентство морского и речного транспорта (Росморречфлот);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_38
+LIM_15_39;Министерство труда и социальной защиты Российской Федерации (Минтруд России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_39
+LIM_15_40;Федеральная служба по труду и занятости (Роструд);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_40
+LIM_15_41;Министерство финансов Российской Федерации (Минфин России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_41
+LIM_15_42;Федеральная налоговая служба (ФНС России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_42
+LIM_15_43;Федеральная пробирная палата;LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_43
+LIM_15_44;Федеральная служба по регулированию алкогольного рынка (Росалкогольрегулирование);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_44
+LIM_15_45;Федеральная таможенная служба (ФТС России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_45
+LIM_15_46;Федеральное казначейство (Казначейство России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_46
+LIM_15_47;Федеральное агентство по управлению государственным имуществом (Росимущество);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_47
+LIM_15_48;Министерство цифрового развития, связи и массовых коммуникаций Российской Федерации (Минцифры России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_48
+LIM_15_49;Федеральная служба по надзору в сфере связи, информационных технологий и массовых коммуникаций (Роскомнадзор);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_49
+LIM_15_50;Министерство экономического развития Российской Федерации (Минэкономразвития России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_50
+LIM_15_51;Федеральная служба по аккредитации (Росаккредитация);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_51
+LIM_15_52;Федеральная служба государственной статистики (Росстат);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_52
+LIM_15_53;Федеральная служба по интеллектуальной собственности (Роспатент);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_53
+LIM_15_54;Министерство энергетики Российской Федерации (Минэнерго России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_54
+LIM_15_55;Служба внешней разведки Российской Федерации (СВР России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_55
+LIM_15_56;Федеральная служба безопасности Российской Федерации (ФСБ России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_56
+LIM_15_57;Федеральная служба войск национальной гвардии Российской Федерации (Росгвардия);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_57
+LIM_15_58;Федеральная служба охраны Российской Федерации (ФСО России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_58
+LIM_15_59;Федеральная служба по финансовому мониторингу (Росфинмониторинг);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_59
+LIM_15_60;Федеральное архивное агентство (Росархив);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_60
+LIM_15_61;Главное управление специальных программ Президента Российской Федерации (ГУСП);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_61
+LIM_15_62;Управление делами Президента Российской Федерации;LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_62
+LIM_15_63;Государственная фельдъегерская служба Российской Федерации (ГФС России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_63
+LIM_15_64;Федеральная антимонопольная служба (ФАС России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_64
+LIM_15_65;Федеральная служба государственной регистрации, кадастра и картографии (Росреестр);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_65
+LIM_15_66;Федеральная служба по надзору в сфере защиты прав потребителей и благополучия человека (Роспотребнадзор);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_66
+LIM_15_67;Федеральная служба по надзору в сфере здравоохранения (Росздравнадзор);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_67
+LIM_15_68;Федеральная служба по надзору в сфере образования и науки (Рособрнадзор);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_68
+LIM_15_69;Федеральная служба по экологическому, технологическому и атомному надзору (Ростехнадзор);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_69
+LIM_15_70;Федеральное агентство по государственным резервам (Росрезерв);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_70
+LIM_15_71;Федеральное медико-биологическое агентство (ФМБА России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_71
+LIM_15_72;Федеральное агентство по делам молодежи (Росмолодёжь);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_72
+LIM_15_73;Федеральное агентство по делам национальностей (ФАДН России);LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_73
+LIM_15_74;Федеральный фонд обязательного медицинского страхования;LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_74
+LIM_15_75;Фонд пенсионного и социального страхования;LIM_15;14.10.2024;;POWER_PWR_RESTR_VALUE_LIM_15_75
+LIM_01_168;Запрос;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_168
+LIM_01_22;Авансовый отчет;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_22
+LIM_01_23;Агентский договор, направленный на заключение и (или) сопровождение договора;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_23
+LIM_01_24;Аккредитив без предоставления приказодателем денежного покрытия, включая условия финансирования, предоставляемого банками контрагентами;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_24
+LIM_01_25;Аккредитив с предоставлением приказодателем денежного покрытия в сумме аккредитива;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_25
+LIM_01_26;Аккредитив, изменения к нему, включая увеличение сумм и продление (пролонгацию) срока действия;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_26
+LIM_01_27;Акт;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_27
+LIM_01_28;Акт взаимозачета;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_28
+LIM_01_29;Акт взаиморасчета со страховой организацией;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_29
+LIM_01_30;Акт инвентаризации;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_30
+LIM_01_31;Акт о выявленных недостатках;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_31
+LIM_01_32;Акт о страховом случае;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_32
+LIM_01_33;Акт обследования и категорирования;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_33
+LIM_01_34;Акт осмотра;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_34
+LIM_01_35;Акт оценки;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_35
+LIM_01_36;Акт по форме № КМ-3;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_36
+LIM_01_37;Акт по форме № МХ-1;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_37
+LIM_01_38;Акт по форме № МХ-3;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_38
+LIM_01_39;Акт по форме № ОС-1б;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_39
+LIM_01_40;Акт по форме № ОС-3;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_40
+LIM_01_41;Акт по форме № ОС-4;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_41
+LIM_01_42;Акт по форме № ОС-4а;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_42
+LIM_01_43;Акт по форме № ОС-4б;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_43
+LIM_01_44;Акт по форме № ТОРГ-15;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_44
+LIM_01_45;Акт по форме № ТОРГ-16;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_45
+LIM_01_46;Акт по форме № ТОРГ-2;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_46
+LIM_01_47;Акт по форме № ТОРГ-3;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_47
+LIM_01_48;Акт по форме Н-1;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_48
+LIM_01_49;Акт приема-передачи;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_49
+LIM_01_50;Акт приемки и / или расхождений;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_50
+LIM_01_51;Акт приемки-сдачи товара / работ / услуг / оборудования;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_51
+LIM_01_52;Акты возврата;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_52
+LIM_01_53;Акты вывода;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_53
+LIM_01_54;Акты передачи;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_54
+LIM_01_55;Акты разграничения балансовой принадлежности и эксплуатационной ответственности;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_55
+LIM_01_56;Акционерное соглашение;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_56
+LIM_01_57;Биржевой форвардный договор;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_57
+LIM_01_58;Бюллетень (опросный лист);LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_58
+LIM_01_59;Ведомость личных пенсионных взносов по договору;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_59
+LIM_01_60;Ведомость солидарных пенсионных взносов по договору;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_60
+LIM_01_61;Ведомость целевых пенсионных взносов по договору;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_61
+LIM_01_62;Внебиржевой форвардный договор;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_62
+LIM_01_63;Выписка из именного пенсионного счета;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_63
+LIM_01_64;Выписка из реестра независимых гарантий;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_64
+LIM_01_65;Выписка о поступивших и отраженных пенисонных взносах;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_65
+LIM_01_66;Выписка о поступивших и отраженных сберегательных взносах по договору;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_66
+LIM_01_67;Выписка по банковскому счету;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_67
+LIM_01_68;Выписка со счета по договору;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_68
+LIM_01_69;Выписка / письмо / информация об операциях по счетам в реестре;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_69
+LIM_01_70;Генеральное соглашение о срочных сделках на финансовых рынках;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_70
+LIM_01_71;Генеральное соглашение;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_71
+LIM_01_72;Данные биллинга;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_72
+LIM_01_73;Декларация о соответствии;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_73
+LIM_01_74;Депозитарный договор (договор о счете депо);LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_74
+LIM_01_75;Деривативы (ПФИ);LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_75
+LIM_01_76;Детализация счета;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_76
+LIM_01_77;Дефектная ведомость;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_77
+LIM_01_78;Договор аутсорсинга;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_78
+LIM_01_79;Договор аутстаффинга (о предоставлении труда работников (персонала);LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_79
+LIM_01_80;Договор долевого участия (ДДУ) в строительстве / инвестирование строительства;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_80
+LIM_01_81;Договор контрактного кредитования;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_81
+LIM_01_82;Договор кредитования текущей деятельности;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_82
+LIM_01_83;Договор кредитования;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_83
+LIM_01_84;Договор международного факторинга;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_84
+LIM_01_85;Договор на обработку персональных данных;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_85
+LIM_01_86;Договор на предоставление ломбардного кредита;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_86
+LIM_01_87;Договор на участие в платежной системе;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_87
+LIM_01_88;Договор о возмещении затрат работодателя на обучение;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_88
+LIM_01_89;Договор о выдаче векселя;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_89
+LIM_01_90;Договор о досрочной выплате (дисконтировании);LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_90
+LIM_01_91;Договор о межбанковском кредите;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_91
+LIM_01_92;Договор о полной материальной ответственности;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_92
+LIM_01_93;Договор о порядке уплаты плавающих маржевых сумм;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_93
+LIM_01_94;Договор о предоставлении возмещения недополученных доходов по кредитам физических лиц;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_94
+LIM_01_95;Договор о предоставлении постфинансирования;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_95
+LIM_01_96;Договор о резервном аккредитиве;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_96
+LIM_01_97;Договор об обеспечении исполнения обязательств;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_97
+LIM_01_98;Договор об обмене электронными документами через расчетную сеть Центрального банка Российской Федерации;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_98
+LIM_01_99;Договор об обмене электронными сообщениями при переводе денежных средств в рамках платежной системы Центрального банка Российской Федерации;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_99
+LIM_01_100;Договор об осуществлении прав участников;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_100
+LIM_01_101;Договор об участии в операциях по предоставлению и погашению кредитов Банка России, обеспеченных ценными бумагами или правами требования по кредитному договору;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_101
+LIM_01_102;Договор приобретения и/или отчуждения акций хозяйственного общества;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_102
+LIM_01_103;Договор проектного финансирования;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_103
+LIM_01_104;Договор с управляющей компанией, за исключением договоров доверительного управления;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_104
+LIM_01_105;Договор синдицированного кредита;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_105
+LIM_01_106;Договор страхования в составе комбинированного (комплексного) договора ипотечного страхования;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_106
+LIM_01_107;Договор страхования в составе комбинированного (комплексного) договора страхования;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_107
+LIM_01_108;Договор страхования коммерческого (торгового) кредита;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_108
+LIM_01_109;Договор (контракт, соглашение), дополнение и изменение к нему, оформляемые в связи с выдачей;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_109
+LIM_01_110;Договор коллективного страхования;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_110
+LIM_01_111;Договор на проведение совместной акции/стимулирующего мероприятия;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_111
+LIM_01_112;Договор о передаче полномочий единоличного исполнительного органа ООО управляющей организации;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_112
+LIM_01_113;Договор поручения Удостоверяющего Центра;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_113
+LIM_01_114;Договор с профессиональными участниками рынка ценных бумаг, имеющими лицензию на осуществление деятельности по ведению реестра (с регистраторами);LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_114
+LIM_01_115;Договор участия в программе лояльности;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_115
+LIM_01_116;Договор, заключаемый в связи с проведением аккредитивной и гарантийной операции;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_116
+LIM_01_117;Документы в другой негосударственный пенсионный фонд в связи с передачей средств пенсионных накоплений;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_117
+LIM_01_118;Документы в рамках осуществления профессиональной деятельности на рынке ценных бумаг;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_118
+LIM_01_119;Документы в рамках ПОД / ФТ;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_119
+LIM_01_120;Документы выплат правопреемникам вкладчиков и (или) участников по договору;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_120
+LIM_01_121;Документы на выдачу ТОКЕНА;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_121
+LIM_01_122;Документы на перевод в другие негосударственные пенсионные фонды обязательств и выкупной суммы по договору;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_122
+LIM_01_123;Документы на перевод обязательств в другие негосударственные пенсионные фонды по договору;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_123
+LIM_01_124;Документы по осуществлению выплат выкупных сумм по договору;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_124
+LIM_01_125;Документы по осуществлению выплат негосударственных пенсий по договору;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_125
+LIM_01_126;Документы по осуществлению выплат по договору;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_126
+LIM_01_127;Документы по осуществлению выплат правопреемникам;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_127
+LIM_01_128;Документы по осуществлению выплат правопреемникам вкладчиков и (или) участников по договору;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_128
+LIM_01_129;Документы по осуществлению выплат / индексаций негосударственных пенсий по договору;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_129
+LIM_01_130;Документы по осуществлению выплат / индексаций недополученных пенсий по договору;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_130
+LIM_01_131;Документы по осуществлению выплат / корректировке размера выплат за счет средств пенсионных накоплений застрахованным лицам по договору;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_131
+LIM_01_132;Документы по осуществлению индексации негосударственных пенсий по договору;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_132
+LIM_01_133;Документы по реструктуризации задолженности физического лица;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_133
+LIM_01_134;Документы по самосертификации FATCA / CRS;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_134
+LIM_01_135;Документы, касающиеся досрочного погашения ценных бумаг;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_135
+LIM_01_136;Документы, необходимые для обеспечения хозяйственной деятельности;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_136
+LIM_01_137;Документы, обеспечивающие деятельность филиала (представительства);LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_137
+LIM_01_138;Документы, по вопросам индивидуального персонифицированного учета в системе обязательного пенсионного страхования;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_138
+LIM_01_139;Документы, предоставляемые в СРО в отношении деятельности профессионального участника рынка ценных бумаг;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_139
+LIM_01_140;Документы, связанные c возникновением, изменением и / или прекращением правоотношений по заключенному договору;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_140
+LIM_01_141;Документы, связанные с выдачей / получением закладной, ее изменением, заменой и аннулированием;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_141
+LIM_01_142;Документы, связанные с заключением договора;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_142
+LIM_01_143;Документы, связанные с исполнением обязательств по соглашению о перераспределении земельного участка;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_143
+LIM_01_144;Документы, связанные с исполнением / неисполнением обязательств по акционерному соглашению;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_144
+LIM_01_145;Документы, связанные с исполнением / неисполнением обязательств по генеральному соглашению;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_145
+LIM_01_146;Документы, связанные с исполнением / неисполнением обязательств по ДДУ в строительстве/инвестирование строительства;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_146
+LIM_01_147;Документы, связанные с исполнением / неисполнением обязательств по договору приобретения и/или отчуждения акций хозяйственного общества;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_147
+LIM_01_148;Документы, связанные с исполнением / неисполнением обязательств по договору (соглашению);LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_148
+LIM_01_149;Документы, связанные с исполнением / неисполнением обязательств по договору (соглашению) об открытии аккредитива;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_149
+LIM_01_150;Документы, связанные с исполнением / неисполнением обязательств по договору о выдаче векселя;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_150
+LIM_01_151;Документы, связанные с исполнением / неисполнением обязательств по обеспечительному договору;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_151
+LIM_01_152;Документы, связанные с исполнением / неисполнением обязательств по предварительному договору (соглашению);LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_152
+LIM_01_153;Документы, связанные с исполнением / неисполнением обязательств по сделкам по собственной позиции;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_153
+LIM_01_154;Документы, связанные с исполнением / неисполнением, прекращением обязательств по соглашениям о порядке удовлетворения требований кредиторов;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_154
+LIM_01_155;Документы, связанные с конвертацией ценных бумаг;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_155
+LIM_01_156;Документы, связанные с отказом в страховой выплате;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_156
+LIM_01_157;Документы, связанные с передачей / выводом;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_157
+LIM_01_158;Документы, связанные с проведением аккредитивных мероприятий;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_158
+LIM_01_159;Документы, связанные с проведением гарантийных операций;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_159
+LIM_01_160;Документы, связанные с раскрытием (предоставлением) информации;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_160
+LIM_01_161;Документы, связанные с раскрытием (предоставлением) информации об акционерах (участниках) общества, о лицах под контролем либо значительным влиянием которых находится кредитная организация, в том числе в виде форм отчетности;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_161
+LIM_01_162;Документы, связанные с распоряжением и / или использованием;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_162
+LIM_01_163;Документы, связанные с реализацией годных остатков имущества, поступившего в собственность страховой организации после осуществления страховой выплаты;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_163
+LIM_01_164;Дополнительное соглашение к договору;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_164
+LIM_01_165;Журнал кассира-операциониста (Форма № КМ-4);LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_165
+LIM_01_166;Журнал учета вызовов технических специалистов и регистрации выполненных работ (Форма № КМ-8);LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_166
+LIM_01_167;Закладная (отметка на закладной);LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_167
+LIM_01_169;Запрос вкладчику - юридическому лицу на предоставление справки о наличии права Участника;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_169
+LIM_01_170;Запрос на предоставление документов, необходимых для идентификации Вкладчиков и Участников негосударственного пенсионного фонда, на обновление данных (в том числе персональных данных) Вкладчиков и Участников;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_170
+LIM_01_171;Запрос о предоставлении дополнительных документов и информации, в том числе связанных с изменением сроков урегулирования убытков;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_171
+LIM_01_172;Запрос и иные документы о взыскании денежных средств в порядке суброгации и регресса;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_172
+LIM_01_173;Запрос на предоставление выписок по счетам в реестре;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_173
+LIM_01_174;Запрос на предоставление документов и информации, адресованные вкладчикам и (или) участникам / застрахованным лицам и правопреемникам по договору;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_174
+LIM_01_175;Заявка на возмещение недополученных доходов;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_175
+LIM_01_176;Заявка на основании либо во исполнение рамочного договора;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_176
+LIM_01_177;Заявки на допуск в сооружения;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_177
+LIM_01_178;Заявление;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_178
+LIM_01_179;Заявление бенефициара об изменении условий аккредитива;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_179
+LIM_01_180;Заявление на подтверждение действительности;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_180
+LIM_01_181;Заявление на получение информации о статусе;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_181
+LIM_01_182;Заявление на приостановление (возобновление) действия;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_182
+LIM_01_183;Заявление на создание и выдачу;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_183
+LIM_01_184;Заявление о зачете взаимных требований;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_184
+LIM_01_185;Заявление о прекращении действия (аннулирования);LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_185
+LIM_01_186;Заявление о смене абонентского номера;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_186
+LIM_01_187;Заявление о смене владельца номера;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_187
+LIM_01_188;Заявление о смене тарифного плана;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_188
+LIM_01_189;Заявление об окончании абонентского обслуживания;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_189
+LIM_01_190;Заявление об отказе бенефициара от своих прав по аккредитиву;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_190
+LIM_01_191;Заявление об уточнении платежных реквизитов;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_191
+LIM_01_192;Заявление плательщика / приказодателя об отмене или отзыва аккредитива;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_192
+LIM_01_193;Заявление на блокировку / разблокировку номеров, замену Sim-карт;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_193
+LIM_01_194;Заявление на закрытие приложений обслуживания;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_194
+LIM_01_195;Заявление на изменение адреса и / или метода доставки счетов;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_195
+LIM_01_196;Заявление на изменение контактных данных;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_196
+LIM_01_197;Заявление на отмену операций по договору эквайринга;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_197
+LIM_01_198;Заявление на перенос средств между лицевыми счетами;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_198
+LIM_01_199;Заявление на подключение / отключение услуг, в том числе, услуг роуминга;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_199
+LIM_01_200;Заявление / анкета для открытия счетов в реестрах;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_200
+LIM_01_201;Заявление / уведомление о погашении / выкупе / досрочном погашении ценных бумаг;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_201
+LIM_01_202;Извещение о приемке товара на склад (RECADV);LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_202
+LIM_01_203;Инкассовое поручение;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_203
+LIM_01_204;Информационное письмо;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_204
+LIM_01_205;Информация о стоимости чистых активов;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_205
+LIM_01_206;Информация, подлежащая включению в закрытый реестр независимых гарантий;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_206
+LIM_01_207;Информация, подлежащая включению в реестр независимых гарантий;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_207
+LIM_01_208;Кассовая книга;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_208
+LIM_01_209;Ключевой информационный документ об условиях добровольного страхования ;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_209
+LIM_01_210;Конверсионная сделка;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_210
+LIM_01_211;Копии аккредитивов, оформленных на бумажном носителе;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_211
+LIM_01_212;Корпоративный договор;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_212
+LIM_01_213;Корреспонденция;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_213
+LIM_01_214;Кредитный договор (соглашение) для покрытия по аккредитивам;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_214
+LIM_01_215;Лицензионный договор;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_215
+LIM_01_216;Лицензионный договор на условиях исключительной лицензии;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_216
+LIM_01_217;Лицензионный договор на условиях простой (неисключительной) лицензии;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_217
+LIM_01_220;Меморандум;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_220
+LIM_01_221;Мировое соглашение;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_221
+LIM_01_222;Накладная международного образца CMR (International Waybill);LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_222
+LIM_01_223;Накладная по форме № М-15;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_223
+LIM_01_224;Накладная по форме № ТОРГ-13;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_224
+LIM_01_225;Независимые гарантии / банковские гарантии / резервные аккредитивы, изменения к ним, включая увеличение сумм и продление (пролонгацию) сроков действия;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_225
+LIM_01_226;Объявление;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_226
+LIM_01_227;Опционный договор;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_227
+LIM_01_228;Ответ на запрос / письмо;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_228
+LIM_01_229;Ответ / уведомление / письмо о совершенных операциях в рамках предоставления сведений юридическим лицам, включивших лицо в списки инсайдеров;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_229
+LIM_01_230;Отказ в удовлетворении требований бенефициаров;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_230
+LIM_01_231;Отказ бенефициара от своих прав;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_231
+LIM_01_232;Отчет;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_232
+LIM_01_233;Отчет агента;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_233
+LIM_01_234;Отчет комиссионера;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_234
+LIM_01_235;Отчет о назначенных негосударственных пенсиях закрытых договорах негосударственного пенсионного обеспечения Вкладчику – юридическому лицу;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_235
+LIM_01_236;Отчет об исполнении поручения;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_236
+LIM_01_237;Оферта / поручение на выдачу;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_237
+LIM_01_238;Паспорт безопасности объекта недвижимости;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_238
+LIM_01_239;Передаточное распоряжение;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_239
+LIM_01_240;Передаточный акт;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_240
+LIM_01_241;Письмо;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_241
+LIM_01_242;Письмо (акцепт), подтверждающее исполнение банком заявлений на открытие / увеличение / пролонгацию аккредитивов с применением ставки комиссионного вознаграждения;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_242
+LIM_01_243;Письмо об авизовании;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_243
+LIM_01_244;Письмо об авизовании аккредитива и изменений к нему;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_244
+LIM_01_245;Письмо, запрос;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_245
+LIM_01_246;Платежная ведомость;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_246
+LIM_01_247;Платежное поручение;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_247
+LIM_01_248;Подтверждение аккредитива, по которому банком-эмитентом не предоставлено исполняющему банку денежное покрытие в сумме подтверждения аккредитива;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_248
+LIM_01_249;Поручение;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_249
+LIM_01_250;Поручение на возврат;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_250
+LIM_01_251;Поручение на закрытие счета депо;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_251
+LIM_01_252;Поручение на изменение анкетных данных;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_252
+LIM_01_253;Поручение на открытие раздела счета депо;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_253
+LIM_01_254;Поручение на открытие счета депо (без права заключать депозитарный договор);LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_254
+LIM_01_255;Поручение на открытие счета депо (с правом заключать депозитарный договор);LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_255
+LIM_01_256;Поручение на перевод;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_256
+LIM_01_257;Поручение на перевод заложенных ценных бумаг;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_257
+LIM_01_258;Поручение на получение справок, отчетов, выписок;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_258
+LIM_01_259;Поручение на прием ценных бумаг на хранение и/или учет;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_259
+LIM_01_260;Поручение на регистрацию залога ценных бумаг;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_260
+LIM_01_261;Поручение на регистрацию последующего залога;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_261
+LIM_01_262;Поручение на регистрацию уступки права залога;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_262
+LIM_01_263;Поручение на резервирование;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_263
+LIM_01_264;Поручение на сделку;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_264
+LIM_01_265;Поручение на снятие ценных бумаг с хранения и/или учета;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_265
+LIM_01_266;Поручение на срочную сделку;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_266
+LIM_01_267;Поручение / распоряжение о прекращении;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_267
+LIM_01_268;Поручение / распоряжение о приостановлении (прекращении) государственной регистрации;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_268
+LIM_01_269;Поручение / распоряжение об установлении / изменении старшинства залогов;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_269
+LIM_01_270;Поручение / распоряжение / иные документы с целью совершения операций;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_270
+LIM_01_271;Предварительный договор;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_271
+LIM_01_272;Претензия;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_272
+LIM_01_273;Приложение, спецификация, дополнительное соглашение об изменении, расторжении и прекращении договора;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_273
+LIM_01_274;Приходный кассовый ордер;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_274
+LIM_01_275;Протокол о досрочном расторжении договора негосударственного пенисонного обеспечения с полнительными пенсионными основаниями;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_275
+LIM_01_276;Протокол (решение), оформляющее решение, принятое на общих собраниях участников (акционеров) коммерческих организаций;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_276
+LIM_01_277;Рамбурсные обязательства;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_277
+LIM_01_278;Рамочный договор;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_278
+LIM_01_279;Расписки и уведомления о регистрации заявлений (и прилагаемых к ним документов) Участников и Вкладчиков в рамках;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_279
+LIM_01_280;Расписки и уведомления о регистрации (получении) заявлений о выплатах выкупных сумм;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_280
+LIM_01_281;Расписки и уведомления о регистрации (получении) заявлений о единовременном взносе;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_281
+LIM_01_282;Расписки и уведомления о регистрации (получении) заявлений о периодических и единовременных выплатах;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_282
+LIM_01_283;Расписки и уведомления о регистрации (получении) заявлений правопреемников Участников;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_283
+LIM_01_284;Расписки, уведомления и иные документы в рамках исполнения;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_284
+LIM_01_285;Распоряжение;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_285
+LIM_01_286;Распоряжение на предоставление информации из реестра акционеров;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_286
+LIM_01_287;Распоряжение на страховую выплату;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_287
+LIM_01_288;Распоряжение о прекращении;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_288
+LIM_01_289;Распоряжение о расторжении индивидуальных пенсионных договоров с дополнительными пенсионными основаниями;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_289
+LIM_01_290;Распоряжение на перевод;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_290
+LIM_01_291;Распоряжение о внесении изменений в сведениях о заложенных ценных бумагах и условиях залога;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_291
+LIM_01_292;Расходный кассовый ордер;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_292
+LIM_01_293;Расчет суммы ущерба, причиненного страховым случаем;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_293
+LIM_01_294;Расчетные (платежные) документы;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_294
+LIM_01_295;Расчет стоимости активов;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_295
+LIM_01_296;Реестр;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_296
+LIM_01_297;Реестр застрахованных лиц;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_297
+LIM_01_298;Реестр рейсов;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_298
+LIM_01_299;Рекламационный акт;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_299
+LIM_01_300;Своп-договор;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_300
+LIM_01_301;Сделка;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_301
+LIM_01_302;Сделка по вопросу осуществления банковской деятельности;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_302
+LIM_01_303;Сделка по собственной позиции (в трейдинге);LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_303
+LIM_01_304;Сертификат соответствия;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_304
+LIM_01_305;Сканированные копии независимых гарантий / банковских гарантий / резервные аккредитивы, изменения к ним на бумажном носителе;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_305
+LIM_01_306;Сличительная ведомость по форме ИНВ-19;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_306
+LIM_01_307;Согласие;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_307
+LIM_01_308;Согласие / отказы бенефициара на изменения;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_308
+LIM_01_309;Согласие на предоставление приказодателю отсрочки возмещения платежа, произведенного банком по аккредитиву за счет собственных средств;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_309
+LIM_01_310;Соглашение;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_310
+LIM_01_311;Соглашение о возмещении потерь;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_311
+LIM_01_312;Соглашение о конкуренции;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_312
+LIM_01_313;Соглашение о конфиденциальности;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_313
+LIM_01_314;Соглашение о намерении;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_314
+LIM_01_315;Соглашение о перераспределении;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_315
+LIM_01_316;Соглашение о порядке;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_316
+LIM_01_317;Соглашение о порядке ведения переговоров;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_317
+LIM_01_318;Соглашение о порядке начисления процентов на остаток денежных средств на счете;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_318
+LIM_01_319;Соглашение о порядке удовлетворения требований кредиторов;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_319
+LIM_01_320;Соглашение о предоставлении опциона на заключение договора;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_320
+LIM_01_321;Соглашение о реструктуризации и / или урегулировании проблемной задолженности;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_321
+LIM_01_322;Соглашение об общих условиях проведения кассовых конверсионных сделок;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_322
+LIM_01_323;Соглашение об урегулировании страховых случаев;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_323
+LIM_01_324;Соглашение об электронной подписи;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_324
+LIM_01_325;Соглашение об электронном взаимодействии;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_325
+LIM_01_326;Соглашение с бенефициарами о порядке взаиодействия при расчетах бенефициара с участниками долевого строительства;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_326
+LIM_01_327;Соглашение о взаимопонимании;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_327
+LIM_01_328;Соглашение о гарантиях и заверениях;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_328
+LIM_01_329;Соглашение о кибербезопасности;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_329
+LIM_01_330;Соглашение о партнерстве (сотрудничестве);LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_330
+LIM_01_331;Соглашение о финансовой помощи;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_331
+LIM_01_332;Соглашение об урегулировании претензий, убытков, неустоек;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_332
+LIM_01_333;Соглашение об электронном документообороте;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_333
+LIM_01_334;Список аффилированных лиц негосударственного пенсионного фонда;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_334
+LIM_01_335;Список аффилированных лиц эмитента, включая списки аффилированных лиц, принадлежащих к той группе, к которой принадлежит эмитент, в том числе в виде форм отчетности;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_335
+LIM_01_336;Список и реестр на выпуск банковских карт;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_336
+LIM_01_337;Список связанных юридических лиц;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_337
+LIM_01_338;Список по расторжению индивидуальных пенсионных договоров с дополнительными пенсионными основаниями по договор;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_338
+LIM_01_339;Список подписантов;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_339
+LIM_01_340;Список подписантов Вкладчика;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_340
+LIM_01_341;Справка;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_341
+LIM_01_342;Справка о доходах 2-НДФЛ для участников;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_342
+LIM_01_343;Справка о перечисленных взносах для Участников;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_343
+LIM_01_344;Справка о товарообороте;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_344
+LIM_01_345;Справка по форме № КС-3;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_345
+LIM_01_346;Справка о выкупных суммах;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_346
+LIM_01_347;Справка о назначенных и выпаченных негосударственных пенсиях;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_347
+LIM_01_348;Справка о назначенных и произведенных выплатах по договору;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_348
+LIM_01_349;Справка о произведенных выплатах выкупных сумм по договору;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_349
+LIM_01_350;Справка / выписка;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_350
+LIM_01_351;Сублицензионный договор;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_351
+LIM_01_352;Требование об уплате денежной суммы;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_352
+LIM_01_353;Требование в адрес принципалов (приказодателей) об обязанности возмещения расходов / убытков / штрафов (пеней, неустоек);LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_353
+LIM_01_354;Требование о возмещении сумм / расходов / убытков / штрафов (пеней, неустоек) за нарушение условий договоров;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_354
+LIM_01_355;Требование о предоставлении выписки из списка лиц, имеющих право на участие в общем собрании акционеров;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_355
+LIM_01_356;Требование об уплате денежной суммы (требования платежа), и документы, прилагаемые к требованию об уплате денежной суммы (требованию платежа);LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_356
+LIM_01_357;Уведомление;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_357
+LIM_01_358;Уведомление о намерении передать имущество в доверительное управление / вывести имущество из доверительного управления;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_358
+LIM_01_359;Уведомление о расторжении индивидуального пенсионного договора с дополнительными пенсионными основаниями Вкладчиком - юридическим лицом;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_359
+LIM_01_360;Уведомление о смене банковских реквизитов;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_360
+LIM_01_361;Уведомление о смене тарифа;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_361
+LIM_01_362;Уведомление получателя средств / бенефициара о согласии / несогласии с изменением условий аккредитива;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_362
+LIM_01_363;Уведомление бенефициара о согласии / несогласии с изменением условий;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_363
+LIM_01_364;Уведомление о расчете задолженности (неустойки, штрафа, пени);LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_364
+LIM_01_365;Уведомление о согласии / отказе принять документы с расхождениями, представленные по аккредитиву;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_365
+LIM_01_366;Уведомление о факте выдачи;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_366
+LIM_01_367;Уведомление об открытии (выставлении) аккредитива;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_367
+LIM_01_368;Уведомление, справка, ответ на обращение и претензию, адресованные вкладчиками и (или) участниками / застрахованными лицами и правопреемниками по договору;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_368
+LIM_01_369;Учредительный договор;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_369
+LIM_01_370;Фьючерсный договор;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_370
+LIM_01_371;Чек;LIM_01;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_01_371
+LIM_02_34;Агентирование;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_34
+LIM_02_35;Аккредитив;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_35
+LIM_02_36;Архивное хранение;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_36
+LIM_02_37;Банковский вклад (депозит);LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_37
+LIM_02_38;Взнос;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_38
+LIM_02_39;Возмещение недополученного дохода по процентам, начисленным в течение льготного периода по договорам займа, заключенным с отдельными категориями заемщиков, в связи с прекращением обязательств по их уплате;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_39
+LIM_02_40;Возобновляемая кредитная линия;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_40
+LIM_02_41;Выдача банковской гарантии;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_41
+LIM_02_42;Выдача независимой гарантии;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_42
+LIM_02_43;Голосование на заседании совета директоров;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_43
+LIM_02_44;Голосование на собрании акционеров, участников;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_44
+LIM_02_45;Депозитная операция с конверсией;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_45
+LIM_02_46;Детализация счетов;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_46
+LIM_02_47;Доверительное управление средствами пенсионных резервов/накоплений;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_47
+LIM_02_48;Долгосрочное сбережение;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_48
+LIM_02_49;Досрочное негосударственное пенсионное обеспечение;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_49
+LIM_02_50;Задаток;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_50
+LIM_02_51;Заем;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_51
+LIM_02_52;Залог;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_52
+LIM_02_53;Залог исключительных прав;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_53
+LIM_02_54;Залог недвижимого имущества (ипотека);LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_54
+LIM_02_55;Залог обязательственных прав (прав требования);LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_55
+LIM_02_56;Залог права участников юридических лиц;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_56
+LIM_02_57;Залог права на средства на залоговом (банковском) счете;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_57
+LIM_02_58;Залог товара в обороте;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_58
+LIM_02_59;Зачет встречного однородного требования;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_59
+LIM_02_60;Инвестиционное кредитование;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_60
+LIM_02_61;Инвестиционный доход от доверительного управления;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_61
+LIM_02_62;Инкассация;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_62
+LIM_02_63;Использование системы обмена электронными документами;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_63
+LIM_02_64;Комиссия;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_64
+LIM_02_65;Конвертируемый займ;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_65
+LIM_02_66;Контрактное кредитование;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_66
+LIM_02_67;Корреспондентский счет (субсчет);LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_67
+LIM_02_68;Краткосрочное кредитование;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_68
+LIM_02_69;Кредит;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_69
+LIM_02_70;Купля-продажа ценной бумаги с обязательством обратного выкупа (репо);LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_70
+LIM_02_71;Ломбардный кредит;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_71
+LIM_02_72;Межбанковский кредит;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_72
+LIM_02_73;Международная перевозка груза/услуги по международной перевозке;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_73
+LIM_02_74;Международная и национальная платежная система;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_74
+LIM_02_75;Наем;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_75
+LIM_02_76;Назначение негосударственной пенсии;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_76
+LIM_02_106;Передача прав на закладную;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_106
+LIM_02_77;Наличие права Участника на назначение негосударственной пенсии;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_77
+LIM_02_78;Невозобновляемая кредитная линия;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_78
+LIM_02_79;Негосударственное пенсионное обеспечение;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_79
+LIM_02_80;Негосударственное пенсионное обеспечение с физическими лицами по типовым формам, утвержденным фондом;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_80
+LIM_02_81;Негосударственное пенсионное обеспечение с юридическими лицами по типовым формам, утвержденным фондом;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_81
+LIM_02_82;Негосударственное пенсионное обеспечение физических лиц;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_82
+LIM_02_83;Негосударственное пенсионное обеспечение юридических лиц;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_83
+LIM_02_84;Негосударственный пенсионный фонд;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_84
+LIM_02_85;Номинальный счет;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_85
+LIM_02_86;Обеспечительный платеж/обязательства по договорам обеспечительного платежа;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_86
+LIM_02_87;Обработка и зачисление на счет наличных денег;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_87
+LIM_02_88;Обязательства негосударственного пенсионного фонда по негосударственному пенисонному обеспечению;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_88
+LIM_02_89;Обязательства негосударственного пенсионного фонда по обязательному пенисонному страхованию;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_89
+LIM_02_90;Обязательства негосударственного пенсионного фонда по формированию долгосрочных сбережений;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_90
+LIM_02_91;Обязательства по договору;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_91
+LIM_02_92;Обязательства по договору заказа и (или) авторского заказа;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_92
+LIM_02_93;Обязательства по лицензионному (сублицензионному) договору;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_93
+LIM_02_94;Обязательства по опционному договору, договору на предоставление опциона и опционам на заключение договора;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_94
+LIM_02_95;Обязательства, вытекающие из договору, являющемуся производными финансовыми инструментами;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_95
+LIM_02_96;Обязательства, вытекающие из договора по операциям торгового финансирования;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_96
+LIM_02_97;Обязательство о неразглашении инсайдерской информации;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_97
+LIM_02_98;Овердрафт с лимитом дебетового остатка;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_98
+LIM_02_99;Овердрафт с общим лимитом;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_99
+LIM_02_100;Открытие, изменение, подтверждение и исполнение аккредитива, финансирование по аккредитиву и проведение аккредитивных операций;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_100
+LIM_02_101;Отчуждение исключительного права;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_101
+LIM_02_102;Пенсионная выплата участнику;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_102
+LIM_02_103;Перевод долга;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_103
+LIM_02_104;Перевозка грузов;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_104
+LIM_02_105;Перевозка пассажиров;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_105
+LIM_02_107;Перераспределение денежных средств по банковским счетам клиентов;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_107
+LIM_02_108;Получение выкупной суммы;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_108
+LIM_02_109;Пользование общим имуществом;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_109
+LIM_02_110;Поручение;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_110
+LIM_02_111;Поручительство;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_111
+LIM_02_112;Поставка;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_112
+LIM_02_113;Потребительский кредит;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_113
+LIM_02_114;Предоставление права использования объекта смежных прав;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_114
+LIM_02_115;Предоставление права использования объекта патентного права;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_115
+LIM_02_116;Прекращение залога;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_116
+LIM_02_117;Прекращение обязательства невозможностью исполнения;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_117
+LIM_02_118;Прекращение обязательства зачетом;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_118
+LIM_02_119;Прекращение обязательства новацией;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_119
+LIM_02_120;Прекращение обязательства путем отступного;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_120
+LIM_02_121;Прекращение обязательства невозможностью исполнения;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_121
+LIM_02_122;Присоединение;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_122
+LIM_02_123;Простое товарищество (совместная деятельность/партнерство);LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_123
+LIM_02_124;Прощение долга;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_124
+LIM_02_125;Публичный депозитный счет;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_125
+LIM_02_126;Расчеты по аккредитивам;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_126
+LIM_02_127;Регулирующие создание и обслуживание совместных (co-branded) банковских карт;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_127
+LIM_02_128;Розничная купля-продажа;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_128
+LIM_02_129;Синдицированный кредит;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_129
+LIM_02_130;Складское хранение;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_130
+LIM_02_131;Слияние;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_131
+LIM_02_132;Смена страховой организации;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_132
+LIM_02_133;Собрание членов некоммерческих организаций (ассоциация (союз), кооператив, общественная организация, товарищество собственников недвижимости);LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_133
+LIM_02_134;Содержание общего имущества;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_134
+LIM_02_135;Создание (учреждение) коммерческой организации;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_135
+LIM_02_136;Создание служебного произведения;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_136
+LIM_02_137;Cпонсорство при вступлении в члены международной платежной системы;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_137
+LIM_02_138;Специальный счет;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_138
+LIM_02_139;Субаренда;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_139
+LIM_02_140;Счет эскроу / Условное депонирование (эскроу);LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_140
+LIM_02_141;Транспортная экспедиция;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_141
+LIM_02_142;Уступка права требования (цессия);LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_142
+LIM_02_143;Финансирование под уступку денежного требования (факторинг);LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_143
+LIM_02_144;Финансовая аренда (лизинг);LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_144
+LIM_02_145;Хранение в банке;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_145
+LIM_02_146;Хранение в ломбарде;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_146
+LIM_02_147;Хранение вещи, являющихся предметом спора (секвестр);LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_147
+LIM_02_148;Хранение ценностей в индивидуальном банковском сейфе;LIM_02;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_02_148
+LIM_17_10;Закладные;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_10
+LIM_17_11;Инвестиционные паи паевых инвестиционных фондов;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_11
+LIM_17_12;Иные ценные бумаги;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_12
+LIM_17_13;Коносаменты;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_13
+LIM_17_14;Облигации;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_14
+LIM_17_15;Чеки;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_15
+LIM_17_16;Иное имущество;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_16
+LIM_17_17;Акции / доли в уставном капитале хозяйственного общества;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_17
+LIM_17_18;Валютные ценности;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_18
+LIM_17_19;Доля в праве общей долевой собственности;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_19
+LIM_17_20;Имущественные права;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_20
+LIM_17_21;Инвестиционные монеты;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_21
+LIM_17_22;Иностранная валюта;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_22
+LIM_17_23;Материальные ценности;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_23
+LIM_17_24;Нематериальные блага;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_24
+LIM_17_25;Памятные монеты;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_25
+LIM_17_26;Памятная монета из драгоценных металлов;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_26
+LIM_17_27;Платежный и расчетный документ;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_27
+LIM_17_28;Программно-техническое (программно-аппаратное) средство;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_28
+LIM_17_29;Результат интеллектуальной деятельности;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_29
+LIM_17_30;Географическое указание;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_30
+LIM_17_31;Коммерческое обозначение;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_31
+LIM_17_32;Наименование места происхождения товара;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_32
+LIM_17_33;"Объект авторского права (произведение науки, литературы и искусства; программа для ЭВМ; база данных)";LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_33
+LIM_17_34;"Объект патентного права (изобретение; полезная модель; промышленный образец)";LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_34
+LIM_17_35;"Объект смежных прав (исполнение; фонограмма; сообщение в эфире или по кабелю радио- или телепередачи)";LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_35
+LIM_17_36;"Особый объект (селекционное достижение; топология интегральной микросхемы; секрет производства (ноу-хау)";LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_36
+LIM_17_37;Средство индивидуализации;LIM_17;18.03.2025;;POWER_PWR_RESTR_VALUE_LIM_17_37
+LIM_17_38;Товарный знак и знак обслуживания;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_38
+LIM_17_39;Фирменное наименование;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_39
+LIM_11_M_01;"Услуги головных офисов; услуги консультативные в области управления предприятием";LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_M_01
+LIM_11_H_01;Услуги сухопутного и трубопроводного транспорта;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_H_01
+LIM_11_R_01;Услуги по организации и проведению азартных игр и заключению пари, лотерей;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_R_01
+LIM_11_S_01;Услуги общественных организаций и прочих некоммерческих организаций;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_S_01
+LIM_11_Q_01;Услуги в области здравоохранения;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_Q_01
+LIM_11_N_01;Услуги по аренде и лизингу;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_N_01
+LIM_11_S_02;Услуги персональные прочие;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_S_02
+LIM_11_M_02;Услуги рекламные и услуги по исследованию конъюнктуры рынка;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_M_02
+LIM_11_J_01;Услуги издательские;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_J_01
+LIM_11_M_03;Услуги ветеринарные;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_M_03
+LIM_11_H_02;Услуги по складированию и вспомогательные транспортные услуги;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_H_02
+LIM_11_P_01;Услуги в области образования;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_P_01
+LIM_13_E_04;Вода природная;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_E_04
+LIM_11_J_02;Услуги в области теле- и радиовещания;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_J_02
+LIM_12_E_01;Работы по утилизации отходов;LIM_12;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_12_E_01
+LIM_11_J_03;"Услуги по разработке программного обеспечения; консультационные и аналогичные услуги в области информационных технологий";LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_J_03
+LIM_11_M_04;Услуги юридические и бухгалтерские;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_M_04
+LIM_11_E_01;"Услуги по сбору, обработке и удалению отходов; услуги по утилизации отходов";LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_E_01
+LIM_11_Q_02;Услуги социальные без обеспечения проживания;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_Q_02
+LIM_12_H_01;Работы по регулярным перевозкам сухопутным транспортом;LIM_12;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_12_H_01
+LIM_11_B_01;Услуги в области добычи полезных ископаемых;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_B_01
+LIM_11_R_02;Услуги в области творчества, искусства и развлечений;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_R_02
+LIM_11_G_01;Услуги по оптовой торговле, кроме оптовой торговли автотранспортными средствами и мотоциклами;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_G_01
+LIM_11_O_01;Услуги в области государственного управления и обеспечения военной безопасности, услуги в области обязательного социального обеспечения;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_O_01
+LIM_11_I_01;Услуги по предоставлению мест для временного проживания;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_I_01
+LIM_11_J_04;Услуги по производству кинофильмов, видеофильмов и телевизионных программ, звукозаписей и изданию музыкальных записей;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_J_04
+LIM_11_J_05;Услуги в области информационных технологий;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_J_05
+LIM_13_F_01;Сооружения;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_F_01
+LIM_11_J_06;Услуги телекоммуникационные;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_J_06
+LIM_11_E_02;"Услуги по водоотведению; шлам сточных вод";LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_E_02
+LIM_11_N_02;Услуги по обеспечению безопасности и проведению расследований;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_N_02
+LIM_12_M_01;Работы, связанные с научными исследованиями и экспериментальными разработками;LIM_12;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_12_M_01
+LIM_11_V_25;Услуги по размещению средств страховых взносов на финансирование накопительной части трудовой пенсии, поступивших в течение финансового года в Социальный фонд России, на депозитах в валюте Российской Федерации;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_25
+LIM_11_H_03;Услуги воздушного и космического транспорта;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_H_03
+LIM_12_M_02;Работы в области архитектуры и инженерно-технического проектирования, технических испытаний, исследований и анализа;LIM_12;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_12_M_02
+LIM_11_C_01;Услуги печатные и услуги по копированию звуко- и видеозаписей, а также программных средств;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_C_01
+LIM_11_N_03;Услуги по трудоустройству и подбору персонала;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_N_03
+LIM_11_H_04;Услуги водного транспорта;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_H_04
+LIM_11_M_05;Услуги в области архитектуры и инженерно-технического проектирования, технических испытаний, исследований и анализа;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_M_05
+LIM_11_K_02;Услуги вспомогательные, связанные с услугами финансового посредничества и страхования;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_K_02
+LIM_11_R_03;Услуги, связанные со спортом, и услуги по организации развлечений и отдыха;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_R_03
+LIM_11_L_01;Услуги по операциям с недвижимым имуществом;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_L_01
+LIM_11_N_04;Услуги туристических агентств, туроператоров и прочие услуги по бронированию и сопутствующие им услуги;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_N_04
+LIM_13_B_04;Руды металлические;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_B_04
+LIM_11_U_01;Услуги, предоставляемые экстерриториальными организациями и органами;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_U_01
+LIM_12_H_02;Вспомогательные транспортные работы;LIM_12;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_12_H_02
+LIM_11_N_05;Услуги в области административного, хозяйственного и прочего вспомогательного обслуживания;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_N_05
+LIM_12_F_02;Работы строительные специализированные;LIM_12;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_12_F_02
+LIM_12_S_01;Работы персональные прочие;LIM_12;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_12_S_01
+LIM_12_M_03;Работы профессиональные, научные и технические, прочие;LIM_12;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_12_M_03
+LIM_11_C_02;Услуги по литью металлов;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_C_02
+LIM_13_F_02;Здания;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_F_02
+LIM_11_D_01;Услуги по электроэнергии, газу, пару и кондиционированию воздуха;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_D_01
+LIM_13_D_01;Газ;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_D_01
+LIM_11_H_05;Услуги почтовой связи и услуги курьерские;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_H_05
+LIM_11_M_06;Услуги профессиональные, научные и технические, прочие;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_M_06
+LIM_11_N_06;Услуги по обслуживанию зданий и территорий;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_N_06
+LIM_11_G_02;Услуги по розничной торговле, кроме розничной торговли автотранспортными средствами и мотоциклами;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_G_02
+LIM_11_T_01;Услуги частных домашних хозяйств для собственных нужд;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_T_01
+LIM_11_E_03;Услуги по рекультивации и прочие услуги по утилизации отходов;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_E_03
+LIM_11_E_04;Услуги по очистке воды и водоснабжению;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_E_04
+LIM_11_R_04;Услуги библиотек, архивов, музеев и прочие услуги в области культуры;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_R_04
+LIM_11_M_07;Услуги, связанные с научными исследованиями и экспериментальными разработками;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_M_07
+LIM_11_Q_03;Услуги по предоставлению ухода с обеспечением проживания;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_Q_03
+LIM_13_B_03;Продукция горнодобывающих производств прочая;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_B_03
+LIM_11_I_02;Услуги общественного питания;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_I_02
+LIM_11_T_02;Услуги домашних хозяйств с наемными работниками;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_T_02
+LIM_11_S_03;Услуги по ремонту компьютеров, предметов личного потребления и бытовых товаров;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_S_03
+LIM_11_K_03;Услуги по страхованию, перестрахованию и негосударственному пенсионному обеспечению, кроме обязательного социального обеспечения;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_K_03
+LIM_11_G_03;Услуги по оптовой и розничной торговле и услуги по ремонту автотранспортных средств и мотоциклов;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_G_03
+LIM_12_F_03;Работы по возведению зданий;LIM_12;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_12_F_03
+LIM_11_C_03;Услуги по ремонту и монтажу машин и оборудования;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_C_03
+LIM_11_C_04;Услуги, связанные с текстильными изделиями;LIM_11;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_11_C_04
+LIM_12_H_04;Работы по ремонту автотранспортных средств и мотоциклов;LIM_12;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_12_H_04
+LIM_11_A_04;Услуги сельского, лесного и рыбного хозяйств;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_A_04
+LIM_11_C_05;Услуги обрабатывающих производств;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_C_05
+LIM_11_G_04;Услуги по техническому обслуживанию транспортного средства;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_G_04
+LIM_11_G_05;Услуги по техническому осмотру транспортных средств;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_G_05
+LIM_11_G_06;Услуги в сфере торговли;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_G_06
+LIM_11_H_06;Услуги транспорта и складского хозяйства;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_H_06
+LIM_11_H_07;Комплексные услуги, связанные с транспортировкой, хранением, экспедированием и таможенным оформлением (3PL-логистика);LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_H_07
+LIM_11_H_08;Транспортно-экспедиционные услуги;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_H_08
+LIM_11_H_09;Услуги по доставке, перевозке денежных средств, ценных бумаг, иных ценностей и банковских документов (кроме инкассации);LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_H_09
+LIM_11_H_10;Услуги по международной перевозке;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_H_10
+LIM_11_H_11;Услуги стойка-паллет;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_H_11
+LIM_11_H_12;Услуги таможенного представителя, услуги по совершению таможенных операций (таможенного оформления);LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_H_12
+LIM_11_J_07;Услуги в области информации и связи;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_J_07
+LIM_11_J_08;Услуги информационно-консультативные;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_J_08
+LIM_11_J_09;Услуги о предоставлении доступа к программам для ЭВМ и (или) базам данных;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_J_09
+LIM_11_J_10;Услуги по поставке экземпляров программного обеспечения;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_J_10
+LIM_11_J_11;Услуги по предоставлению информации;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_J_11
+LIM_11_J_12;Услуги связи;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_J_12
+LIM_11_J_13;Услуги технической поддержки (технического сопровождения);LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_J_13
+LIM_11_J_14;Услуги хостинга;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_J_14
+LIM_11_J_15;Услуги, связанные с использованием доменного имени;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_J_15
+LIM_11_J_16;Услуги по передаче средств криптографической защиты информации и шифрования;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_J_16
+LIM_11_J_17;Услуги по размещению рекламно-информационных материалов;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_J_17
+LIM_11_J_18;Услуги по распространению информации об опросах третьих лиц;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_J_18
+LIM_11_M_08;Услуги по осуществлению технического контроля (надзора);LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_M_08
+LIM_11_F_02;Услуги, связанные со строительством и эксплуатацией объектов недвижимости;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_F_02
+LIM_11_F_03;Услуги по оспариванию кадастровой стоимости;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_F_03
+LIM_11_M_09;Услуги по техническому обслуживанию и поверке средств измерения;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_M_09
+LIM_11_N_07;Услуги по техническому обслуживанию и ремонту сети канализации;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_N_07
+LIM_11_N_08;Услуги по обеспечению пожарной безопасности;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_N_08
+LIM_11_N_09;Услуги по обеспечению безопасности в чрезвычайных ситуациях;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_N_09
+LIM_11_N_10;Услуги по обеспечению безопасности с использованием комплекса тревожной сигнализации;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_N_10
+LIM_11_N_11;Услуги охранных служб;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_N_11
+LIM_11_N_12;Услуги по комплексному обслуживанию помещений;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_N_12
+LIM_11_N_13;Услуги по дезинфекции, дезинсекции и дератизации;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_N_13
+LIM_11_N_14;Услуги клининга, услуги по уборке помещений и территорий;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_N_14
+LIM_11_N_15;Коммунальные услуги;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_N_15
+LIM_11_N_16;Услуги по ведению кадрового делопроизводства;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_N_16
+LIM_11_N_17;Услуги по проведению специальной оценки условий труда;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_N_17
+LIM_11_N_18;Услуги HR;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_N_18
+LIM_11_V_10;Услуги операторов платежной инфраструктуры;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_10
+LIM_11_V_11;Услуги по выпуску зарплатных/корпоративных банковских карт;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_11
+LIM_11_V_12;Услуги по выпуску карт и предоплаченных финансовых продуктов других эмитентов;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_12
+LIM_11_V_13;Услуги по выпуску карт российских платежных систем;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_13
+LIM_11_V_14;Услуги по выпуску международных платежных карт;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_14
+LIM_11_V_15;Услуги по выпуску, распространению и обслуживанию платежных карт;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_15
+LIM_11_V_16;Услуги по кредитованию на основании решений скоринговой системы или группы компетентных лиц;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_16
+LIM_11_V_17;Услуги по обмену документами в электронном виде с использованием Системы передачи финансовых сообщений Банка России;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_17
+LIM_11_V_18;Услуги по переводу денежных средств физических лиц;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_18
+LIM_11_V_19;Услуги по переводу денежных средств юридических лиц;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_19
+LIM_11_V_20;Услуги по предоставлению кредитов физическим лицам;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_20
+LIM_11_V_21;Услуги по предоставлению кредитов юридическим лицам/индивидуальным предпринимателям;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_21
+LIM_11_V_22;Услуги по размену денежных средств;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_22
+LIM_11_K_05;Услуги по страхованию имущества юридических лиц (кроме страхования транспортных средств и сельскохозяйственного страхования);LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_05
+LIM_11_K_06;Услуги по сельскохозяйственному страхованию, осуществляемому с государственной поддержкой;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_06
+LIM_11_K_07;Услуги по страхованию автотранспортных средств;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_07
+LIM_11_K_08;Услуги по страхованию грузов;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_08
+LIM_11_K_09;Услуги по страхованию железнодорожного подвижного состава;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_09
+LIM_11_K_10;Услуги по страхованию имущества граждан;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_10
+LIM_11_K_11;Услуги по страхованию имущества граждан от риска утраты в результате прекращения права собственности и других вещных прав на недвижимое имущество (титула собственности);LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_11
+LIM_11_K_12;Услуги по страхованию имущества от ущерба в результате пожара и прочих повреждений;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_12
+LIM_11_K_13;Услуги по страхованию имущества сельскохозяйственного товаропроизводителя, заемщиков по договорам кредита (займа);LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_13
+LIM_11_K_14;Услуги по страхованию имущества юридического лица;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_14
+LIM_11_K_15;Услуги по страхованию имущества юридического лица от огня и других опасностей промышленного и коммерческого предприятия, учреждения и организации;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_15
+LIM_11_K_16;Услуги по страхованию имущества юридического лица от риска утраты в результате прекращения права собственности и других вещных прав на недвижимое имущество (титула собственности);LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_16
+LIM_11_K_17;Услуги по страхованию имущества, используемого при проведении строительно-монтажных работ;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_17
+LIM_11_K_18;Услуги по страхованию морского, воздушного, космического и прочих видов транспорта;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_18
+LIM_11_K_19;Услуги по страхованию ценностей, сданных на хранение;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_19
+LIM_11_K_20;Услуги по страхованию имущества граждан при перевозке;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_20
+LIM_11_K_21;Услуги в сфере страхования жизни и здоровья;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_21
+LIM_11_K_22;Услуги по страхованию жизни и здоровья заемщика по договору кредита (займа), в том числе обеспеченного ипотекой;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_22
+LIM_11_K_23;Услуги по страхованию жизни на случай смерти, дожития до определенного возраста или срока либо наступления иного события;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_23
+LIM_11_K_24;Услуги по страхованию жизни на случай смерти, дожития до определенного возраста или срока либо наступления иного события без условия осуществления периодических страховых выплат (ренты, аннуитетов);LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_24
+LIM_11_K_25;Услуги в сфере страхования от несчатных случаев;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_25
+LIM_11_K_26;Услуги по добровольному страхованию от несчастных случаев и болезней;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_26
+LIM_11_K_27;Услуги по добровольному страхованию граждан, выезжающих за рубеж, от несчастных случаев и болезней;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_27
+LIM_11_K_28;Услуги по добровольному страхованию пассажиров от несчастного случая и болезни;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_28
+LIM_11_K_29;Услуги по добровольному страхованию работодателем своих работников от несчастного случая и болезни;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_29
+LIM_11_K_30;Услуги по страхованию физических лиц от риска радиационного воздействия;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_30
+LIM_11_K_31;Услуги по страхованию гражданских и(или) муниципальных служащих от несчастных случаев и болезни;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_31
+LIM_11_K_32;Услуги по страхованию спортсменов от несчастного случая и болезни;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_32
+LIM_11_K_33;Услуги по страхованию пациентов, участвующих в клинических исследованиях лекарственного препарата для медицинского применения, от несчастных случаев и болезни;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_33
+LIM_11_K_34;Услуги по страхованию от несчастных случаев на производстве и профессиональных заболеваний;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_34
+LIM_11_K_35;Услуги по страхованию посетителей массовых мероприятий от несчастных случаев;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_35
+LIM_11_K_36;Услуги в сфере страхования гражданской ответственности;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_36
+LIM_11_K_37;Услуги по добровольному страхованию гражданской ответственности владельцев и эксплуатантов аэропортов, органов управления воздушным движением за причинение вреда третьим лицам;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_37
+LIM_11_K_38;Услуги по добровольному страхованию гражданской ответственности владельцев средств наземного транспорта, кроме автотранспортных средств;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_38
+LIM_11_K_39;Услуги по добровольному страхованию гражданской ответственности за причинение вреда третьим лицам;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_39
+LIM_11_K_40;Услуги по добровольному страхованию гражданской ответственности за причинение вреда третьим лицам при перевозках опасных грузов;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_40
+LIM_11_K_61;Услуги по добровольному страхованию гражданской ответственности организаций, эксплуатирующих опасные объекты;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_61
+LIM_11_K_41;Услуги по добровольному страхованию гражданской ответственности организаций, осуществляющих строительно-монтажные работы, за причинение вреда третьим лицам;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_41
+LIM_11_K_42;Услуги по добровольному страхованию гражданской ответственности организаций, эксплуатирующих гидротехнические сооружения;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_42
+LIM_11_K_43;Услуги по добровольному страхованию гражданской ответственности адвокатов;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_43
+LIM_11_K_44;Услуги по добровольному страхованию гражданской ответственности аудиторских организаций и индивидуальных аудиторов;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_44
+LIM_11_K_45;Услуги по добровольному страхованию гражданской ответственности владельцев авиатранспортных средств и авиаперевозчиков за причинение вреда третьим лицам;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_45
+LIM_11_K_46;Услуги по добровольному страхованию гражданской ответственности владельцев автотранспортных средств;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_46
+LIM_11_K_47;Услуги по добровольному страхованию гражданской ответственности владельцев средств водного транспорта;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_47
+LIM_11_K_48;Услуги по добровольному страхованию гражданской ответственности владельцев средств воздушного транспорта;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_48
+LIM_11_K_49;Услуги по добровольному страхованию гражданской ответственности владельцев средств железнодорожного транспорта;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_49
+LIM_11_K_50;Услуги по добровольному страхованию гражданской ответственности владельцев средств морского транспорта;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_50
+LIM_11_K_51;Услуги по добровольному страхованию гражданской ответственности владельцев средств наземного транспорта (кроме средств железнодорожного транспорта);LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_51
+LIM_11_K_52;Услуги по добровольному страхованию гражданской ответственности гражданин за причинение вреда третьим лицам при эксплуатации жилого помещения;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_52
+LIM_11_K_53;Услуги по добровольному страхованию гражданской ответственности за неисполнение или ненадлежащее исполнение обязательств по договору;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_53
+LIM_11_K_54;Услуги по добровольному страхованию гражданской ответственности за причинение вреда вследствие недостатков товаров, работ, услуг (по договорам страхования с индивидуальными предпринимателями и юридическими лицами);LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_54
+LIM_11_K_55;Услуги по добровольному страхованию гражданской ответственности за причинение вреда третьим лицам на средствах водного транспорта;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_55
+LIM_11_K_56;Услуги по добровольному страхованию гражданской ответственности за причинение вреда третьим лицам при осуществлении профессиональной деятельности;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_56
+LIM_11_K_57;Услуги по добровольному страхованию гражданской ответственности изготовителей (товаропроизводителей) и продавцов товаров;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_57
+LIM_11_K_58;Услуги по добровольному страхованию гражданской ответственности исполнителей работ, услуг;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_58
+LIM_11_K_59;Услуги по добровольному страхованию гражданской ответственности нотариусов;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_59
+LIM_11_K_60;Услуги по добровольному страхованию гражданской ответственности операторов транспортных терминалов;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_60
+LIM_11_K_62;Услуги по добровольному страхованию гражданской ответственности организаций, эксплуатирующих опасные объекты (кроме опасных производственных объектов, гидротехнических сооружений);LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_62
+LIM_11_K_63;Услуги по добровольному страхованию гражданской ответственности оценщиков;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_63
+LIM_11_K_67;Услуги по добровольному страхованию гражданской ответственности фрахтователей;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_67
+LIM_11_K_68;Услуги по добровольному страхованию гражданской ответственности членов СРО за причинение вреда третьим лицам вследствие недостатков строительных работ, оказывающих влияние на безопасность объектов строительства;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_68
+LIM_11_K_69;Услуги по добровольному страхованию гражданской ответственности членов СРО, основанной на членстве лиц, осуществляющих архитектурно-строительное проектирование и/или инженерные изыскания, за причинение вреда третьим лицам;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_69
+LIM_11_K_70;Услуги по добровольному страхованию гражданской ответственности эксплуатирующих организаций-операторов ядерных установок;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_70
+LIM_11_K_71;Услуги по добровольному страхованию гражданской ответственности, дополнительных расходов по локализации и ликвидации последствий чрезвычайных ситуаций;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_71
+LIM_11_K_72;Услуги по обязательному страхованию гражданской ответственности владельцев лифтов, подъемных платформ для инвалидов, эскалаторов (за исключением эскалаторов в метрополитенах), пассажирских конвейеров (движущихся пешеходных дорожек);LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_72
+LIM_11_K_73;Услуги по обязательному страхованию гражданской ответственности перевозчиков при перевозке морским транспортом;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_73
+LIM_11_K_74;Услуги по обязательному страхованию гражданской ответственности владельцев автозаправочных станций жидкого моторного топлива;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_74
+LIM_11_K_75;Услуги по обязательному страхованию гражданской ответственности владельцев гидротехнических сооружений;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_75
+LIM_11_K_76;Услуги по обязательному страхованию гражданской ответственности владельцев опасных объектов за причинение вреда в результате аварии на опасном объекте;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_76
+LIM_11_K_77;Услуги по обязательному страхованию гражданской ответственности владельцев опасных производственных объектов;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_77
+LIM_11_K_78;Услуги по обязательному страхованию гражданской ответственности владельцев воздушного и космического транспортного средства;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_78
+LIM_11_K_79;Услуги по обязательному страхованию гражданской ответственности владельцев судов;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_79
+LIM_11_K_102;Услуги по добровольному медицинскому страхованию гражданин, выезжающих за рубеж;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_102
+LIM_11_K_80;Услуги по обязательному страхованию гражданской ответственности перевозчиков за причинение вреда жизни, здоровью, имуществу пассажиров (по договорам страхования с индивидуальными предпринимателями и юридическими лицами);LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_80
+LIM_11_K_81;Услуги по обязательному страхованию гражданской ответственности перевозчиков при перевозке автомобильным транспортом;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_81
+LIM_11_K_82;Услуги по обязательному страхованию гражданской ответственности перевозчиков при перевозке внеуличным транспортом;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_82
+LIM_11_K_83;Услуги по обязательному страхованию гражданской ответственности перевозчиков при перевозке внутренним водным транспортом;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_83
+LIM_11_K_84;Услуги по обязательному страхованию гражданской ответственности перевозчиков при перевозке воздушным транспортом;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_84
+LIM_11_K_85;Услуги по обязательному страхованию гражданской ответственности перевозчиков при перевозке железнодорожным транспортом;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_85
+LIM_11_K_86;Услуги по обязательному страхованию гражданской ответственности перевозчиков при перевозке трамваями;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_86
+LIM_11_K_87;Услуги по обязательному страхованию гражданской ответственности перевозчиков при перевозке троллейбусами;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_87
+LIM_11_K_88;Услуги по страхованию ответственности изготовителей (товаропроизводителей), продавцов и исполнителей;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_88
+LIM_11_K_89;Услуги по страхованию гражданской (профессиональной) ответственности медицинских и фармацевтических работников;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_89
+LIM_11_K_90;Услуги по страхованию гражданской ответственности владельцев таможенных складов и складов временного хранения;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_90
+LIM_11_K_91;Услуги по страхованию гражданской ответственности заемщиков по договорам потребительского кредита (займа), в том числе обеспеченного ипотекой;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_91
+LIM_11_K_92;Услуги по страхованию гражданской ответственности застройщиков по передаче жилых помещений участникам долевого строительства по договорам участия в долевом строительстве;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_92
+LIM_11_K_93;Услуги по страхованию гражданской ответственности туроператоров по договорам о реализации туристского продукта;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_93
+LIM_11_K_94;Услуги по страхованию ответственности заемщиков по договорам кредита (займа);LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_94
+LIM_11_K_95;Услуги по страхованию ответственности на случай порчи/утраты товаров при перевозке;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_95
+LIM_11_K_96;Услуги по страхованию ответственности специализированных депозитариев;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_96
+LIM_11_K_97;Услуги по страхованию ответственности управляющих компаний;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_97
+LIM_11_K_98;Услуги в сфере медицинского и песнионного страхования;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_98
+LIM_11_K_99;Услуги по обязательному медицинскому страхованию;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_99
+LIM_11_K_100;Услуги по добровольному медицинскому страхованию;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_100
+LIM_11_K_101;Услуги по добровольному медицинскому страхованию в части международного медицинского страхования;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_101
+LIM_11_K_103;Услуги по добровольному медицинскому страхованию работодателями своих работников;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_103
+LIM_11_K_104;Услуги по добровольному медицинскому страхованию трудовых мигрантов;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_104
+LIM_11_K_105;Услуги по добровольному пенсионному страхованию;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_105
+LIM_11_K_106;Услуги по добровольному пенсионному страхованию без участия страхователя в инвестиционном доходе страховой организации;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_106
+LIM_11_K_107;Услуги по добровольному пенсионному страхованию с участием страхователя в инвестиционном доходе страховой организации;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_107
+LIM_11_K_108;Услуги по страхованию кредитов и поручительства;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_108
+LIM_11_K_109;Услуги по страхованию рисков банка;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_109
+LIM_11_K_110;Услуги по страхованию предпринимательских (финансовых) рисков на случай неисполнения договорных обязательств;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_110
+LIM_11_K_111;Услуги по страхованию финансовых рисков граждан (кроме граждан, выезжающих за рубеж);LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_111
+LIM_11_K_112;Услуги по страхованию финансовых рисков на случай потери работы (дохода);LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_112
+LIM_11_K_113;Услуги по добровольному страхованию финансовых рисков в составе комбинированного (комплексного) договора страхования авиапассажиров;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_113
+LIM_11_K_114;Услуги по добровольному страхованию финансовых рисков в составе комбинированного (комплексного) коллективного или индивидуального страхования жизни и здоровья заемщиков по договорам кредита (займа), в том числе обеспеченного ипотекой;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_114
+LIM_11_K_115;Услуги по добровольному страхованию финансовых рисков кредиторов;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_115
+LIM_11_K_116;Услуги по добровольному страхованию финансовых рисков пассажиров;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_116
+LIM_11_K_117;Услуги по страхованию ответственности при осуществлении депозитарной деятельности;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_117
+LIM_11_K_118;Услуги по страхованию предпринимательских (финансовых) рисков при перевозках пассажиров;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_118
+LIM_11_K_119;Услуги по страхованию предпринимательских (финансовых) рисков юридических лиц от противоправных действий его работников и третьих лиц;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_119
+LIM_11_K_120;Услуги по страхованию предпринимательских (финансовых) рисков при перевозках в случае порчи/утраты транспортных средств;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_120
+LIM_11_K_121;Услуги по страхованию финансовых рисков в составе комбинированного (комплексного) договора страхования имущества физических лиц;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_121
+LIM_11_K_122;Услуги по страхованию финансовых рисков граждан, выезжающих за рубеж;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_122
+LIM_11_K_123;Услуги по страхованию финансовых рисков на случай невозможности прибытия ко времени начала мероприятия;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_123
+LIM_11_K_124;Услуги по страхованию финансовых рисков при эксплуатации транспортных средств;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_124
+LIM_11_K_125;Услуги по обязательному государственному страхованию;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_125
+LIM_11_K_126;Услуги по обязательному государственному страхованию жизни и здоровья сотрудников учреждений и органов ФСИН (по договорам страхования с юридическим лицом);LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_126
+LIM_11_K_127;Услуги по обязательному государственному страхованию жизни и здоровья сотрудников Государственной противопожарной службы Российской Федерации;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_127
+LIM_11_K_128;Услуги по обязательному государственному страхованию жизни и здоровья военнослужащих, граждан, призванных на военные сборы, лиц рядового и начальствующего состава ОВД РФ, МЧС России (по договорам страхования с юридическими лицами);LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_128
+LIM_11_K_129;Услуги по обязательному государственному страхованию жизни и здоровья сотрудников войск национальной гвардии Российской Федерации;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_129
+LIM_11_K_130;Услуги по обязательному государственному страхованию жизни и здоровья сотрудников органов внутренних дел;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_130
+LIM_11_K_131;Услуги по обязательному государственному страхованию жизни и здоровья сотрудников органов по контролю за оборотом наркотических средств и психотропных веществ;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_131
+LIM_11_K_132;Услуги по обязательному государственному страхованию жизни и здоровья сотрудников учреждений и органов уголовно-исполнительной системы;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_132
+LIM_11_K_133;Услуги по обязательному пенсионному страхованию;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_133
+LIM_11_K_134;Услуги по перестрахованию;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_134
+LIM_11_K_135;Услуги в сфере страхования имущества;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_K_135
+LIM_11_M_11;Услуги по анализу данных;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_M_11
+LIM_11_V_23;Услуги по размещению денежных средств физических лиц;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_23
+LIM_11_M_12;Услуги по анализу данных для определения целевой аудитории;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_M_12
+LIM_11_M_13;Услуги по подготовке дизайн-проектов;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_M_13
+LIM_11_M_14;Услуги по подготовке технической документации;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_M_14
+LIM_11_M_15;Услуги по постороению, модернизации структурированных кабельных сетей и сетей электропитания;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_M_15
+LIM_11_S_04;Услуги, оказываемые самозанятыми;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_S_04
+LIM_11_V_24;Услуги по размещению денежных средств юридических лиц;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_24
+LIM_11_F;УСЛУГИ В ОБЛАСТИ СТРОИТЕЛЬСТВА;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_F
+LIM_11_W;УСЛУГИ В ОБЛАСТИ ИСПОЛЬЗОВАНИЯ ЭЛЕКТРОННОЙ ПОДПИСИ;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_W
+LIM_11_V;ФИНАНСОВЫЕ УСЛУГИ;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V
+LIM_12_E_02;Работы по удалению и рекультивации отходов;LIM_12;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_12_E_02
+LIM_12_E_03;Работы по обработке вторичного сырья;LIM_12;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_12_E_03
+LIM_12_F_04;Строительные работы;LIM_12;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_12_F_04
+LIM_12_S_02;Подрядные работы для государственных и муниципальных нужд;LIM_12;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_12_S_02
+LIM_12_S_03;Проектные и изыскательные работы;LIM_12;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_12_S_03
+LIM_12_S_04;Работы в области технического обслуживания и ремонта оборудования;LIM_12;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_12_S_04
+LIM_12_S_05;Работы в области технического обслуживания и текущего ремонта противопожарной безопасности;LIM_12;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_12_S_05
+LIM_12_F_05;Работы по монтажу систем водопровода, канализации, отопления, вентиляции и кондиционирования воздуха;LIM_12;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_12_F_05
+LIM_12_F_06;Работы по проектированию, монтажу, пуско-наладке систем технической безопасности;LIM_12;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_12_F_06
+LIM_12_F_07;Работы по согласованию перепланировки;LIM_12;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_12_F_07
+LIM_12_F_08;Работы, связанные с осуществлением технологического присоединения (технического подключения) к сетям инженерно-технического обеспечения;LIM_12;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_12_F_08
+LIM_12_F_09;Ремонтно-строительные работы;LIM_12;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_12_F_09
+LIM_12_F_10;Техническое обслуживание и ремонт объекта недвижимости;LIM_12;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_12_F_10
+LIM_12_H_03;Работы в области транспорта;LIM_12;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_12_H_03
+LIM_12_M_04;Работы, связанные с научной, инженерно-технической и профессиональной деятельностью;LIM_12;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_12_M_04
+LIM_12_M_05;Работы научно-исследовательские, опытно-конструкторские и технологические;LIM_12;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_12_M_05
+LIM_12_S_06;Работы по модификации, адаптации, внедрению программного обеспечения;LIM_12;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_12_S_06
+LIM_12_S_07;Работы по обслуживанию автоматизированных депозитных машин;LIM_12;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_12_S_07
+LIM_13_A_04;Продукция сельского, лесного и рыбного хозяйства;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_A_04
+LIM_13_A_05;Животные живые и продукт животного происхождения;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_A_05
+LIM_13_A_06;Многолетние насаждения;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_A_06
+LIM_13_B_02;Продукция горнодобывающих производств;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_B_02
+LIM_13_C_01;Продукция обрабатывающих производств;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_C_01
+LIM_13_C_02;Аффинированные драгоценные металлы в слитках;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_C_02
+LIM_13_C_03;Бытовая техника;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_C_03
+LIM_13_E_05;Вторсырье;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_E_05
+LIM_13_S_01;Карты лояльности;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_S_01
+LIM_13_C_04;Компьютерная и офисная оргтехника (рабочая станция, ноутбук, источник бесперебойного питания, принтер, сканер, множительная техника, автоматическая телефонная станция и т.п.);LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_C_04
+LIM_13_C_05;Контейнеры;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_C_05
+LIM_13_S_02;Культурная ценность;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_S_02
+LIM_13_C_06;Металлы драгоценные;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_C_06
+LIM_13_B_01;Металлы драгоценные в слитках;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_B_01
+LIM_13_C_07;Модули идентификации абонентов (sim-карты);LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_C_07
+LIM_13_S_03;Музейные предметы, музейные коллекции;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_S_03
+LIM_13_C_08;Персональные электронные устройства;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_C_08
+LIM_13_J_01;Печатная продукция;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_J_01
+LIM_13_C_09;Платежные карты;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_C_09
+LIM_13_C_18;Ракетно-космическая техника;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_C_18
+LIM_13_S_04;Сертификаты;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_S_04
+LIM_13_C_34;Средства криптографической защиты информации (СКЗИ);LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_C_34
+LIM_13_S_05;Товарно-материальные ценности, в т.ч. оборудование, оргтехника, запасные части, мебель и т.д.;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_S_05
+LIM_13_J_02;Экземпляры программного обеспечения;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_J_02
+LIM_13_C_35;Этиловый спирт, алкогольная и спиртосодержащая продукция;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_C_35
+LIM_13_C_36;Транспорт;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_C_36
+LIM_13_C_37;Наземный транспорт (кроме железнодорожного транспорта);LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_C_37
+LIM_13_C_38;Воздушный транспорт;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_C_38
+LIM_13_C_39;Водный транспорт;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_C_39
+LIM_13_C_40;Наземный транспорт (кроме железнодорожного транспорта), за исключением автотранспортных средств;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_C_40
+LIM_13_C_41;Железнодорожный транспорт;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_C_41
+LIM_13_H_01;Трубопроводный транспорт;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_H_01
+LIM_13_F_03;Объекты недвижимого имущества;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_F_03
+LIM_13_F_04;Будущая вещь (объекты недвижимого имущества);LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_F_04
+LIM_13_F_05;Жилые помещения;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_F_05
+LIM_13_F_06;Земельные участки;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_F_06
+LIM_13_F_07;Нежилые помещения;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_F_07
+LIM_13_F_08;Объекты незавершенного строительства;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_F_08
+LIM_13_J_03;Рекламные поверхности, рекламные конструкции;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_J_03
+LIM_13_D_02;Пар, горячая вода;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_D_02
+LIM_13_H_02;Грузы;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_H_02
+LIM_13_E_06;Отходы;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_E_06
+LIM_13_H_03;Сухие сыпучие грузы;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_H_03
+LIM_13_H_04;Ценные грузы;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_H_04
+LIM_13_D_03;Электроэнергия;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_D_03
+LIM_13_D_04;"Лёд, включая лед для охлаждения (т.е. непищевой); холодная вода";LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_D_04
+LIM_13_S;ИНЫЕ ТОВАРЫ;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_S
+LIM_13_J;ИНФОРМАЦИЯ И СВЯЗЬ;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_J
+LIM_13_H;ТРАНСПОРТ И СКЛАДСКОЕ ХОЗЯЙСТВО;LIM_13;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_13_H
+LIM_17_01;Недвижимое имущество;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_01
+LIM_17_02;Движимое имущество;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_02
+LIM_17_03;Наличные деньги;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_03
+LIM_17_04;Средства, находящиеся на счетах (во вкладах) в банках);LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_04
+LIM_17_05;Безналичные денежные средства;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_05
+LIM_17_06;Ценные бумаги;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_06
+LIM_17_07;Акции;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_07
+LIM_17_08;Векселя;LIM_17;30.06.2025;;POWER_PWR_RESTR_VALUE_LIM_17_08
+LIM_13_T_01;Продукция частных домашних хозяйств для собственных нужд;LIM_13;15.08.2023;;POWER_PWR_RESTR_VALUE_LIM_13_T_01
+LIM_11_V_1;Услуги финансовые, кроме услуг по страхованию и пенсионному обеспечению;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_1
+LIM_11_V_2;Услуги консультационные в сфере финансового рынка;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_2
+LIM_11_V_3;Услуги на финансовом рынке, включая информационные, аналитические, информационно-консультационные услуги;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_3
+LIM_11_F_01;Услуги по осуществлению строительного контроля (надзора);LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_F_01
+LIM_11_E_05;Услуги по утилизации ртутных ламп;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_E_05
+LIM_11_P_02;Услуги по дополнительному профессиональному образованию;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_P_02
+LIM_11_P_03;Услуги по обучению работников пожарной безопасности и электробезопасности;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_P_03
+LIM_11_P_04;Услуги по обучению работодателей и работников вопросам охраны труда;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_P_04
+LIM_11_P_05;Услуги по обучению сотрудников (подготовка, переподготовка, повышение квалификации);LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_P_05
+LIM_11_P_06;Услуги по проведению семинаров (обучений) для персонала;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_P_06
+LIM_11_P_07;Услуги, связанные с прохождением учебной (производственной) практики;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_P_07
+LIM_11_W_1;Услуги удостоверяющего центра;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_W_1
+LIM_11_W_2;Услуги по ведению реестров выданных и аннулированных удостоверяющим центром сертификатов ключей проверки электронных подписей;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_W_2
+LIM_11_W_3;Услуги по выдаче квалифицированного сертификата ключа проверки электронной подписи;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_W_3
+LIM_11_W_4;Услуги по прекращению (аннулированию) сертификата ключа проверки электронной подписи;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_W_4
+LIM_11_W_5;Услуги по созданию и проверке сертификата ключа проверки электронной подписи;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_W_5
+LIM_11_W_6;Услуги хранения доверенностей в электронной форме в машиночитаемом виде;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_W_6
+LIM_11_V_4;Банковские услуги;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_4
+LIM_11_V_5;Информационные услуги с бюро кредитных историй;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_5
+LIM_11_V_6;Услуги банковского сопровождения;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_6
+LIM_11_V_7;Услуги в рамках зарплатных/социальных проектов;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_7
+LIM_11_V_8;Услуги дистанционного банковского обслуживания;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_8
+LIM_11_V_9;Услуги на использование системы банк-клиент;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_9
+LIM_11_C_07;Услуги по изготовлению для кредитных организаций аффинажной организацией драгоценных металлов в виде слитков;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_C_07
+LIM_11_V_26;Услуги по расчетно-кассовому обслуживанию физических лиц;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_26
+LIM_11_V_27;Услуги по расчетно-кассовому обслуживанию юридических лиц;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_27
+LIM_11_V_28;Услуги, связанные с участием в платежных системах;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_28
+LIM_11_V_29;Услуги, связанные с участием клиентов в конкурсах или аукционах (тендерное сопровождение);LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_29
+LIM_11_V_30;Услуги, связанные с ценными бумагами;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_30
+LIM_11_V_31;Инвестиционное консультирование;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_31
+LIM_11_V_32;Услуги в рамках депозитарного обслуживания;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_32
+LIM_11_V_33;Услуги маркет-мейкеров;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_33
+LIM_11_V_34;Услуги по брокерскому обслуживанию;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_34
+LIM_11_V_35;Услуги по обслуживанию закладных и (или) прав (требований) между банком в качестве исполнителя (сервисного агента) и ипотечным агентом либо специализированным финансовым обществом, созданным в соответствии с требованиями  ФЗ «О рынке ценных бумаг»;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_35
+LIM_11_V_36;Услуги по размещению/выкупу/обмену/замещению и (или) организации размещения ценных бумаг;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_36
+LIM_11_V_37;Услуги по раскрытию информации на рынке ценных бумаг;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_37
+LIM_11_V_38;Услуги со специализированному депозитарию;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_38
+LIM_11_M_10;Услуги по проведению оценки;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_M_10
+LIM_11_V_39;Услуги по проведению финансового аудита;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_39
+LIM_11_V_40;Услуги, связанные с драгоценными металлами;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_40
+LIM_11_C_08;Услуги по изготовлению драгоценных металлов;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_C_08
+LIM_11_V_41;Услуги по привлечению драгоценных металлов;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_41
+LIM_11_V_42;Услуги по размещению драгоценных металлов;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_42
+LIM_11_R_05;Услуги в области развлечений, исскуства, отдыха и спорта;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_R_05
+LIM_11_Q_04;Социальные услуги и услуги в области здравоохранения;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_Q_04
+LIM_11_Q_05;Услуги по негосударственному пенсионному обеспечению;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_Q_05
+LIM_11_Q_06;Медицинские услуги;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_Q_06
+LIM_11_V_43;Услуги по формированию долгосрочных сбережений;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_43
+LIM_11_V_44;Клиринговые услуги;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_44
+LIM_11_S_05;Консультационные услуги;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_S_05
+LIM_11_B_02;Услуги горнодобывающих производств;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_B_02
+LIM_11_V_45;Услуги по ведению бухгалтерского и налогового учета;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_45
+LIM_11_V_46;Услуги по оказанию спонсорской помощи;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_46
+LIM_11_V_47;Услуги по проведению аттестации персонала;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_47
+LIM_11_M_16;Услуги по проведению маркетинговых исследований;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_M_16
+LIM_11_M_17;Услуги по проведению практической подготовки;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_M_17
+LIM_11_M_18;Услуги по прогнозу продаж;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_M_18
+LIM_11_M_19;Услуги по учету товародвижения и долгосрочному хранению документов;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_M_19
+LIM_11_V_48;Услуги, связанные с валютными ценностями;LIM_11;29.06.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_48
+LIM_12_F_11;Строительные работы в области гражданского строительства;LIM_12;04.08.2025;;POWER_PWR_RESTR_VALUE_LIM_12_F_11
+LIM_11_V_49;Аудиторские услуги;LIM_11;07.08.2025;;POWER_PWR_RESTR_VALUE_LIM_11_V_49

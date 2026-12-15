@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="576f035b-ba55-4d65-9456-356b5f5007fd">
+  <name>ВыборПомощникаДляОбработкиРезолюции</name>
+  <synonym>
+    <key>ru</key>
+    <value>Выбор помощника для обработки резолюции</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+</mdclass:CommonForm>

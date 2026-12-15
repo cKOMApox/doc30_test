@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6c0e5033-82f0-4b4a-ab65-df07fa7039bb">
+  <name>ИспользоватьМетрики</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать метрики</value>
+  </synonym>
+  <location>Constant.ИспользоватьМетрики</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Report.Метрики</content>
+  <content>Catalog.Метрики</content>
+  <content>InformationRegister.ЗамерыМетрик</content>
+  <content>InformationRegister.МаксимальныеДатыЗамеровМетрик</content>
+</mdclass:FunctionalOption>

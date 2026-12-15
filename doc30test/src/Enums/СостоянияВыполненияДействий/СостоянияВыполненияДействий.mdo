@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="36b55781-b227-4243-b6cb-0b5dac734955">
+  <producedTypes>
+    <refType typeId="2c6e1bf7-b508-4bca-80db-c2553ba9f7be" valueTypeId="0e2a8f73-52ac-4425-b2d6-bbe6fef2a939"/>
+    <listType typeId="9644242e-1e9c-4bd4-acc8-346288c3286e" valueTypeId="50962d81-179c-4d02-a72d-c00d136daa1d"/>
+    <managerType typeId="938e74af-b0ae-4984-b264-5fa34879bc35" valueTypeId="feb41cb0-5e7f-435c-bc8f-1173f9253d13"/>
+  </producedTypes>
+  <name>СостоянияВыполненияДействий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояния выполнения действий</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="aecba7e5-bcb0-4179-be44-b78992c6e929">
+    <name>ВОчередиВыполнения</name>
+    <synonym>
+      <key>ru</key>
+      <value>В очереди выполнения</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4ad76ea5-1bfa-49f1-8894-8bc522215183">
+    <name>Выполняется</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выполняется</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f45adb45-f9b1-45c2-acc8-f62663a7139a">
+    <name>ГотовитсяКВыполнению</name>
+    <synonym>
+      <key>ru</key>
+      <value>Готовится к выполнению</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b73da354-1d04-4abf-ba21-63eee54a111d">
+    <name>ГотовитсяКЗавершению</name>
+    <synonym>
+      <key>ru</key>
+      <value>Готовится к завершению</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d961ace5-efd1-4e0b-aa06-c13874ec75ad">
+    <name>Завершено</name>
+    <synonym>
+      <key>ru</key>
+      <value>Завершено</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="114373ef-8489-4019-9633-c90afe9ef7a4">
+    <name>ОбрабатываетсяРезультат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обрабатывается результат</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1802efd8-1741-4747-9d31-7f824dd46213">
+    <name>Остановлено</name>
+    <synonym>
+      <key>ru</key>
+      <value>На паузе</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ea87ec89-5ed2-44ff-a718-9d87e50847f4">
+    <name>ОтложенныйЗапуск</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отложенный запуск</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="cef4c6a9-c13c-441b-a1d8-1d3108f1a278">
+    <name>Пропущено</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пропущено</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d6e2401e-ceed-431f-baf9-dc1590fd03d9">
+  <name>Категории</name>
+  <synonym>
+    <key>ru</key>
+    <value>Категории</value>
+  </synonym>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>CommonModule.РаботаСКатегориямиДанных</content>
+  <content>CommonModule.РаботаСКатегориямиДанныхКлиент</content>
+  <content>CommonModule.РаботаСКатегориямиДанныхКлиентСервер</content>
+  <content>Role.ПроверкаКатегорий</content>
+  <content>Role.ДобавлениеИзменениеОбщихКатегорий</content>
+  <content>Role.ДобавлениеИзменениеПравилАвтоКатегоризации</content>
+  <content>ScheduledJob.АвтоматическаяКатегоризацияДанных</content>
+  <content>CommonPicture.Категории</content>
+  <content>CommonPicture.СнятьОтметкуАК</content>
+  <content>Constant.ИспользоватьАвтоматическуюКатегоризациюДанных</content>
+  <content>Constant.ИспользоватьКатегорииДанных</content>
+  <content>Constant.ИспользоватьПроверкуКатегорий</content>
+  <content>Catalog.КатегорииДанных</content>
+  <content>Catalog.ПравилаАвтоматическойКатегоризацииДанных</content>
+  <content>Report.КатегорииДанных</content>
+  <content>Report.СостояниеАвтоматическойКатегоризации</content>
+  <content>InformationRegister.КатегорииОбъектов</content>
+  <content>CommonModule.РаботаСКатегориямиДанныхСобытия</content>
+  <content>Enum.ВидыУсловийПравилАвтоматическойКатегоризации</content>
+  <content>StyleItem.ЦветПерсональнойКатегории</content>
+  <content>StyleItem.ЦветОбщейКатегории</content>
+  <content>EventSubscription.КатегорияПриЗаписи</content>
+  <content>FunctionalOption.ИспользоватьАвтоматическуюКатегоризациюДанных</content>
+  <content>FunctionalOption.ИспользоватьКатегорииДанных</content>
+  <content>FunctionalOption.ИспользоватьПроверкуКатегорий</content>
+  <content>CommonPicture.КоллекцияСкрепкаДляСписка</content>
+  <content>CommonPicture.СераяГалочка</content>
+  <content>CommonPicture.СтатусыКатегорий24</content>
+  <content>CommonPicture.ТолькоСкрепка</content>
+  <parentSubsystem>Subsystem.НСИ</parentSubsystem>
+</mdclass:Subsystem>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="af2e2342-5719-49e9-9622-bb9c994df017">
+  <producedTypes>
+    <managerType typeId="0de1d4e6-5de3-4ac3-9ff4-38c9674ef15d" valueTypeId="5c0737c1-a9f8-495e-9ed1-0025c8d963e2"/>
+    <valueManagerType typeId="70d5782c-1a0f-4b34-810e-2494bb425ec4" valueTypeId="08704422-aba8-42de-ac6e-62885e0b2f33"/>
+    <valueKeyType typeId="81e6b70d-922f-4720-bb95-105e30f2f8e1" valueTypeId="5df069b1-98d4-44a9-a226-37895a52152d"/>
+  </producedTypes>
+  <name>ИспользоватьСогласованиеСЗамечаниями</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать согласование с замечаниями</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

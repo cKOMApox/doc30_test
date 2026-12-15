@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b395bbec-c927-49ce-a412-9b3604974a2b">
+  <name>ПросмотрМонитораМиграцииИзВнешнихСистем</name>
+  <synonym>
+    <key>ru</key>
+    <value>Просмотр монитора миграции из внешних систем</value>
+  </synonym>
+</mdclass:Role>

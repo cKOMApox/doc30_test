@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b7e37aa5-1ae6-4394-b9c9-17a4869c213b">
+  <name>СостояниеПровереноКрасное</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояние проверено красное</value>
+  </synonym>
+</mdclass:CommonPicture>

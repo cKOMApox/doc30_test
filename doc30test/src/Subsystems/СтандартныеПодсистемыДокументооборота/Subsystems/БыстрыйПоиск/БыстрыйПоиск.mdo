@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ed7e9ebb-f8d3-4e85-8d9f-9ea43f660847">
+  <name>БыстрыйПоиск</name>
+  <synonym>
+    <key>ru</key>
+    <value>Быстрый поиск</value>
+  </synonym>
+  <content>StyleItem.ЦветФонаТолькоПросмотр</content>
+  <content>CommonModule.РаботаСБыстрымПоиском</content>
+  <content>CommonModule.РаботаСБыстрымПоискомКлиент</content>
+  <content>CommonForm.БыстрыйПоиск</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

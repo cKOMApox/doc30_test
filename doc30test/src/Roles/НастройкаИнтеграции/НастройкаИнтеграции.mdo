@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dddd284a-0540-423b-be60-6d0c000a45bc">
+  <name>НастройкаИнтеграции</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройка интеграции</value>
+  </synonym>
+</mdclass:Role>

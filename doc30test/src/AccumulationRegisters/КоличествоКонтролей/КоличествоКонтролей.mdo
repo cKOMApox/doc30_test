@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="56c0d5e0-9cf3-4640-9093-9f76d72b8a09">
+  <producedTypes>
+    <selectionType typeId="afedeaed-87a8-4b8c-b285-f0ea74fddc6d" valueTypeId="16aaa72c-83e1-480f-ae89-16ab4b2966da"/>
+    <listType typeId="9e69f925-65f8-4ae5-b98c-ee46889e5567" valueTypeId="e4b5f3e5-57a4-450c-b18c-02ba95485483"/>
+    <managerType typeId="b4aba550-c163-4dd7-91b9-fc8e4b3db763" valueTypeId="5bdd5aec-6740-4155-a979-2ba30ad67d30"/>
+    <recordSetType typeId="b8361d5a-d96d-4929-b230-0692600cf517" valueTypeId="dc685f64-59c6-45c9-8232-17a5a2129f79"/>
+    <recordKeyType typeId="76634d00-b47a-4bca-8007-0b8f31a7603e" valueTypeId="b52ba202-2962-43c1-972e-fb4730e3ad4e"/>
+    <recordType typeId="f4f5ec56-69e1-47fc-b051-3217a2be12e1" valueTypeId="085e6a16-3eed-42a2-8bce-c824edf39b31"/>
+  </producedTypes>
+  <name>КоличествоКонтролей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Количество контролей</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>RecordType</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="37d26789-c646-4cd8-8ed4-88b074e3e32f">
+    <name>НаКонтроле</name>
+    <synonym>
+      <key>ru</key>
+      <value>На контроле</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="b8ce271a-05f6-4eaf-b4ee-f7a2c67ccc70">
+    <name>Просрочено</name>
+    <synonym>
+      <key>ru</key>
+      <value>Просрочено</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="2b49d7f2-fb11-4648-b360-938d94dc0632">
+    <name>Пользователь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пользователь</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

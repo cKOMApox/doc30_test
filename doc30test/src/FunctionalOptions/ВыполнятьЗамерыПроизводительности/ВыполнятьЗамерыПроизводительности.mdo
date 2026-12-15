@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="76f6bae8-5052-49ba-bbc1-68b42e278f03">
+  <name>ВыполнятьЗамерыПроизводительности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Выполнять замеры производительности</value>
+  </synonym>
+  <location>Constant.ВыполнятьЗамерыПроизводительности</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>InformationRegister.ЗамерыВремениТехнологические</content>
+  <content>DataProcessor.ОценкаПроизводительности</content>
+  <content>Report.ЗамерыПроизводительности</content>
+  <content>InformationRegister.ЗамерыВремени.Attribute.ДатаОкончания</content>
+  <content>InformationRegister.ЗамерыКомментарииСтатистики</content>
+  <content>DataProcessor.ОценкаПроизводительности.Attribute.Шаг</content>
+  <content>InformationRegister.ЗамерыВремени</content>
+  <content>Catalog.ПрофилиКлючевыхОпераций.TabularSection.КлючевыеОперацииПрофиля</content>
+  <content>InformationRegister.ЗамерыВремени.Resource.ВремяВыполнения</content>
+  <content>Catalog.КлючевыеОперации</content>
+  <content>InformationRegister.ЗамерыОбластиСтатистики</content>
+  <content>Report.ОценкаПроизводительности</content>
+  <content>InformationRegister.ЗамерыСтатистики</content>
+  <content>DataProcessor.ОценкаПроизводительности.Attribute.Диаграмма</content>
+  <content>DataProcessor.ОценкаПроизводительности.Attribute.Комментарий</content>
+  <content>InformationRegister.ЗамерыОперацииСтатистики</content>
+  <content>DataProcessor.ВремяВыполненияКлючевыхОпераций</content>
+  <content>Catalog.ПрофилиКлючевыхОпераций</content>
+  <content>DataProcessor.ОценкаПроизводительности.Command.НастройкиОценкиПроизводительности</content>
+  <content>DataProcessor.ОценкаПроизводительности.Attribute.ОбщаяПроизводительностьСистемы</content>
+  <content>InformationRegister.ЗамерыВремени.Dimension.НомерСеанса</content>
+  <content>DataProcessor.ОценкаПроизводительности.Command.ЭкспортЗамеровПроизводительности</content>
+  <content>DataProcessor.ОценкаПроизводительности.Command.ИмпортЗамеровПроизводительности</content>
+  <content>InformationRegister.ЗамерыВремени.Dimension.КлючеваяОперация</content>
+  <content>DataProcessor.ОценкаПроизводительности.Command.ПодборЦелевогоВремени</content>
+  <content>Catalog.ПрофилиКлючевыхОпераций.TabularSection.КлючевыеОперацииПрофиля.Attribute.Приоритет</content>
+  <content>DataProcessor.ОценкаПроизводительности.TabularSection.Производительность</content>
+  <content>InformationRegister.ЗамерыВремени.Resource.Комментарий</content>
+  <content>DataProcessor.ОценкаПроизводительности.TabularSection.Производительность.Attribute.КлючеваяОперация</content>
+  <content>DataProcessor.ВремяВыполненияКлючевыхОпераций.Command.ВремяВыполненияКлючевыхОпераций</content>
+  <content>DataProcessor.ОценкаПроизводительности.TabularSection.Производительность.Attribute.ЦелевоеВремя</content>
+  <content>DataProcessor.ОценкаПроизводительности.TabularSection.Производительность.Attribute.Приоритет</content>
+  <content>DataProcessor.ОценкаПроизводительности.Attribute.ДатаНачала</content>
+  <content>DataProcessor.ОценкаПроизводительности.Attribute.ДатаОкончания</content>
+  <content>DataProcessor.ОценкаПроизводительности.Attribute.ВариантФильтраКомментарий</content>
+  <content>DataProcessor.ОценкаПроизводительности.Attribute.ВыполнятьЗамерыПроизводительности</content>
+  <content>Catalog.ПрофилиКлючевыхОпераций.TabularSection.КлючевыеОперацииПрофиля.Attribute.КлючеваяОперация</content>
+  <content>Catalog.ПрофилиКлючевыхОпераций.TabularSection.КлючевыеОперацииПрофиля.Attribute.ЦелевоеВремя</content>
+  <content>InformationRegister.ЗамерыВремени.Dimension.ДатаНачалаЗамера</content>
+  <content>InformationRegister.ЗамерыВремени.Dimension.ДатаЗаписиНачалоЧаса</content>
+  <content>InformationRegister.ЗамерыВремени.Resource.ВесЗамера</content>
+  <content>InformationRegister.ЗамерыВремени.Attribute.ДатаЗаписи</content>
+  <content>InformationRegister.ЗамерыВремени.Attribute.Пользователь</content>
+  <content>InformationRegister.ЗамерыВремени.Attribute.ДатаЗаписиЛокальная</content>
+  <content>InformationRegister.ЗамерыВремени.Attribute.ВыполненСОшибкой</content>
+</mdclass:FunctionalOption>

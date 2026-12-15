@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8b1b60cd-53d8-4345-9945-0d6e004c51d4">
+  <name>КабинетСотрудника</name>
+  <synonym>
+    <key>ru</key>
+    <value>Кабинет сотрудника</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>CommonModule.КабинетСотрудника</content>
+  <content>InformationRegister.ДокументыКВыгрузкеКабинетСотрудника</content>
+  <content>InformationRegister.ДокументыКУдалениюКабинетСотрудника</content>
+  <content>CommonModule.КабинетСотрудникаМенеджерОбмена</content>
+  <content>CommonModule.КабинетСотрудникаПовтИсп</content>
+  <content>Enum.РезультатыСогласованияКабинетСотрудника</content>
+  <content>ScheduledJob.ОбменССервисомКабинетСотрудника</content>
+  <content>CommonPicture.СервисКабинетСотрудника48</content>
+  <content>CommonPicture.СервисКабинетСотрудника</content>
+  <parentSubsystem>Subsystem.ВнешнееПодписание</parentSubsystem>
+</mdclass:Subsystem>

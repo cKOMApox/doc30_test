@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="538e12cb-8ba2-41ff-9de6-7e468964d171">
+  <producedTypes>
+    <refType typeId="52739759-df3c-488b-b68b-1109c9df81ba" valueTypeId="66a8455e-5752-4e3a-be17-71138931195a"/>
+    <listType typeId="1025fc47-3b1a-44a1-8d5e-2cf67bb5f17e" valueTypeId="0fc8554a-7055-4bcf-95c1-cfe9cd51b712"/>
+    <managerType typeId="9751c20d-aa73-46d5-9938-ba1521f721ae" valueTypeId="d0d0e040-a5f5-4b76-b7f6-154316d1ea38"/>
+  </producedTypes>
+  <name>СтатусыРаспознаванияДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы распознавания документов</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="e092b157-7b98-419f-8589-c4ffda9180ac">
+    <name>НаРаспознавании</name>
+    <synonym>
+      <key>ru</key>
+      <value>На распознавании</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3fb7bd8e-aa9f-46d0-b8e8-d56b1e9ea34c">
+    <name>Распознан</name>
+    <synonym>
+      <key>ru</key>
+      <value>Распознан</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7364c262-c29c-427a-8c71-6cba321dae48">
+    <name>Ошибка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ошибка</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="451f9857-4fc8-46d0-9ffe-d246fe2dbf82">
+    <name>Прервано</name>
+    <synonym>
+      <key>ru</key>
+      <value>Прервано</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

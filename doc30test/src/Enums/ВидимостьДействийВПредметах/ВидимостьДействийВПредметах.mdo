@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e6ad5745-e533-4084-a937-6e999fb75e97">
+  <producedTypes>
+    <refType typeId="8c87b4bb-04b1-44d9-b273-9528dcba43e5" valueTypeId="df128f5d-49bb-4b47-af3f-8b853f36900d"/>
+    <listType typeId="251b6cd1-6d75-49e0-accf-90de6d1e6578" valueTypeId="d39a229b-5938-42de-b7ba-33dd10ab5235"/>
+    <managerType typeId="c28e441b-2ac2-4837-bd99-33b3027bc0c8" valueTypeId="13391ad1-5459-435a-8586-45746c0310f8"/>
+  </producedTypes>
+  <name>ВидимостьДействийВПредметах</name>
+  <synonym>
+    <key>ru</key>
+    <value>Видимость действий в предметах</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="e2da4f3f-6b19-477c-b076-6dcd1fc8adc4">
+    <name>Всем</name>
+    <synonym>
+      <key>ru</key>
+      <value>Всем</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="33b123de-3f1f-4bc3-a281-337fce03556a">
+    <name>Никому</name>
+    <synonym>
+      <key>ru</key>
+      <value>Никому</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3c919933-e84d-4723-8b3d-5272e0498300">
+    <name>АвторамИОтветственным</name>
+    <synonym>
+      <key>ru</key>
+      <value>Авторам и ответственным</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1168baad-92d2-4241-9b7c-cfe20f1b80c1">
+    <name>УчастникамДействия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Участникам действия</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

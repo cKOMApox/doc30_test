@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ba8793f8-6a7a-4081-82b9-c9b9480faad6">
+  <name>УчитыватьКакОбращениеГраждан</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учитывать как обращение граждан</value>
+  </synonym>
+  <location>Catalog.ВидыДокументов.Attribute.ЯвляетсяОбращениемОтГраждан</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Document.Корреспонденция.Attribute.ЭтоДубликатОбращения</content>
+  <content>Document.Корреспонденция.Attribute.ПервичноеОбращение</content>
+  <content>Document.Корреспонденция.Attribute.ВидОбращения</content>
+  <content>Document.Корреспонденция.Attribute.ОсновноеОбращение</content>
+  <content>Document.Корреспонденция.Attribute.ЭтоПовторноеОбращение</content>
+</mdclass:FunctionalOption>

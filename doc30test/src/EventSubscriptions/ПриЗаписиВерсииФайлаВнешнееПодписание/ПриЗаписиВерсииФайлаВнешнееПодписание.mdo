@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d19f85d8-60c8-49aa-a4e0-9ddadb96c9cd">
+  <name>ПриЗаписиВерсииФайлаВнешнееПодписание</name>
+  <synonym>
+    <key>ru</key>
+    <value>При записи версии файла внешнее подписание</value>
+  </synonym>
+  <source>
+    <types>CatalogObject.ВерсииФайлов</types>
+  </source>
+  <event>OnWrite</event>
+  <handler>CommonModule.РаботаСВнешнимПодписанием.ПриЗаписиВерсииФайлаВнешнееПодписаниеПриЗаписи</handler>
+</mdclass:EventSubscription>

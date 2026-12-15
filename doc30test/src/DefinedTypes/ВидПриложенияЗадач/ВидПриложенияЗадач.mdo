@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5a3505f2-aa3e-4ce0-a663-438ab46c2804">
+  <producedTypes>
+    <containerType typeId="69170837-dbdf-4a0e-be5c-033aaf54dc07" valueTypeId="9e470047-4a55-424b-84d3-9121f8d4d0fd"/>
+  </producedTypes>
+  <name>ВидПриложенияЗадач</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вид приложения задач</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.ВидыПроектов</types>
+    <types>CatalogRef.ВидыМероприятий</types>
+    <types>CatalogRef.ВидыДокументов</types>
+  </type>
+</mdclass:DefinedType>

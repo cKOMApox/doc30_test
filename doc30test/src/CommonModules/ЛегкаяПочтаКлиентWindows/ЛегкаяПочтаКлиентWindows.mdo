@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="89f54e6a-fde2-4651-a02c-c0a2486c82c8">
+  <name>ЛегкаяПочтаКлиентWindows</name>
+  <synonym>
+    <key>ru</key>
+    <value>Легкая почта клиент windows</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

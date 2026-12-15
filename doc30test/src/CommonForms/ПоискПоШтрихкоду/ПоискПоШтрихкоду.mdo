@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="431fbd50-cd07-41f2-a5c1-38cd3aafefe8">
+  <name>ПоискПоШтрихкоду</name>
+  <synonym>
+    <key>ru</key>
+    <value>Поиск по штрихкоду</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+</mdclass:CommonForm>

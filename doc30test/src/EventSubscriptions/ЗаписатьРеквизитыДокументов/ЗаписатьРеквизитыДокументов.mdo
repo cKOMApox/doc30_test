@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="20f53da5-aa87-4d54-92a9-2bf4be8688d9">
+  <name>ЗаписатьРеквизитыДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Записать реквизиты документов</value>
+  </synonym>
+  <source>
+    <types>CatalogObject.ДокументыПредприятия</types>
+  </source>
+  <event>OnWrite</event>
+  <handler>CommonModule.ДелопроизводствоСобытия.ЗаписатьРеквизитыДокументов</handler>
+</mdclass:EventSubscription>

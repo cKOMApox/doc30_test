@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ab8128ce-2916-4e3a-a31f-a4569704c589">
+  <name>ИнтеграцияСАрхивом</name>
+  <synonym>
+    <key>ru</key>
+    <value>Интеграция с 1С:Архивом</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.Архив48</picture>
+  </picture>
+  <content>Constant.АдресПубликации1САрхива</content>
+  <content>Constant.ИмяПользователя1САрхива</content>
+  <content>CommonPicture.Архив48</content>
+  <content>Constant.ИнтеграцияС1САрхивомКаталог</content>
+  <content>Constant.ИнтеграцияС1САрхивом</content>
+  <content>Constant.ИнтеграцияС1САрхивомКодБазы</content>
+  <content>CommonModule.ОбменСАрхивом</content>
+  <content>CommonModule.ОбменСАрхивомВызовСервера</content>
+  <content>CommonModule.ОбменСАрхивомКлиент</content>
+  <content>ScheduledJob.ОбменСАрхивом</content>
+  <content>FunctionalOption.ИнтеграцияС1САрхивом</content>
+  <content>Enum.СтатусыОбменаСАрхивом</content>
+  <content>XDTOPackage.АДХ_1_0_3</content>
+  <content>InformationRegister.СообщенияДляАрхива</content>
+  <content>DefinedType.ГрифДоступа</content>
+  <content>DefinedType.ДокументДляВыгрузкиВАрхив</content>
+  <content>DefinedType.Подразделение</content>
+  <content>DefinedType.Сотрудник</content>
+  <content>DataProcessor.НастройкаИнтеграцииСАрхивом</content>
+  <content>ExchangePlan.ОбменНСИСАрхивом</content>
+  <content>CommonModule.ОбменСАрхивомПереопределяемый</content>
+  <content>XDTOPackage.АДХ_1_0_7</content>
+  <content>Constant.ВерсияФорматаОбменаПоддерживаемая1САрхивом</content>
+  <content>XDTOPackage.АДХ_1_0_8</content>
+  <content>CommonModule.ОбменСАрхивомТранспорт</content>
+  <content>Enum.ВидыТранспортаДляОбменаС1САрхивом</content>
+  <content>Constant.ИнтеграцияС1САрхивомВидТранспорта</content>
+  <content>Constant.ИнтеграцияС1САрхивомПассивныйРежимFTP</content>
+  <content>Constant.ИнтеграцияС1САрхивомПользовательFTP</content>
+  <content>Constant.ИнтеграцияС1САрхивомПортFTP</content>
+  <content>Constant.ИнтеграцияС1САрхивомАдресFTP</content>
+  <content>CommonModule.ОбменСАрхивомЛокализация</content>
+  <content>CommonModule.АрхивныеОперацииСервер</content>
+  <content>ScheduledJob.ОбработкаОчередиОперацийСДелами</content>
+  <content>InformationRegister.ОчередьОперацийСДелами</content>
+  <content>XDTOPackage.АДХ_1_0_10</content>
+  <content>XDTOPackage.АДХ_1_0_11</content>
+  <content>XDTOPackage.АДХ_1_0_9</content>
+  <content>Constant.ВерсияФорматаОбменаС1САрхивомМаксимальная</content>
+  <content>CommonPicture.Ошибка</content>
+  <content>CommonPicture.СобытиеИнформация</content>
+  <content>InformationRegister.ИсторияОбменаС1САрхивом</content>
+  <content>Enum.СобытияОбменаС1САрхивом</content>
+  <content>Enum.НаправленияОбмена</content>
+  <content>DefinedType.ОбъектИсторииОбменаС1САрхивом</content>
+  <content>XDTOPackage.АДХ_1_0_12</content>
+  <content>XDTOPackage.АДХ_1_0_13</content>
+</mdclass:Subsystem>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="048ef867-fce9-4704-9c3c-8f54b37aa4e9">
+  <producedTypes>
+    <objectType typeId="f7643ace-883b-402c-830a-906cdad3ee49" valueTypeId="d636865a-950e-4d1f-924c-ea52d2485c70"/>
+    <managerType typeId="83f792c5-a533-4055-ab55-fce1ae6ea01c" valueTypeId="afaabf2b-1a96-4bd3-8e58-69933a566c1e"/>
+  </producedTypes>
+  <name>ПанельАдминистрированияБесшовнойИнтеграции</name>
+  <synonym>
+    <key>ru</key>
+    <value>Панель администрирования бесшовной интеграции</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ПанельАдминистрированияБесшовнойИнтеграции.Form.Форма</defaultForm>
+  <forms uuid="19ed1de7-8cdb-4487-943a-8bb1207f3296">
+    <name>АвторизацияВИнтегрированнойСистеме</name>
+    <synonym>
+      <key>ru</key>
+      <value>Авторизация в интегрированной системе</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="e55d0e49-6f22-4c6b-9e45-fcfb02d65a3c">
+    <name>ДобавлениеИнтегрированнойСистемы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Добавление интегрируемой системы</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="7154b851-35a4-49e8-8e41-c0273b279548">
+    <name>НастройкиБесшовнойИнтеграции</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки бесшовной интеграции</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="1b4769fa-9aff-4581-b094-16b7b7ec3fec">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <commands uuid="17f1a59b-fee1-4a85-8385-468724d37472">
+    <name>НастройкиИнтеграции</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки интеграции</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:DataProcessor>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c8368c68-54d5-41d1-ab41-798807602473">
+  <producedTypes>
+    <managerType typeId="4eef06e0-17e2-457a-b4fd-a91973fece88" valueTypeId="79f56e53-6be0-4d08-b764-3de8c84763ab"/>
+    <valueManagerType typeId="510d68a9-c8fb-4727-9a5d-56a9fbde27da" valueTypeId="4b93030b-550f-4ff5-bf3c-c2473abff793"/>
+    <valueKeyType typeId="213178a3-0fea-4c1d-8ae8-aaba50fd167f" valueTypeId="67671893-a859-472d-a762-dc34d504596b"/>
+  </producedTypes>
+  <name>ВыполнятьЗаданияНаКлиенте</name>
+  <synonym>
+    <key>ru</key>
+    <value>Выполнять задания на клиенте</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

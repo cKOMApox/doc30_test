@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="174272d3-c04c-4dac-9e27-37f5eb6bb923">
+  <producedTypes>
+    <managerType typeId="cd467054-27bc-42b7-95e5-1d48126371f7" valueTypeId="845c0505-a14f-4677-953a-eaab32849fee"/>
+    <valueManagerType typeId="f8afbdca-76f1-4fbd-9e24-e6d4bd2e8054" valueTypeId="19c9c926-e2a9-4150-807e-cdd8bc2e9a90"/>
+    <valueKeyType typeId="c5eee6cb-e6b3-48b0-9b35-fbce23e313b3" valueTypeId="86eac8cc-7f99-46b6-bafc-a6ad2d66dbeb"/>
+  </producedTypes>
+  <name>РазмерПорцииЗаданийДляВыполненияНаКлиенте</name>
+  <synonym>
+    <key>ru</key>
+    <value>Размер порции заданий для выполнения на клиенте</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>3</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

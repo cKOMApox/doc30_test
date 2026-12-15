@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="13947228-79ad-4f2f-a322-3dbf5e80cbe8">
+  <producedTypes>
+    <managerType typeId="b16b0d78-b0c1-4fc7-a3e9-825495957e52" valueTypeId="3dabae64-3780-47d7-b367-697f6bbe4f1e"/>
+    <valueManagerType typeId="b6a07749-5565-4f15-ad92-1984fe699fa7" valueTypeId="0353e821-a2ec-4dbd-8124-4047c944d53c"/>
+    <valueKeyType typeId="58af93de-fef8-424e-abc6-09c50736cc2c" valueTypeId="3e32f991-8f9a-482e-bf2e-ea16ffeeb446"/>
+  </producedTypes>
+  <name>СпособСогласованияВРежимеЗамечаний</name>
+  <synonym>
+    <key>ru</key>
+    <value>Программа согласования в режиме замечаний</value>
+  </synonym>
+  <type>
+    <types>EnumRef.СпособыСогласованияВРежимеЗамечаний</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

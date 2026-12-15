@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="096d31a0-6cda-48c1-bb1b-7faf58f090ad">
+  <name>СостоянияДелХраненияДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояния дел хранения документов</value>
+  </synonym>
+</mdclass:CommonPicture>

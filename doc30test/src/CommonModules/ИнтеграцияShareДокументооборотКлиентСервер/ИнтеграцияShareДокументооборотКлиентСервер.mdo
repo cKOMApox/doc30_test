@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="673695ba-0ef2-4c57-acb2-f8d1071d6710">
+  <name>ИнтеграцияShareДокументооборотКлиентСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Интеграция &quot;1С:Share&quot; Клиент-Сервер (Документооборот)</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

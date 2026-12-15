@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1aa8fc44-42f1-42b7-8b2e-e2ebaf04e564">
+  <producedTypes>
+    <managerType typeId="cd79b9c5-f1fe-4b06-a394-ded9f350c2f1" valueTypeId="1d1fbf84-db95-4c30-b650-99abd45150aa"/>
+    <valueManagerType typeId="4a907e45-4e73-4e0d-8e58-5e26f22a8933" valueTypeId="f9cf1224-6b95-4a47-a3ea-012660b68353"/>
+    <valueKeyType typeId="61fc947f-c339-48d4-a741-be2fd11397b2" valueTypeId="5d084fca-cddf-4cc3-ad22-e23af7f4a7f0"/>
+  </producedTypes>
+  <name>ТаймлистСписокРасширенийФайлов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Расширения файлов Таймлист</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers/>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

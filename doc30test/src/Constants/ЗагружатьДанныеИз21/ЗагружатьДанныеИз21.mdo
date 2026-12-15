@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a18c2b0f-5a95-4dc1-9b3b-160999d03818">
+  <producedTypes>
+    <managerType typeId="6add24b3-be8f-4b82-94fe-95e490ddd754" valueTypeId="d3b42d57-d137-4682-83fc-b776eeba7c81"/>
+    <valueManagerType typeId="ae1efc21-f8b5-42ec-9f9a-d7e3a8d04c7c" valueTypeId="57509f5c-ce80-4e7d-83d2-014a09e61617"/>
+    <valueKeyType typeId="54e0fe01-54bb-4692-9f75-6bc70a28a1e0" valueTypeId="92c52cae-8725-44b9-a6e9-e68346c71ea1"/>
+  </producedTypes>
+  <name>ЗагружатьДанныеИз21</name>
+  <synonym>
+    <key>ru</key>
+    <value>Загружать данные из 1С Документооборота 2.1</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

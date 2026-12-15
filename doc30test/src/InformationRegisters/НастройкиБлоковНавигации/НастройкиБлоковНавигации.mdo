@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bee15409-129d-400c-98ef-2dc30866c62a">
+  <producedTypes>
+    <selectionType typeId="087e27e5-3f79-4053-8bf3-e5af9a69e449" valueTypeId="31a170eb-9064-4d7f-b2a4-0f6add034662"/>
+    <listType typeId="78b52bde-31bf-4151-a95f-3cf1495cab58" valueTypeId="489c81ee-a2f7-4fd0-b1be-3066c1be5d92"/>
+    <managerType typeId="92105a48-148a-436b-8e75-eb6c2357e677" valueTypeId="75b768e4-3518-4f2d-8dc0-5bd0ab02395a"/>
+    <recordSetType typeId="0d3a8a4f-951d-4124-b586-0d23fb4c687f" valueTypeId="925e438c-57a5-4c67-ba41-a5a451551b3b"/>
+    <recordKeyType typeId="268ef5ef-500b-4e23-a9a8-f1b0abd8893e" valueTypeId="6a8cd9df-9692-4e33-9657-e62103d07abc"/>
+    <recordType typeId="2ff3a37b-9411-4dd9-b8c7-6bd22bcdcc23" valueTypeId="bc0323a6-76bb-42b1-b7c2-859a14fca4e2"/>
+    <recordManagerType typeId="0759ab53-a709-4af3-96cb-773f6e7d2ee9" valueTypeId="3add7b3f-4d2a-4f97-a687-f76acb09b5d3"/>
+  </producedTypes>
+  <name>НастройкиБлоковНавигации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройки блоков навигации</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="2bc1f646-6940-465b-94c7-01e80e0aa487">
+    <name>ЗначениеНастройки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Значение настройки</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="1773f8e1-ed22-4938-bce9-f5332fa34ae1">
+    <name>ПредставлениеНастройки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Представление настройки</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <dimensions uuid="738db39f-991f-4a85-a077-1717b9eb3b83">
+    <name>Пользователь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пользователь</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="dcce7aef-74d2-4c46-bae0-b6de32c2df42">
+    <name>БлокНавигации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Блок навигации</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.БлокиНавигации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="6f33a30f-2ab2-4f34-a979-66695d193eed">
+    <name>НастройкиБлоковНавигации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки блоков навигации</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <commands uuid="7bfdbaa3-b78a-4963-9648-d7b95e6e848e">
+    <name>НастроитьБлокиНавигации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настроить блоки навигации</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:InformationRegister>

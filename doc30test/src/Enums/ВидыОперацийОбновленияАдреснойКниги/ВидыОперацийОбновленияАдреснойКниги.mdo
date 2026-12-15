@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7d0df809-0b42-4de6-b4f8-26380b09c3be">
+  <producedTypes>
+    <refType typeId="d78d3509-54ff-444b-941f-3f26a66204b5" valueTypeId="7af50d8d-4ff6-43d1-907b-965706ae07bd"/>
+    <listType typeId="f60f09bd-4745-47b9-a12b-2ba3fe820579" valueTypeId="a3d56250-5769-4526-9ad0-b0b1c69502d3"/>
+    <managerType typeId="5df13d39-1bf1-45bf-be2a-c1203b63c785" valueTypeId="3b862405-cd44-4dfe-ba14-029ebe0f6d3d"/>
+  </producedTypes>
+  <name>ВидыОперацийОбновленияАдреснойКниги</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды операций обновления адресной книги</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="afed12f2-1b2b-451d-87a5-5aa0401c5de1">
+    <name>ОбновитьДанныеОбъекта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обновить данные объекта</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f2c36689-96c2-4ce4-8769-5bae0b327c47">
+    <name>ОбновитьДанныеОтображения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обновить данные отображения</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="beef8b42-4898-4b2f-af98-adbfaa0e38ec">
+    <name>ОбновитьДоступностьВПоиске</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обновить доступность в поиске</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="251a8251-53e0-48ee-a6f9-3a51ac0318a7">
+    <name>ОбновитьСловаПоиска</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обновить слова поиска</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1ac49521-f43c-4da1-8602-de79c4e6798e">
+    <name>ОбновитьСловаПоискаПоДолжностиСотрудника</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обновить слова поиска по должности сотрудника</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4c80b7dc-8852-41fc-935d-4cbb153de6db">
+    <name>ОбновитьСловаПоискаПоПодразделениюСотрудника</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обновить слова поиска по подразделению сотрудника</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="fb68e1f6-2c8a-4741-a031-97e18de0c359">
+    <name>ОбновитьСловаПоискаПоСотруднику</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обновить слова поиска по сотруднику</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="95fd2c54-1d54-493e-b0da-5c7d88a66a19">
+    <name>ОбновитьСписокПодчиненныхОбъектов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обновить список подчиненных объектов</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f2707d35-8c76-4cb7-ac90-b6eaee1ac7e5">
+    <name>УдалитьДанныеОбъекта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Удалить данные объекта</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

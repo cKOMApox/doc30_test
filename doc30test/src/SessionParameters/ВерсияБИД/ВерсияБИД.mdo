@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:SessionParameter xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="25f1e697-b38b-49fe-9e5d-2ce7513f3807">
+  <name>ВерсияБИД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Версия БИД</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers/>
+  </type>
+</mdclass:SessionParameter>

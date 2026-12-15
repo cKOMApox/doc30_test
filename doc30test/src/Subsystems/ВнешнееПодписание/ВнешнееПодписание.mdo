@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4df3d06f-532d-4e81-b499-89df6a3057bb">
+  <name>ВнешнееПодписание</name>
+  <synonym>
+    <key>ru</key>
+    <value>Внешнее подписание</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>Catalog.СервисыВнешнегоПодписания</content>
+  <content>Constant.ИспользоватьВнешнееПодписание</content>
+  <content>Enum.ТипыСервисовВнешнегоПодписания</content>
+  <content>DefinedType.СопоставляемыеОбъектыВнешнегоПодписания</content>
+  <content>InformationRegister.ИдентификаторыОбъектовВСервисахВнешнегоПодписания</content>
+  <content>FunctionalOption.ИспользуетсяВнешнееПодписание</content>
+  <content>CommonModule.РаботаСВнешнимПодписанием</content>
+  <content>Document.СведенияОВнешнемПодписании</content>
+  <content>InformationRegister.ОчередьОбработкиРезультатовВнешнегоПодписания</content>
+  <content>ScheduledJob.ОбработкаРезультатовВнешнегоПодписания</content>
+  <content>Report.СопоставленныеОбъектыСервисовВнешнегоПодписания</content>
+  <content>CommonModule.РаботаСВнешнимПодписаниемКлиент</content>
+  <content>CommonModule.РаботаСВнешнимПодписаниемВызовСервера</content>
+  <content>InformationRegister.СведенияОВнешнемПодписанииЭлектронныхПодписей</content>
+  <content>EventSubscription.ПриЗаписиВерсииФайлаВнешнееПодписание</content>
+  <subsystems>КабинетСотрудника</subsystems>
+</mdclass:Subsystem>

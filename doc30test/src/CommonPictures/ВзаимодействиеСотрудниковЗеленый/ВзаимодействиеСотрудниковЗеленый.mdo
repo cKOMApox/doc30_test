@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="21b521b5-3638-4c55-98b4-4521113b523d">
+  <name>ВзаимодействиеСотрудниковЗеленый</name>
+  <synonym>
+    <key>ru</key>
+    <value>Взаимодействие сотрудников зеленый</value>
+  </synonym>
+</mdclass:CommonPicture>

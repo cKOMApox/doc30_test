@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4ad8ddd0-d932-4d0f-86f5-3e57ebaab118">
+  <name>ИспользоватьВнешниеПриглашения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать внешние приглашения</value>
+  </synonym>
+  <location>Constant.ИспользоватьВнешниеПриглашения</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

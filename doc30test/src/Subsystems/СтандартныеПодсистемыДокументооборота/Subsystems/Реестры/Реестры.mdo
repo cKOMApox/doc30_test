@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2d32f26a-f3ed-4c65-be87-94ff57360ca8">
+  <name>Реестры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Реестры</value>
+  </synonym>
+  <content>Catalog.Реестры</content>
+  <content>Enum.ДанныеРеестров</content>
+  <content>FunctionalOption.ИспользоватьРеестры</content>
+  <content>Constant.ИспользоватьРеестры</content>
+  <content>CommonModule.РаботаСРеестрами</content>
+  <content>Role.ДобавлениеИзменениеРеестров</content>
+  <content>Role.ЧтениеРеестров</content>
+  <content>CommonModule.РаботаСРеестрамиКлиент</content>
+  <content>CommonModule.РаботаСРеестрамиВызовСервера</content>
+  <content>CommonModule.РаботаСРеестрамиКлиентСервер</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

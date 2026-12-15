@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d045327b-e2d9-4bc3-a691-401e44f68697">
+  <name>ППГ_РаботаСФормамиСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>ППГ работа с формами сервер</value>
+  </synonym>
+  <server>true</server>
+</mdclass:CommonModule>

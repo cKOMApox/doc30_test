@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1cac54a5-a17a-46f7-8f94-9deefc894a40">
+  <name>ЕстьЗамещающий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Есть замещающий</value>
+  </synonym>
+</mdclass:CommonPicture>

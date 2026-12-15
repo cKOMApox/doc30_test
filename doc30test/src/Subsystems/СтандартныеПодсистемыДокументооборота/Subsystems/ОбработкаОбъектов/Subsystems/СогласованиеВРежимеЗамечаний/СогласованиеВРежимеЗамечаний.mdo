@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4cda90dd-64dc-4986-b602-fe674ac4225e">
+  <name>СогласованиеВРежимеЗамечаний</name>
+  <synonym>
+    <key>ru</key>
+    <value>Согласование в режиме замечаний</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>CommonModule.СогласованиеВРежимеЗамечанийHTMLКлиент</content>
+  <content>CommonModule.СогласованиеВРежимеЗамечанийHTMLКлиентСервер</content>
+  <content>CommonModule.СогласованиеВРежимеЗамечанийHTMLСервер</content>
+  <content>CommonModule.СогласованиеВРежимеЗамечанийКлиент</content>
+  <content>CommonModule.СогласованиеВРежимеЗамечанийКлиентСерверПереопределяемый</content>
+  <content>CommonModule.СогласованиеВРежимеЗамечанийСервер</content>
+  <content>CommonModule.СогласованиеВРежимеЗамечанийСерверПовтИсп</content>
+  <content>CommonForm.СогласованиеВРежимеЗамечанийСтаройВерсииФайла</content>
+  <content>CommonForm.СогласованиеВРежимеЗамечанийФормаИнициатора</content>
+  <content>CommonForm.СогласованиеВРежимеЗамечанийФормаСогласующего</content>
+  <content>CommonForm.СогласованиеВРежимеЗамечанийФормаТолькоПросмотр</content>
+  <content>Enum.СпособыСогласованияВРежимеЗамечаний</content>
+  <content>CommonForm.ФормаРедактированияПравки</content>
+  <content>CommonForm.ФормаПросмотраПравки</content>
+  <content>CommonForm.ФормаВводаОтказаЗамечания</content>
+  <content>Catalog.Замечания</content>
+  <content>InformationRegister.ИдентификаторыВложенийWord</content>
+  <content>InformationRegister.МаксимальныеНомераПравок</content>
+  <content>InformationRegister.ФайлыСКомментариямиWord</content>
+  <content>Enum.СтатусыПринятияЗамечаний</content>
+  <content>CommonForm.ФормаВводаТекстаЗамены</content>
+  <content>CommonForm.ФормаВводаТекстаМногострочного</content>
+  <content>CommonPicture.Замечание</content>
+  <content>CommonPicture.ЗамечанияНаРассмотрении</content>
+  <content>CommonPicture.ЗамечанияОтказано</content>
+  <content>CommonPicture.ЗамечанияПринято</content>
+  <content>CommonPicture.ЗамечанияШапка</content>
+  <content>CommonPicture.НаправитьТемЖе</content>
+  <content>CommonPicture.Правки</content>
+  <content>CommonPicture.СтатусыПринятияПравок</content>
+  <content>CommonPicture.СтатусыПринятияПравокШапка</content>
+  <content>CommonPicture.Отмена</content>
+  <content>CommonPicture.ФайлОтличаетсяОтШаблона</content>
+  <content>CommonPicture.ФайлОтличаетсяОтШаблонаСерый</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота.Subsystem.ОбработкаОбъектов</parentSubsystem>
+</mdclass:Subsystem>

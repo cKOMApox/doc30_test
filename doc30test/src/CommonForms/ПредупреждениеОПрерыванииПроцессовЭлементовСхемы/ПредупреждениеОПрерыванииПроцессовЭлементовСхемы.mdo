@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6447804d-3817-4a8c-9d8b-f4d3437d8a33">
+  <name>ПредупреждениеОПрерыванииПроцессовЭлементовСхемы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Предупреждение о прерывании процессов элементов схемы</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+</mdclass:CommonForm>

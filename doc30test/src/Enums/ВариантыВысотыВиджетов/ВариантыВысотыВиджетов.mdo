@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="aba26dea-ca42-43f8-a562-bd4342ded87a">
+  <producedTypes>
+    <refType typeId="0ee76ec6-37a8-4658-ad4e-9e38baf4624e" valueTypeId="6835cde2-bb13-45cf-b791-3b9cd691c9a8"/>
+    <listType typeId="2df78b88-bb38-4e96-a254-aaf50e34fb38" valueTypeId="c399bf98-ac6a-4a53-ac9f-2ccf02334b31"/>
+    <managerType typeId="069fa204-b60b-4b37-8ebb-f84317233e72" valueTypeId="d92c9eff-6eba-49cb-9476-41ea4a9cba28"/>
+  </producedTypes>
+  <name>ВариантыВысотыВиджетов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Варианты высоты виджетов</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="8ab7af08-1fe9-44ea-8d9c-d2f362dbc7b7">
+    <name>ПоСодержимому</name>
+    <synonym>
+      <key>ru</key>
+      <value>По содержимому</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="448b2bd6-d37f-4ea1-9519-5bba15f781c3">
+    <name>Обычный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обычный</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f056613e-c479-46f7-8937-c4ac6092b53c">
+    <name>Высокий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Высокий</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ffd2ca48-c8ff-4756-94f4-d2d6c54e13ae">
+    <name>ОченьВысокий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Очень высокий</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

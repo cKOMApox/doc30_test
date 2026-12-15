@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="433a8388-19c8-4683-9d61-7b13a3b8b1e3">
+  <producedTypes>
+    <refType typeId="b3ee02fd-71e3-4a33-94b1-fe5740b4528d" valueTypeId="7b57e371-6535-499e-80ae-abdd305ceaaf"/>
+    <listType typeId="c7010e48-c749-49f4-b177-608cfaf2495f" valueTypeId="3b2dcdb9-f1a2-4929-b73c-5fbf2cc0b5b6"/>
+    <managerType typeId="55e7beaf-bc4b-4e17-b8bc-07b38f5892e7" valueTypeId="7e1961df-c6d8-4199-a5ad-be1f03f460b3"/>
+  </producedTypes>
+  <name>НазначенияНумераторов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Назначения нумераторов</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="a02c6dc0-a623-49bc-b3df-49cab02ad9c1">
+    <name>РегистрационныйНомер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Для регистрационных номеров</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="5c839532-1952-45e1-991b-fa24f51f485b">
+    <name>ВременныйНомер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Для временных номеров</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="56353e49-f2b1-4dfe-8d47-5176875a96ed">
+  <producedTypes>
+    <managerType typeId="e1bbb4a0-a51d-49ec-b685-081ef263efc4" valueTypeId="4995cffd-64df-4a39-a726-95f51b9f23af"/>
+    <valueManagerType typeId="6f2b3dab-041c-4832-b386-7c0bc5ba2d04" valueTypeId="918356c4-8515-4ab2-a2ac-ad21785e8b1e"/>
+    <valueKeyType typeId="5c6e53c8-34e5-4e6e-a347-0bd4cb5d7b26" valueTypeId="dce54ebc-818f-44b7-9b43-652d32232a46"/>
+  </producedTypes>
+  <name>ЧислоПотоковОбновленияКэширующихДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Число потоков обновления кэширующих данных</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>2</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

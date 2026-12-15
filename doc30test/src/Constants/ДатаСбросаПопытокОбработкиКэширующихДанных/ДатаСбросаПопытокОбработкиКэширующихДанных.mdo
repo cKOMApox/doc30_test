@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="03b11d9e-0272-4bf4-89cb-40ee1db6cfe8">
+  <producedTypes>
+    <managerType typeId="661cff4f-14f3-4dd8-83d0-ecfa43f338f0" valueTypeId="1aa3d318-0494-4447-a94c-f323423d5e0f"/>
+    <valueManagerType typeId="5b950699-5ce3-40a9-b429-1d03b27ad177" valueTypeId="e74056b7-20a4-419c-9c11-53e544bbb46a"/>
+    <valueKeyType typeId="1157ca4d-5e78-450c-ae9a-c4c9d6bb57f3" valueTypeId="c25bcf77-91e0-496a-b7cf-cb63713aaad6"/>
+  </producedTypes>
+  <name>ДатаСбросаПопытокОбработкиКэширующихДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Дата сброса попыток обработки кэширующих данных</value>
+  </synonym>
+  <type>
+    <types>Date</types>
+    <dateQualifiers>
+      <dateFractions>Date</dateFractions>
+    </dateQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

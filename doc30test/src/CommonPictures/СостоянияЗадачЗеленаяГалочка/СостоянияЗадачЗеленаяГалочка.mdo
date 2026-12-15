@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="75456800-f11b-4756-96e9-9c3c304d169e">
+  <name>СостоянияЗадачЗеленаяГалочка</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояния задач зеленая галочка</value>
+  </synonym>
+</mdclass:CommonPicture>

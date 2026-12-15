@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="10889a87-483c-42be-b590-9293e6d7b420">
+  <producedTypes>
+    <managerType typeId="e70ca1da-83a5-4dbf-987b-0f1602468703" valueTypeId="02ac8211-c9a3-4b00-887e-a2f4ae6369c1"/>
+    <valueManagerType typeId="be37287c-a691-40a0-a4b7-0ea038e1e098" valueTypeId="21b6f479-6b26-469a-a849-7d66eb0b7e47"/>
+    <valueKeyType typeId="9716897a-0d7c-41bc-b641-d01c762ea076" valueTypeId="0ebd1a84-5dd9-428b-b255-0c168a447c0d"/>
+  </producedTypes>
+  <name>ЧислоПотоковВыполненияДолгихЗаданийНаСервере</name>
+  <synonym>
+    <key>ru</key>
+    <value>Число потоков выполнения долгих заданий на сервере</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>2</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

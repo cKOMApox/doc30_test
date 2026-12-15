@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0dec67cf-dd22-4e63-8bf0-39fdfb907248">
+  <name>КоллекцияВернутьНаДоработку</name>
+  <synonym>
+    <key>ru</key>
+    <value>Коллекция вернуть на доработку</value>
+  </synonym>
+</mdclass:CommonPicture>

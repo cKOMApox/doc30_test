@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b2894a5a-cfeb-4c24-a67b-34ea5e1406f3">
+  <producedTypes>
+    <refType typeId="e5590074-36e1-4726-862e-671b56c53de5" valueTypeId="e1ac9ed4-2fc6-41e9-9751-f970b91057de"/>
+    <listType typeId="1347a6ba-5be9-4ba2-af3e-33ea594769b5" valueTypeId="dc476689-4817-4010-bc3c-c352b1a11931"/>
+    <managerType typeId="1c451ed8-5546-4510-8a97-2e1415787b6e" valueTypeId="aa07c9f0-d8a6-42c6-b302-b26928bc1c1a"/>
+  </producedTypes>
+  <name>ПорядокВыполненияЭтапаПроцесса</name>
+  <synonym>
+    <key>ru</key>
+    <value>Порядок выполнения этапа процесса</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="37464608-0d8f-4593-8a9b-6a5ce1269fc3">
+    <name>Параллельно</name>
+    <synonym>
+      <key>ru</key>
+      <value>Все сразу</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="15e3924f-5a8e-4725-a146-b3d75d5b4707">
+    <name>Последовательно</name>
+    <synonym>
+      <key>ru</key>
+      <value>Один за другим</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

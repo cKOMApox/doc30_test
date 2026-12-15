@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d60ba70a-9cff-41b2-8f94-5d4bc509aad7">
+  <name>ЭлементОбработкаСхемыПроцесса</name>
+  <synonym>
+    <key>ru</key>
+    <value>Элемент обработка схемы процесса</value>
+  </synonym>
+</mdclass:CommonPicture>

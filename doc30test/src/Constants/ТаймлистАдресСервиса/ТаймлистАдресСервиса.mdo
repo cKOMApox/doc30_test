@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7ffa2443-b1a4-4ac6-9f95-1872b6c5fdce">
+  <producedTypes>
+    <managerType typeId="8fd09dac-e805-4e36-a027-9e9f74a9bbe1" valueTypeId="ca3aeef5-ace7-4a17-9b4b-f91426b4e3c6"/>
+    <valueManagerType typeId="02019a6c-8c95-4b8a-aa27-8418e46cad95" valueTypeId="b79a94a2-3c5c-4d91-b740-daeb9c0b28d7"/>
+    <valueKeyType typeId="183299d6-e6d8-483b-a822-c399a72a274e" valueTypeId="3cb6040d-27ef-4048-b6b3-795f37649472"/>
+  </producedTypes>
+  <name>ТаймлистАдресСервиса</name>
+  <synonym>
+    <key>ru</key>
+    <value>Адрес сервиса Таймлист</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers/>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

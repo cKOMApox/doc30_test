@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8f12aa7f-31a5-42d5-8206-ffdae4cc6fb1">
+  <name>УдалениеПомеченных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Удаление помеченных объектов</value>
+  </synonym>
+  <content>CommonModule.УдалениеОбъектов</content>
+  <content>CommonModule.УдалениеОбъектовПереопределяемый</content>
+  <content>CommonModule.УдалениеОбъектовПовтИсп</content>
+  <content>CommonPicture.УдалениеПолное</content>
+  <content>CommonPicture.УдалениеВыборочное</content>
+  <content>CommonPicture.РегламентноеЗаданиеУдаленияПомеченных</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="36cc332a-7b14-4d2a-a95b-56bd3a8ee4f3">
+  <name>ЭмблемаСервиса1СЭДОСерая</name>
+  <synonym>
+    <key>ru</key>
+    <value>Эмблема сервиса 1С-ЭДО</value>
+  </synonym>
+</mdclass:CommonPicture>

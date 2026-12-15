@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="34b47844-58fd-4308-a2f4-2434cf77aefe">
+  <name>ИспользоватьПапкиМероприятий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать папки мероприятий</value>
+  </synonym>
+  <location>Constant.ИспользоватьПапкиМероприятий</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.ПапкиМероприятий</content>
+</mdclass:FunctionalOption>

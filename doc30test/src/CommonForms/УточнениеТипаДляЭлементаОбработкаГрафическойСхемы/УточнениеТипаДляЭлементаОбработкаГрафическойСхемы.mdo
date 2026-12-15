@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3cfe99a1-a5c7-4640-8a2a-a287b07af053">
+  <name>УточнениеТипаДляЭлементаОбработкаГрафическойСхемы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Уточнение типа для элемента обработка графической схемы</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+</mdclass:CommonForm>

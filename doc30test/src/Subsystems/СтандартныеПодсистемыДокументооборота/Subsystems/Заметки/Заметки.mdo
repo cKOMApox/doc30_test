@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9cbd008d-786b-45d1-98ec-8a04de673353">
+  <name>Заметки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заметки</value>
+  </synonym>
+  <content>Role.РаботаСЗаметкамиДокументооборота</content>
+  <content>Catalog.ЗаметкиДокументооборота</content>
+  <content>Catalog.ТемыЗаметок</content>
+  <content>Enum.ЦветаЗаметок</content>
+  <content>InformationRegister.ТемыЗаметокДокументооборота</content>
+  <content>CommonPicture.НайтиВыполнить</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

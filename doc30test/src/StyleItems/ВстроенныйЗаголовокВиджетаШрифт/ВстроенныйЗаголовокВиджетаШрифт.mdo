@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:StyleItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="61a2e100-26c8-4ae5-bd4d-17a815943266">
+  <name>ВстроенныйЗаголовокВиджетаШрифт</name>
+  <synonym>
+    <key>ru</key>
+    <value>Встроенный заголовок виджета шрифт</value>
+  </synonym>
+  <type>Font</type>
+  <value xsi:type="core:FontValue">
+    <value xsi:type="core:FontDef">
+      <faceName>Arial</faceName>
+      <height>12.0</height>
+      <bold>true</bold>
+    </value>
+  </value>
+</mdclass:StyleItem>

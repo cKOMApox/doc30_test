@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d7aa6213-0ead-46a6-a728-6c8572e5dfc0">
+  <producedTypes>
+    <objectType typeId="03d0c2b5-bb7f-40bf-b1b9-5e391b2d3a27" valueTypeId="aec5e326-4b6b-4686-b195-bec8e7c11581"/>
+    <refType typeId="d853f24d-dabd-4f8f-a7ee-c8e5726e9c26" valueTypeId="aab4b4d6-29d1-4ff1-ade4-25e511cc3ae0"/>
+    <selectionType typeId="d8a2466a-79ea-4cf0-9f9a-fc9f353084fa" valueTypeId="4221fceb-899d-4978-897e-73ef55b985fd"/>
+    <listType typeId="da7529a8-ab47-4398-9f0d-65438c1ec6c8" valueTypeId="be80ec54-39d1-4776-a55e-ad769deb5b43"/>
+    <managerType typeId="ddce38c0-0a27-43ab-b88e-0743ca6f9148" valueTypeId="7d78d78b-4070-4a00-8e18-0b7f4be05e05"/>
+  </producedTypes>
+  <name>СобытияЗадач</name>
+  <synonym>
+    <key>ru</key>
+    <value>События задач</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.СобытияЗадач.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>PredefinedDataName</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Predefined</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>IsFolder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Owner</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Parent</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Description</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Code</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="ec8bcf08-3385-4ddf-bc20-e5c87c05f3b9">
+      <name>Перенаправление</name>
+      <description>Перенаправление</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0c1ba79b-4d64-46f9-a798-eaeb522a616c">
+      <name>ПеренесенСрок</name>
+      <description>Перенесен срок</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="25c06532-3485-49af-8a5e-cc6bdac07345">
+      <name>СтараяИсторияВыполнения</name>
+      <description>Старая история выполнения</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8a3aea4a-4a1d-4637-b5bb-34d243b60589">
+      <name>Выполнение</name>
+      <description>Выполнение</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="278e2b9c-fa31-47d0-be9d-0697484f8e2b">
+      <name>НаправленаНаИсполнение</name>
+      <description>Направлена на исполнение</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7d7124cf-eb1a-495a-b5b5-9e66f890fccb">
+      <name>Закрыта</name>
+      <description>Закрыта</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a4dcd4a5-41ed-405d-9d0a-306a9bbfd13b">
+      <name>ПодзадачаНаправленаНаИсполнение</name>
+      <description>Подзадача направлена на исполнение</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0457cf9a-f542-4221-9e1a-48b12846506b">
+      <name>ЗакрытаПодзадача</name>
+      <description>Закрыта подзадача</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="bcca8cd0-bd69-40b6-855c-b7216139c4b0">
+      <name>Отмена</name>
+      <description>Отмена</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ac2622d4-15fc-4f3e-a0ab-9168d57b548f">
+      <name>ОтменаВыполнения</name>
+      <description>Отмена выполнения</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="592dea5c-c3fb-401e-a4d4-f0b463dc7c74">
+      <name>ИзмененаЗадача</name>
+      <description>Изменена задача</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

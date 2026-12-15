@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ed3fa5fd-7045-4522-a8e9-b8096d1c0081">
+  <producedTypes>
+    <containerType typeId="7fd3352b-e6d6-43c2-83df-12212a07a4d0" valueTypeId="190e4b40-f908-4827-828f-04cc19bb6835"/>
+  </producedTypes>
+  <name>АвторДействия</name>
+  <synonym>
+    <key>ru</key>
+    <value>Автор действия</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.Сотрудники</types>
+    <types>CatalogRef.АвтоподстановкиДляОбъектов</types>
+    <types>CatalogRef.ПолныеРоли</types>
+  </type>
+</mdclass:DefinedType>

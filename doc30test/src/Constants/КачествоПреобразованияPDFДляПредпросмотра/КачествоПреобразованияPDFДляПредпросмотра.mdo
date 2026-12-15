@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="78f64019-5329-4eeb-beb1-e610ae7b92ab">
+  <producedTypes>
+    <managerType typeId="8581621c-ff18-44fc-8002-57e2f0d697c8" valueTypeId="97f1dbdc-8d01-4d70-836c-0319b4100e24"/>
+    <valueManagerType typeId="fa9e6fd2-0b26-4760-8c16-7d499a605ed4" valueTypeId="b1f172c6-c84c-427d-8458-901af1b2de18"/>
+    <valueKeyType typeId="00dfde9e-19be-43ee-adaa-6c2106747f6a" valueTypeId="749678ec-487e-4fc7-9194-dc820713e7e9"/>
+  </producedTypes>
+  <name>КачествоПреобразованияPDFДляПредпросмотра</name>
+  <synonym>
+    <key>ru</key>
+    <value>Качество преобразования PDF (dpi)</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>3</precision>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

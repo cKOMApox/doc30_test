@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="aaba6bfc-7721-430d-97d2-49fe280d013e">
+  <producedTypes>
+    <managerType typeId="00660444-0301-4e0b-9aa9-db4968052e9a" valueTypeId="a2eb70cc-eb0a-4ba1-ba0f-439ebaea28fa"/>
+    <valueManagerType typeId="b39fb20a-a816-4771-86ff-3b5baf505e5e" valueTypeId="0477cfb3-8a37-4351-b92d-22cc25a0526f"/>
+    <valueKeyType typeId="b5fcf0cb-a5a3-4ea4-a2cd-234e22becc83" valueTypeId="81d737f4-3a97-4dd9-b6fb-387f979ab99f"/>
+  </producedTypes>
+  <name>УчетнаяЗаписьДляРаботыСПриглашениями</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учетная запись для работы с приглашениями</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.УчетныеЗаписиЭлектроннойПочты</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

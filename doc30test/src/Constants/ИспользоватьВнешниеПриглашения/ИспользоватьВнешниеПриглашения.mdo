@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="068075c2-0de4-49d0-a3eb-429f8fceeb21">
+  <producedTypes>
+    <managerType typeId="d13649cb-4245-4314-aafb-11469441b0b1" valueTypeId="87866d0a-1eb5-4bd4-b6cf-b7720a437ea8"/>
+    <valueManagerType typeId="6cebc10b-ac6b-4efb-9988-361884410647" valueTypeId="1be35c7c-63be-464f-80a9-cf8dc7f03d3d"/>
+    <valueKeyType typeId="227b6f24-95d2-4c09-8d81-9c73ccd5d553" valueTypeId="baa79641-a6a9-41d5-a387-27a3fa5fa6cb"/>
+  </producedTypes>
+  <name>ИспользоватьВнешниеПриглашения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать внешние приглашения</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

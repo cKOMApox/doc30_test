@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1025502e-adb0-40ad-aae5-f6053f17e466">
+  <name>ОценкаПроизводительностиДокументооборот</name>
+  <synonym>
+    <key>ru</key>
+    <value>Оценка производительности документооборот</value>
+  </synonym>
+  <content>Constant.ЗаписыватьЗамерыВремениВоВнешнийБуферДанных</content>
+  <content>CommonModule.ОценкаПроизводительностиВызовСервераДокументооборот</content>
+  <content>CommonModule.ОценкаПроизводительностиДокументооборот</content>
+  <content>CommonModule.ОценкаПроизводительностиДокументооборотПовтИсп</content>
+  <content>ScheduledJob.ЗагрузкаЗамеровВремени</content>
+  <content>FunctionalOption.ЗаписыватьЗамерыВремениВоВнешнийБуферДанных</content>
+  <content>CommonModule.ОценкаПроизводительностиКлиентДокументооборот</content>
+  <content>SettingsStorage.НастройкиОбработкиОценкаПроизводительности</content>
+  <content>Constant.ОценкаПроизводительностиЭкспортВсехКлючевыхОпераций</content>
+  <content>CommonPicture.ОценкаПроизводительности48</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

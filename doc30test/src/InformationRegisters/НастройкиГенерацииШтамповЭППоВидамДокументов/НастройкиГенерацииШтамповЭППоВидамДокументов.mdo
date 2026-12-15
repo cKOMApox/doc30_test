@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="09532908-e3a4-4243-8b6a-a5ebfa9c7759">
+  <producedTypes>
+    <selectionType typeId="cab4e8b4-017a-48ae-b955-4ee7212ba826" valueTypeId="0c7d4ce6-7c9a-423e-95bb-d3dfb3a6fd1c"/>
+    <listType typeId="d898b28c-aa6a-41bf-affe-230fe3eb74a8" valueTypeId="9c26a517-65be-463e-81fb-68c6c26f2adb"/>
+    <managerType typeId="65f905e5-b962-4659-9b0b-b58eb7b38a7a" valueTypeId="2a2a04bd-a0c4-450c-8c1a-1cb00c97e799"/>
+    <recordSetType typeId="ac9feee1-4dfc-43bf-b863-360f4dfc9642" valueTypeId="0285b537-e609-41a4-b31e-0db0a2cac21b"/>
+    <recordKeyType typeId="1f40b8b6-7a6a-4ff8-86ca-e5c70465f313" valueTypeId="d51b984e-5419-4530-8e5a-b571ad718edf"/>
+    <recordType typeId="f6af91fa-6667-4197-aff8-74b40ccc30c8" valueTypeId="37fd6b69-dac5-4876-8b02-a5214df2becb"/>
+    <recordManagerType typeId="3c8d91da-1ddb-4d62-808b-1088e0e427e2" valueTypeId="8c64bebd-1993-40c1-b187-cdf19de86bb8"/>
+  </producedTypes>
+  <name>НастройкиГенерацииШтамповЭППоВидамДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройки генерации штампов ЭП по видам документов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="a05cd193-1a82-4237-95a9-8687a22fa36d">
+    <name>Настройка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройка</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.НастройкиГенерацииШтамповЭП</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="e88e4fae-4efa-4578-9bc4-71f6ab5650e7">
+    <name>Объект</name>
+    <synonym>
+      <key>ru</key>
+      <value>Объект</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВидыДокументов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

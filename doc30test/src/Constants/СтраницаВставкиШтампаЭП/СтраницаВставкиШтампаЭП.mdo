@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2c0b6175-56d0-4a67-a461-d23d2f79a719">
+  <producedTypes>
+    <managerType typeId="d3434e52-2fbf-4ed7-9bfe-c72c999c0f2a" valueTypeId="044cabd1-3348-427f-bbb8-772e56ac0386"/>
+    <valueManagerType typeId="4b7afebd-33fd-4642-9e79-ac707a3e9891" valueTypeId="98e0b3d2-7e5c-4151-acf6-cabcf84f3c9c"/>
+    <valueKeyType typeId="c275d73a-a4f1-454d-92ef-808e938a700e" valueTypeId="9da92473-02fc-4d8a-a436-4603905c06f8"/>
+  </producedTypes>
+  <name>СтраницаВставкиШтампаЭП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Страница вставки штампа ЭП</value>
+  </synonym>
+  <type>
+    <types>EnumRef.СтраницаВставкиКартинки</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:StyleItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="54791784-2686-4c67-85bf-20d06975e1a3">
+  <name>СерияДиаграммыВиджетаСиний</name>
+  <synonym>
+    <key>ru</key>
+    <value>Серия диаграммы виджета синий</value>
+  </synonym>
+  <value xsi:type="core:ColorValue">
+    <value xsi:type="core:ColorDef">
+      <red>70</red>
+      <green>130</green>
+      <blue>180</blue>
+    </value>
+  </value>
+</mdclass:StyleItem>

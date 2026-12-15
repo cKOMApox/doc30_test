@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a742b461-2ac7-4b96-a19f-835ebd51b69c">
+  <name>ВлевоКрупная</name>
+  <synonym>
+    <key>ru</key>
+    <value>Влево крупная</value>
+  </synonym>
+</mdclass:CommonPicture>

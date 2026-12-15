@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:StyleItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bc61d198-4ef3-4134-8b4c-cbb332a414b5">
+  <name>ОченьБольшойЗаголовокНаФорме</name>
+  <synonym>
+    <key>ru</key>
+    <value>Очень большой заголовок на форме</value>
+  </synonym>
+  <type>Font</type>
+  <value xsi:type="core:FontValue">
+    <value xsi:type="core:FontRef">
+      <font>Style.ExtraLargeTextFont</font>
+      <bold>true</bold>
+    </value>
+  </value>
+</mdclass:StyleItem>

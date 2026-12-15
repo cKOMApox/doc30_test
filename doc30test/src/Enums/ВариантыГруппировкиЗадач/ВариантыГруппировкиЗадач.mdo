@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2449e3d1-6179-40c6-94ac-9906519c4e34">
+  <producedTypes>
+    <refType typeId="ad1b77a8-22f9-4009-9030-0ea123409133" valueTypeId="ec3138b9-87cc-48ed-afec-4c520f2edada"/>
+    <listType typeId="f7317392-2d07-439f-9284-1c6d353a3935" valueTypeId="102d1d1c-c622-43c1-b92b-5b434cf1a912"/>
+    <managerType typeId="ba93f457-fc35-42d1-b3cd-901679980cdf" valueTypeId="8a9433c7-ba5c-453f-bd4c-bc02022e10e4"/>
+  </producedTypes>
+  <name>ВариантыГруппировкиЗадач</name>
+  <synonym>
+    <key>ru</key>
+    <value>Варианты группировки задач</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="6a44498c-d7e7-45e6-ad47-468030c9dfe1">
+    <name>БезГруппировки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Без группировки</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b03b02aa-afb6-4b61-bfc8-efd4d1045cac">
+    <name>ПоАвтору</name>
+    <synonym>
+      <key>ru</key>
+      <value>По автору</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="8ef30f0f-1ec6-476c-bc11-2aa71ec4438e">
+    <name>ПоВидуЗадачи</name>
+    <synonym>
+      <key>ru</key>
+      <value>По виду задачи</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="92d22335-abe4-49c2-a8e4-97a54c98bd0b">
+    <name>ПоИсполнителю</name>
+    <synonym>
+      <key>ru</key>
+      <value>По исполнителю</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="9a68445d-ce9b-427c-9237-b101556f78cc">
+    <name>ПоПриложениюБезГрупп</name>
+    <synonym>
+      <key>ru</key>
+      <value>По приложению (без групп)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="aeaef1c0-a1f0-4cb6-92ce-7930f2dc2612">
+    <name>ПоПриложениюПоГруппам</name>
+    <synonym>
+      <key>ru</key>
+      <value>По приложению (по группам)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="8c8418d4-f606-488b-84d2-0c63a8687a15">
+    <name>ПоПроекту</name>
+    <synonym>
+      <key>ru</key>
+      <value>По проекту</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="917803ff-6527-4347-ae27-35b27ae8152b">
+    <name>ПоФлагу</name>
+    <synonym>
+      <key>ru</key>
+      <value>По флагу</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

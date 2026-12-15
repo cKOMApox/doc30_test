@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c637863a-db50-49df-b283-f40be71051c0">
+  <producedTypes>
+    <objectType typeId="f27b7015-163c-4fb1-a376-3e5cb2abc67b" valueTypeId="da2a401c-adc5-4ffa-b93a-17e2fe0754bf"/>
+    <refType typeId="31589bfd-d1c0-43a1-984e-3758a6086f99" valueTypeId="55243a38-54c9-441c-9918-3c91a71ebe88"/>
+    <selectionType typeId="6cc9ca4d-29be-4103-95cf-3eb18c0c7f25" valueTypeId="6bd6baf2-6a1d-41b5-9a8b-c6266d62e89a"/>
+    <listType typeId="6dfee147-8d6f-4c2e-a75b-44200d675f69" valueTypeId="b3c4e107-0ac9-486a-a569-1f966fba06b7"/>
+    <managerType typeId="79cb32ce-a205-4e27-8e88-89d07f38da5c" valueTypeId="c4cb9c51-80d6-4ac7-a907-1c8f921c7474"/>
+  </producedTypes>
+  <name>РабочиеСтолы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Рабочие столы</value>
+  </synonym>
+  <inputByString>Catalog.РабочиеСтолы.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>PredefinedDataName</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Predefined</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>IsFolder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Owner</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Parent</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Description</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Code</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Рабочий стол</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="316d5925-e68c-4b73-8d0e-2305fca5b446">
+      <name>РабочийСтолРуководителя</name>
+      <description>Рабочий стол руководителя</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fe95e7e9-1024-40fb-8c5f-ecb97b5f4052">
+      <name>ОсновнойРабочийСтол</name>
+      <description>Основной рабочий стол</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c7371faf-c1ae-411c-80b5-75843e0bce5e">
+      <name>РабочийСтолРуководителяПоВидамЗадач</name>
+      <description>Рабочий стол руководителя (по видам задач)</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.РабочиеСтолы.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.РабочиеСтолы.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Catalog.РабочиеСтолы.Form.ФормаСписка</defaultChoiceForm>
+  <attributes uuid="4cb722f4-3621-4051-aa50-f74844aa34a0">
+    <name>РеквизитДопУпорядочивания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Порядок</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+      </numberQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Используется для упорядочивания (служебный)</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+    <indexing>IndexWithAdditionalOrder</indexing>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="3b433731-856f-4dcf-b582-d3597d05c3a3">
+    <name>Условие</name>
+    <synonym>
+      <key>ru</key>
+      <value>Условие</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.АлгоритмыПроверки</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <choiceParameters>
+      <name>Отбор.ТипОбъекта</name>
+      <value xsi:type="core:ReferenceValue">
+        <value>Enum.ТипыОбъектов.EnumValue.Пользователи</value>
+      </value>
+    </choiceParameters>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="9cfa3ed7-43b6-41eb-bd20-76577523c553">
+    <producedTypes>
+      <objectType typeId="150ddbf0-7f90-42e2-bec9-419338317257" valueTypeId="857a68af-212d-435e-bef8-665898db9024"/>
+      <rowType typeId="cf500e92-2d27-4c6f-9a29-407b3d31b523" valueTypeId="e6ab8832-e36d-49d7-8cac-64fccec53038"/>
+    </producedTypes>
+    <name>Схема</name>
+    <synonym>
+      <key>ru</key>
+      <value>Схема</value>
+    </synonym>
+    <fillChecking>ShowError</fillChecking>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="9da6a6eb-5d7b-487e-9b19-a4fd1c5a9eba">
+      <name>Виджет</name>
+      <synonym>
+        <key>ru</key>
+        <value>Виджет</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Виджеты</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="defd060b-8343-43da-b925-6c7fc424cf00">
+      <name>Позиция</name>
+      <synonym>
+        <key>ru</key>
+        <value>Позиция</value>
+      </synonym>
+      <type>
+        <types>EnumRef.ПозицииНаРабочемСтоле</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <forms uuid="bcd5dd93-558c-4847-bfe7-3bb3de927e93">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="00c5b959-c1ef-4c2c-b3a4-ccd30a6f107e">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="2606b985-8450-44e4-a796-a342831baa98">
+    <name>ПоставляемыеДанные_ВариантыКомпоновкиРабочегоСтола</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поставляемые данные варианты компоновки рабочего стола</value>
+    </synonym>
+  </templates>
+  <templates uuid="b53e29fd-1304-4018-a274-013d91a63166">
+    <name>ПоставляемыеДанные_ВариантыКомпоновкиРабочегоСтола_Мобильный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поставляемые данные варианты компоновки рабочего стола мобильный</value>
+    </synonym>
+  </templates>
+  <templates uuid="a1989cfe-aa29-4a35-9acc-c4a477d96f5b">
+    <name>ПоставляемыеДанные_КомпоновкаРабочегоСтола_1_12</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поставляемые данные компоновка рабочего стола 1 12</value>
+    </synonym>
+  </templates>
+  <templates uuid="9812e945-c7f7-44e2-9a18-9eb51f7d5556">
+    <name>ПоставляемыеДанные_КомпоновкаРабочегоСтола_1_12_Мобильный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поставляемые данные компоновка рабочего стола 1 12 мобильный</value>
+    </synonym>
+  </templates>
+  <templates uuid="2757e1e4-74cd-4ff5-b66d-049e23f9baae">
+    <name>ПоставляемыеДанные_КомпоновкаРабочегоСтола_2_6</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поставляемые данные компоновка рабочего стола 2 6</value>
+    </synonym>
+  </templates>
+  <templates uuid="fcbe514d-fb8e-4c43-9c9b-25cc108c9f2a">
+    <name>ПоставляемыеДанные_КомпоновкаРабочегоСтола_2_6_Мобильный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поставляемые данные компоновка рабочего стола 2 6 мобильный</value>
+    </synonym>
+  </templates>
+  <templates uuid="8726d8cb-26e2-4d25-9382-fba70aae6435">
+    <name>ПоставляемыеДанные_КомпоновкаРабочегоСтола_3_4</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поставляемые данные компоновка рабочего стола 3 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="7de1001f-1df2-45e7-9201-2c45dbadfad4">
+    <name>ПоставляемыеДанные_КомпоновкаРабочегоСтола_3_4_Мобильный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поставляемые данные компоновка рабочего стола 3 4 мобильный</value>
+    </synonym>
+  </templates>
+  <templates uuid="d8774d31-8461-4a0e-92c5-0a5aaa11b66e">
+    <name>ПоставляемыеДанные_КомпоновкаРабочегоСтола_4_3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поставляемые данные компоновка рабочего стола 4 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="d61da876-e9b3-4284-9003-5ebb6c60c631">
+    <name>ПоставляемыеДанные_КомпоновкаРабочегоСтола_4_3_Мобильный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поставляемые данные компоновка рабочего стола 4 3 мобильный</value>
+    </synonym>
+  </templates>
+  <commands uuid="e962aab1-5a94-4b4d-a947-b6ae36277fe2">
+    <name>РабочиеСтолы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Рабочие столы</value>
+    </synonym>
+    <group>NavigationPanelSeeAlso</group>
+    <representation>Auto</representation>
+    <toolTip>
+      <key>ru</key>
+      <value>Настройки компоновки и состава виджетов на рабочем столе</value>
+    </toolTip>
+  </commands>
+</mdclass:Catalog>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="037f71d6-44f7-4b54-9322-bb0e8cfa4e7b">
+  <producedTypes>
+    <managerType typeId="53825cde-9c63-4560-8a5f-ebf27fdb8176" valueTypeId="ceebc17e-4f4a-4490-b30f-093e52de4675"/>
+    <valueManagerType typeId="a2b88037-bbc3-4b03-8e78-a3928d6d2288" valueTypeId="a75212a0-240a-4432-ab88-999997719ae6"/>
+    <valueKeyType typeId="46d152ba-0054-4062-848a-c4c3c38fa7f7" valueTypeId="0f0ebee0-4c8d-442e-a3e4-fb5d0e2cbbbc"/>
+  </producedTypes>
+  <name>Использовать1СШтамп</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать1С:Штамп</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

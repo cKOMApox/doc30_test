@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cadc1672-eef8-4b3e-a2ba-d50f93c20f76">
+  <name>ИспользоватьРолиФайлов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать роли файлов</value>
+  </synonym>
+  <location>Constant.ИспользоватьРолиФайлов</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.РолиФайлов</content>
+  <content>InformationRegister.РолиФайловДокументов</content>
+  <content>Catalog.ВидыДокументов.TabularSection.РолиФайлов</content>
+</mdclass:FunctionalOption>

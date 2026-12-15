@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f3a4e1ac-429f-45b5-b202-2ab22c195f1a">
+  <producedTypes>
+    <refType typeId="cb0f07d3-7a32-4ef5-9a2c-4edb70bb8dd6" valueTypeId="14198ec3-6ddc-4089-8436-db23a9a9acf4"/>
+    <listType typeId="c303bc65-5122-4f1c-97b0-6729c95bb7a6" valueTypeId="bf3f8272-0a84-4eda-b2fd-f25e821dca96"/>
+    <managerType typeId="38e038ab-91f3-4109-b505-620d361362a5" valueTypeId="f534380f-33a9-45cb-9c4e-bbaca361fef3"/>
+  </producedTypes>
+  <name>СостоянияОбработкиОбъектов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояния обработки объектов</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="1b3012c2-0a91-432c-a53e-d317f47a2fdd">
+    <name>Выполняется</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выполняется</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7852ff99-cb4c-4b1c-9ed1-ee88ceee3ebd">
+    <name>Завершена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Завершена</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3b9a45fc-89d9-4768-bdfd-c68f010ffce2">
+    <name>Остановлена</name>
+    <synonym>
+      <key>ru</key>
+      <value>На паузе</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="70da2dd9-782d-4552-bcb0-88293c330007">
+    <name>Прервана</name>
+    <synonym>
+      <key>ru</key>
+      <value>Прервана</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

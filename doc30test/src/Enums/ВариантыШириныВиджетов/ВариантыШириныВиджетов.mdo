@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dfb42097-ba78-49f9-be3e-343c71427123">
+  <producedTypes>
+    <refType typeId="0c41ef87-8a62-4832-8fa0-3194d25f0ae1" valueTypeId="f4a973a9-0089-4f58-8b95-f3a8f92fe583"/>
+    <listType typeId="b111fd58-7f61-4a5f-a794-83f256036dac" valueTypeId="0d5d4a02-63b0-49e5-adc9-4a3736c7ce8b"/>
+    <managerType typeId="3db5be1c-db7f-49c0-bebf-f7932428f7fc" valueTypeId="46e533db-179d-457d-895e-c2243d892919"/>
+  </producedTypes>
+  <name>ВариантыШириныВиджетов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Варианты ширины виджетов</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="bb921088-2726-4f6d-ad04-5f0f489efea2">
+    <name>Узкий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Узкий</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="9764bf10-54e2-4fa7-a94d-267b8fd94a2b">
+    <name>Обычный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обычный</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="6fc80889-2116-4007-892d-09ff26d8feee">
+    <name>Полуторный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Полуторный</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="045e59d0-2e56-413b-ae98-5a96d7ef5626">
+    <name>Широкий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Широкий</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="da686005-d284-462b-ad6f-ffff1e3fa117">
+    <name>ОченьШирокий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Очень широкий</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

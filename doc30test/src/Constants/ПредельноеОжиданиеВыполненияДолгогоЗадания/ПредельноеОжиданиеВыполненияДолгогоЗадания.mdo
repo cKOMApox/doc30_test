@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6e668156-eaef-4e91-a11d-c79322183c13">
+  <producedTypes>
+    <managerType typeId="bd01a558-dcaf-4248-9791-743f44ccd61a" valueTypeId="fcbcf409-0d43-47dc-9010-67f83a713fa1"/>
+    <valueManagerType typeId="5bc6b0d6-d756-4c2d-83e1-c918acebef24" valueTypeId="f59d29f2-0475-4d49-b4c6-ebeb145cffd8"/>
+    <valueKeyType typeId="6f5c1ae3-7e8d-49ea-815d-6b87dcaa5845" valueTypeId="3421a612-71b5-4491-bb93-58d0153b67ab"/>
+  </producedTypes>
+  <name>ПредельноеОжиданиеВыполненияДолгогоЗадания</name>
+  <synonym>
+    <key>ru</key>
+    <value>Предельное ожидание выполнения долгого задания</value>
+  </synonym>
+  <comment>в сек</comment>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>4</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

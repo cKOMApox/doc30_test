@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="60a85442-c5b6-455d-bbeb-212cda00e357">
+  <producedTypes>
+    <managerType typeId="27093605-4abb-4f52-b24d-3507d48d25c0" valueTypeId="853e0f49-0aac-48a9-afa2-c86dbd835af6"/>
+    <valueManagerType typeId="d58c5fa4-cac1-450c-877f-97f7135ba09e" valueTypeId="9c331d19-8b5c-420a-b6c9-3ba223767227"/>
+    <valueKeyType typeId="9053c094-2066-4f1c-aa71-1c8a5ce68d8e" valueTypeId="ccc9f292-24c5-427c-9a3f-3c0721736bd7"/>
+  </producedTypes>
+  <name>ИнтеграцияС1САрхивомАдресFTP</name>
+  <synonym>
+    <key>ru</key>
+    <value>Адрес FTP-ресурса для интеграции с 1С:Архивом</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers/>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

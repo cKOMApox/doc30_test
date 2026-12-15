@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7e104a1f-7f75-47f9-b0ab-41208cb1685a">
+  <producedTypes>
+    <managerType typeId="b617cd40-1b56-4172-a330-a9c16c379873" valueTypeId="b0f0a323-fd96-42d7-a2c7-7f05266a4eb4"/>
+    <valueManagerType typeId="bc48b1c5-84cf-4d6a-a95f-2df18dc2f603" valueTypeId="afb5e46a-7e77-4309-9261-7c5050142662"/>
+    <valueKeyType typeId="690ab783-89fd-4489-9067-ee5b65e5a53b" valueTypeId="87ca47c1-02c4-48e5-ae47-8a1343e7c5a4"/>
+  </producedTypes>
+  <name>ИспользоватьПапкиДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать папки документов</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

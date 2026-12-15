@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="85b78c45-da1b-47f0-a6b7-71f0c679a7dd">
+  <producedTypes>
+    <refType typeId="646c2dbf-3ccf-41ff-82a2-5d4d3e392945" valueTypeId="4b6126fa-22e6-48f1-98c8-89a14c1c5acd"/>
+    <listType typeId="40e807b0-279d-4da2-b608-5cd77cd97175" valueTypeId="79a1a823-33af-4cc5-97b3-e0c758a886e9"/>
+    <managerType typeId="4f5670b9-5396-4278-9605-241905b5a601" valueTypeId="bd70ac97-4fba-4a15-ba6e-66f6a3c2d4e7"/>
+  </producedTypes>
+  <name>ПравилаАктуализации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Правила актуализации</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="5039c7f0-1253-421c-b25c-9d943e87b606">
+    <name>ПередаватьРуководителямЗадачиНедействительныхПодчиненных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Передавать руководителям задачи недействительных подчиненных</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3fc5a5f9-a858-4c1a-9e28-809b6d59c3a1">
+    <name>ПрерыватьПриглашенияПросроченныеБолееЧемНа30Дней</name>
+    <synonym>
+      <key>ru</key>
+      <value>Прерывать приглашения просроченные более чем на30 дней</value>
+    </synonym>
+    <comment>Данное правило удалено в версии 3.0.13, значение перечисления оставлена для хранения в протоколе.</comment>
+  </enumValues>
+</mdclass:Enum>

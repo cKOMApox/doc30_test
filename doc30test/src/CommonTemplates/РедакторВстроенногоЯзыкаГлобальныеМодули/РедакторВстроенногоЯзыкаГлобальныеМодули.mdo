@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonTemplate xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c1d7536c-3757-40c3-b96e-f5afcdf8d7fa">
+  <name>РедакторВстроенногоЯзыкаГлобальныеМодули</name>
+  <synonym>
+    <key>ru</key>
+    <value>Редактор встроенного языка. Глобальные модули</value>
+  </synonym>
+  <templateType>BinaryData</templateType>
+</mdclass:CommonTemplate>

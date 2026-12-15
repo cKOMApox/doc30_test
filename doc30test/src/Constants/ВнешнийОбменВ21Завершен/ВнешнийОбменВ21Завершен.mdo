@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="677815ab-cdaf-494a-aa29-5b988f7cb367">
+  <producedTypes>
+    <managerType typeId="f8c3d7c1-e5a5-4ebb-8227-892a0571b665" valueTypeId="be718149-644a-4356-abc6-4309bbcfeb44"/>
+    <valueManagerType typeId="199c9433-18d8-4cbb-b759-0215fc6e86b3" valueTypeId="9a0c914d-394f-4ce3-aeb8-8a9f8fb222a8"/>
+    <valueKeyType typeId="eeae7918-08b0-4526-ba1e-c16841fe412f" valueTypeId="6273a072-923f-4f99-9972-0abc71863b73"/>
+  </producedTypes>
+  <name>ВнешнийОбменВ21Завершен</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обмен с внешними ресурсами в ДО 2.1 завершен</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

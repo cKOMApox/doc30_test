@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8faf118d-be7e-48fd-ba52-ec6b0ea7b055">
+  <producedTypes>
+    <managerType typeId="0db5d6e6-739c-4a6d-8e18-864d07ee3b33" valueTypeId="c02ce70f-3e73-4bc2-91a4-fcd1a1fb27da"/>
+    <valueManagerType typeId="0cb4242b-4f45-4cb9-a30d-a7ca2d7669c9" valueTypeId="53c96942-2033-451d-a5a7-cb705f7d92d6"/>
+    <valueKeyType typeId="a53bf1a2-5333-41be-9ea7-31d94cf1a3cc" valueTypeId="529131f7-3bf0-43ff-8300-1cc74290dfab"/>
+  </producedTypes>
+  <name>ИспользоватьМоиДокументы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать &quot;Мои документы&quot;</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

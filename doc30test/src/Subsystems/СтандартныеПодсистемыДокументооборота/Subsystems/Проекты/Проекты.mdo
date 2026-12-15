@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6d0c5a65-3583-4c76-bfa3-09b195b1366e">
+  <name>Проекты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Проекты</value>
+  </synonym>
+  <content>Catalog.Проекты</content>
+  <content>Constant.ВестиУчетПоПроектам</content>
+  <content>FunctionalOption.ВестиУчетПоПроектам</content>
+  <content>Catalog.ПроектныеЗадачи</content>
+  <content>Report.Проекты</content>
+  <content>DataProcessor.ИмпортПроектаИзMicrosoftProject</content>
+  <content>Report.ПроектныеЗадачи</content>
+  <content>Catalog.ВидыПроектов</content>
+  <content>InformationRegister.СрокиПроектныхЗадач</content>
+  <content>InformationRegister.ПорядокПроектныхЗадач</content>
+  <content>Catalog.ПапкиПроектов</content>
+  <content>Catalog.КонтрольныеТочки</content>
+  <content>CommonModule.РаботаСПроектами</content>
+  <content>CommonModule.РаботаСПроектамиКлиент</content>
+  <content>CommonModule.РаботаСПроектамиКлиентСервер</content>
+  <content>Catalog.ПроектыКонтейнеры</content>
+  <content>Role.ДобавлениеИзменениеПроектов</content>
+  <content>Role.КонтрольПроектов</content>
+  <content>Role.ДобавлениеИзменениеИсполнителейРолейПоОбъектамАдресации</content>
+  <content>Role.ДобавлениеИзменениеПапокПроектов</content>
+  <content>Role.ЧтениеПроектов</content>
+  <content>FunctionalOption.ИспользоватьВидыПроектов</content>
+  <content>Constant.ИспользоватьВидыПроектов</content>
+  <content>Enum.СпособВключенияУчастниковПроекта</content>
+  <content>Enum.СостоянияПроектов</content>
+  <content>Enum.СпособыПланированияПроекта</content>
+  <content>Enum.ТипыОграниченийПроектныхЗадач</content>
+  <content>CommonForm.ВыборПроектаЗадачи</content>
+  <content>Enum.ТипыЗависимостейПроектныхЗадач</content>
+  <content>CommonPicture.MSProject</content>
+  <content>CommonPicture.КоллекцияПроект16</content>
+  <content>CommonPicture.СвязатьЗадачи</content>
+  <content>CommonPicture.СтатусыВзаимодействияСотрудниковЗеленый24</content>
+  <content>Enum.СостоянияПроектныхЗадач</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

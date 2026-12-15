@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="040cd6b2-6f56-4cf4-9dcd-e14542cbacee">
+  <name>РабочиеГруппыДействияПередЗаписью</name>
+  <synonym>
+    <key>ru</key>
+    <value>Рабочие группы действия перед записью</value>
+  </synonym>
+  <source>
+    <types>CatalogObject.ДействияСогласования</types>
+    <types>CatalogObject.ДействияУтверждения</types>
+    <types>CatalogObject.ДействияПодписания</types>
+    <types>CatalogObject.ДействияИсполнения</types>
+    <types>CatalogObject.ДействияРегистрации</types>
+    <types>CatalogObject.ДействияОзнакомления</types>
+  </source>
+  <event>BeforeWrite</event>
+  <handler>CommonModule.РаботаСРабочимиГруппами.ДействияПередЗаписью</handler>
+</mdclass:EventSubscription>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f7e7c596-73a9-4ab6-bd95-65e1016a4eac">
+  <name>РегламентноеЗаданиеУдаленияПомеченных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Регламентное задание удаления помеченных объектов</value>
+  </synonym>
+</mdclass:CommonPicture>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonTemplate xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f124c96d-c3c3-46b1-b682-1412caa9fa49">
+  <name>РедакторВстроенногоЯзыкаHTML</name>
+  <synonym>
+    <key>ru</key>
+    <value>Редактор встроенного языка HTML</value>
+  </synonym>
+  <templateType>HTMLDocument</templateType>
+</mdclass:CommonTemplate>

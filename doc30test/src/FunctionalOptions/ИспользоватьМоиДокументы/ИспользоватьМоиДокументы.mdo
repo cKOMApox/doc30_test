@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b0431b20-af46-4190-81be-800124b9f174">
+  <name>ИспользоватьМоиДокументы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать &quot;Мои документы&quot;</value>
+  </synonym>
+  <location>Constant.ИспользоватьМоиДокументы</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Enum.ПричиныДобавленияВМоиДокументы</content>
+  <content>InformationRegister.МоиДокументы</content>
+  <content>InformationRegister.МоиДокументы.Command.МоиДокументы</content>
+  <content>Document.ДанныеМоегоДокумента</content>
+  <content>AccumulationRegister.КоличествоМоихДокументов</content>
+  <content>InformationRegister.РеестрМоихДокументов</content>
+</mdclass:FunctionalOption>

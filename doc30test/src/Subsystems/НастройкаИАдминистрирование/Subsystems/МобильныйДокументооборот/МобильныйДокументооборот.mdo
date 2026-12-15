@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ea4a8edd-1219-495a-a51f-d222ce7c02ea">
+  <name>МобильныйДокументооборот</name>
+  <synonym>
+    <key>ru</key>
+    <value>Мобильный документооборот</value>
+  </synonym>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>InformationRegister.МП_ПротоколРаботыПользователей</content>
+  <content>DataProcessor.НастройкиМобильногоПриложения</content>
+  <content>InformationRegister.РазрешенныеМобильныеПользователи</content>
+  <content>Constant.ИспользоватьPushУведомления</content>
+  <content>FunctionalOption.ИспользоватьPushУведомления</content>
+  <content>Enum.ВариантыPushУведомлений</content>
+  <content>Constant.ИспользоватьAPNS</content>
+  <content>Constant.ИспользоватьFCM</content>
+  <content>Constant.СертификатМобильногоПриложенияДляiOS</content>
+  <content>Constant.ВариантИспользованияPushУведомлений</content>
+  <content>Constant.КлючCервераОтправителяFCM</content>
+  <content>ScheduledJob.МП_ОтправкаPushУведомлений</content>
+  <content>Constant.ДатаПоследнейОтправкиPushУведомлений</content>
+  <content>Constant.ЛогинСервисаПередачиУведомлений1С</content>
+  <content>InformationRegister.СтатистикаОтправкаPushУведомлений</content>
+  <content>ScheduledJob.МП_СозданиеPushУведомленийОНовыхПисьмах</content>
+  <content>CommonPicture.НастройкаМобильныйКлиент</content>
+  <content>DataProcessor.ПерсональныеНастройки</content>
+  <content>Catalog.ПользователиМобильногоПриложения</content>
+  <content>DefinedType.МП_Ссылки</content>
+  <content>HTTPService.MobileApp</content>
+  <content>InformationRegister.СообщенияPushУведомлений</content>
+  <content>CommonForm.МК_ПоискПоШтрихКоду</content>
+  <parentSubsystem>Subsystem.НастройкаИАдминистрирование</parentSubsystem>
+</mdclass:Subsystem>

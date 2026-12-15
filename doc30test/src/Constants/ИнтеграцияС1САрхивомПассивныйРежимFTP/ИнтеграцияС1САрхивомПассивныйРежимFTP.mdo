@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e6d5d7a1-8881-43a6-972f-c4087e79cbfc">
+  <producedTypes>
+    <managerType typeId="b8a2e967-ca7b-4528-82f0-6efd0f66d61f" valueTypeId="2b8a7352-0960-4815-b939-4d7172bbd2d8"/>
+    <valueManagerType typeId="fdfba59e-fd6c-4ea1-b9e6-18a644806762" valueTypeId="e80057f6-72d3-4c74-8b71-a32b270e5a87"/>
+    <valueKeyType typeId="181dd4ed-9e14-4f83-9362-909c875f5f75" valueTypeId="24c0ec12-1fbc-4d65-b54e-4157eddf9f9d"/>
+  </producedTypes>
+  <name>ИнтеграцияС1САрхивомПассивныйРежимFTP</name>
+  <synonym>
+    <key>ru</key>
+    <value>Пассивный режим обмена по FTP с 1С:Архивом</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

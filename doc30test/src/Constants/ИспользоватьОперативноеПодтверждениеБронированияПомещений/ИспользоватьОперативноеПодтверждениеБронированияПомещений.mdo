@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0134b08a-fdd8-4881-b35a-bf102715829d">
+  <producedTypes>
+    <managerType typeId="03de4cbb-bc9b-4e5d-bedf-ad0d48615c95" valueTypeId="19a85cff-8a6e-4c4a-bc55-5975383d2478"/>
+    <valueManagerType typeId="db521cf8-7d52-4d1d-82b0-2b57eb6ea191" valueTypeId="b0848c40-73b6-4a29-b2f4-ab6bc822c71e"/>
+    <valueKeyType typeId="d1f7eb2a-1ca4-4abc-b4e0-db374bf7fe9f" valueTypeId="6e0240bd-0eb8-4015-a526-7477970d8e2d"/>
+  </producedTypes>
+  <name>ИспользоватьОперативноеПодтверждениеБронированияПомещений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать оперативное подтверждение бронирования помещений</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

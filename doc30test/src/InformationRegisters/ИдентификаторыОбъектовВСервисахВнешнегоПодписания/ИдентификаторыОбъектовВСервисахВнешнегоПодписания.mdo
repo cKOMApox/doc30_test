@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="58369a36-1813-482e-a1a7-2278d4a68e3e">
+  <producedTypes>
+    <selectionType typeId="2d041b9f-332f-436d-96e4-9ae48507db5d" valueTypeId="be2f66d6-27a5-4996-9a0b-f8b9899c4b6a"/>
+    <listType typeId="9e412e3e-5a2e-4977-a8df-ce5e1701fe45" valueTypeId="cc4f7ec7-5444-44c9-bef8-3158e578113c"/>
+    <managerType typeId="384be0e2-c20d-4a4f-a7b7-08be1e861418" valueTypeId="9b8d0ae6-7d9d-4c2a-8059-1b573c954991"/>
+    <recordSetType typeId="8bb1ec17-ea0e-4d9a-b090-6919fc02d19f" valueTypeId="c3930a7a-dddf-4e46-9272-99d9245ebe12"/>
+    <recordKeyType typeId="6e1bcfa2-633a-498c-a1d3-072212a44324" valueTypeId="53bba88a-b48e-4212-bf8a-991643b12941"/>
+    <recordType typeId="19769092-67fb-485e-9e5d-500120c37014" valueTypeId="e73aa49b-6b04-4ff7-93e4-2e12dda47289"/>
+    <recordManagerType typeId="0704946b-d489-4037-8a85-35ffd4617e49" valueTypeId="76fab8ab-8c83-44a7-9b29-46d01e6a992e"/>
+  </producedTypes>
+  <name>ИдентификаторыОбъектовВСервисахВнешнегоПодписания</name>
+  <synonym>
+    <key>ru</key>
+    <value>Идентификаторы объектов в сервисах внешнего подписания</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.ИдентификаторыОбъектовВСервисахВнешнегоПодписания.Form.ФормаЗаписи</defaultRecordForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Идентификатор объекта в сервисе внешнего подписания</value>
+  </recordPresentation>
+  <resources uuid="4b5cde2e-cfc8-40d5-8948-b9337c69fe86">
+    <name>Идентификатор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>36</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </resources>
+  <dimensions uuid="ba4fc34c-6a26-4de1-a0b1-7d1fce8974fc">
+    <name>Сервис</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сервис</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СервисыВнешнегоПодписания</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="1f8ea0dd-c4a8-4195-9eb3-837f893ec45a">
+    <name>Объект</name>
+    <synonym>
+      <key>ru</key>
+      <value>Объект</value>
+    </synonym>
+    <type>
+      <types>DefinedType.СопоставляемыеОбъектыВнешнегоПодписания</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="0219b2fd-8af9-466f-a1bf-df85871f2dc9">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

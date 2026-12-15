@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a7096e35-c4d5-44bf-99a6-eda61fc60161">
+  <name>СклонениеПредставленийОбъектовДокументооборотКлиентСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Склонение представлений объектов документооборот клиент сервер</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

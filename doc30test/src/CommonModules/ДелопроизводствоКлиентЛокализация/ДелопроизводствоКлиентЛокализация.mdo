@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="476b514a-984e-4bfe-9882-97394738c192">
+  <name>ДелопроизводствоКлиентЛокализация</name>
+  <synonym>
+    <key>ru</key>
+    <value>Делопроизводство клиент локализация</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

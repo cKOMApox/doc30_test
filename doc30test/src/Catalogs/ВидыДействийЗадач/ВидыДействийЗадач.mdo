@@ -1,0 +1,517 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7dfc6ba1-23fb-472a-a345-858c70850643">
+  <producedTypes>
+    <objectType typeId="a4e93a76-1eea-4972-a3e5-ba941b4233c0" valueTypeId="7082bd98-cd6a-404f-8286-146a5a9c6c33"/>
+    <refType typeId="4628cafa-bbbe-4fbd-896e-ff0a3c32e6ae" valueTypeId="887a8fd2-c81e-461b-801f-fa6981313f62"/>
+    <selectionType typeId="10978d21-fdde-4b00-9063-a580b2065abd" valueTypeId="9dd7e644-7881-4146-918f-cc60462ff34e"/>
+    <listType typeId="d741a642-54f3-4d51-9fe0-aeef6371ff86" valueTypeId="0cc2fc58-b0e2-41f9-aefa-2a1ec97b9e61"/>
+    <managerType typeId="db6f8766-5680-431e-a6e4-7f36e7d35d29" valueTypeId="68289038-d333-47f5-b4db-65910b24f632"/>
+  </producedTypes>
+  <name>ВидыДействийЗадач</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды действий задач</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ВидыДействийЗадач.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>PredefinedDataName</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Predefined</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>IsFolder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Owner</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Parent</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Description</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Code</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="150599cb-92e4-426a-a3a7-6442f6cea836">
+      <name>Зарегистрировать</name>
+      <description>Зарегистрировать</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="70c58cb3-3251-4d84-99a3-beb531353277">
+      <name>Исполнить</name>
+      <description>Исполнить</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d2bceb3e-cfe6-443e-8a4e-4cc49514df51">
+      <name>ОбработатьРезолюцию</name>
+      <description>Обработать резолюцию</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="bd371aa7-45f3-46f8-b53a-8f08833dcad8">
+      <name>ОбработатьРезультат</name>
+      <description>Обработать результат</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b160d1c8-399a-4fff-9d82-cf7f1646f880">
+      <name>Ознакомиться</name>
+      <description>Ознакомиться</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="39a2df85-7d32-47a7-aa62-76ea6e4e9d1f">
+      <name>ОзнакомитьсяСРезультатом</name>
+      <description>Ознакомиться с результатом</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="17ad5be7-7a8b-49b2-9d9c-b691299a643a">
+      <name>ПринятьПриглашение</name>
+      <description>Принять приглашение</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6e0e13e4-9d73-4196-ace6-1b552b4751dd">
+      <name>Проверить</name>
+      <description>Проверить</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e5d2f3d2-c692-4d2e-916d-c8b79f7f5286">
+      <name>Рассмотреть</name>
+      <description>Рассмотреть</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0f61a900-36e3-4791-90ef-8eae8e3a9f12">
+      <name>РассмотретьВопрос</name>
+      <description>Рассмотреть вопрос</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7f100bc1-9768-44a8-acd5-0d8b1ca10bc0">
+      <name>РассмотретьЗапрос</name>
+      <description>Рассмотреть запрос на перенос срока</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a36955f4-7362-45af-87f4-cae6da8bc289">
+      <name>Согласовать</name>
+      <description>Согласовать</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5f461124-095d-40a3-98aa-90e3e8dc4c3c">
+      <name>Утвердить</name>
+      <description>Утвердить</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e39f21c6-649a-44b7-bf3a-e094b9ef855e">
+      <name>Подписать</name>
+      <description>Подписать</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c5d76f8c-1e3d-4ae5-b167-779fff987dd1">
+      <name>ОбеспечитьПодписание</name>
+      <description>Обеспечить подписание</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ВидыДействийЗадач.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.ВидыДействийЗадач.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="267a089b-c473-455b-aa81-acf8d5d5168a">
+    <name>ОбластьПримененияШаблоновТекстов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Область применения шаблонов текстов</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ОбластиПримененияШаблоновТекстов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="47ca7225-e92d-46d1-b2a9-9ce6c53f2e68">
+    <name>РезультатТекстом</name>
+    <synonym>
+      <key>ru</key>
+      <value>Результат текстом</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="1ad30bd1-dfaf-4906-9944-2078a5e00251">
+    <name>РезультатТекстомЯзык1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Результат текстом язык1</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="b41fd640-2201-4ae9-8f31-e5d617cef31b">
+    <name>РезультатТекстомЯзык2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Результат текстом язык2</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a4dd8c1c-463d-44bb-a51e-8a7e4e7b92fa">
+    <name>ТерминБудущегоДействия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Термин будущего действия</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="00d0a278-9996-4110-b28f-4e13581f75fb">
+    <name>ТерминБудущегоДействияЯзык1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Термин будущего действия язык1</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="7bd955d7-1eaf-410a-9b13-025634ff6590">
+    <name>ТерминБудущегоДействияЯзык2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Термин будущего действия язык2</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="7da48fb4-e778-4f75-b9b9-3cf4c904f31c">
+    <name>ТерминДействия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Термин действия</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="8ea54501-2553-4420-bd41-5c5d0c926199">
+    <name>ТерминДействияЯзык1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Термин действия язык1</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="818c6683-8f98-4a34-a51e-93b7c9ff0bcc">
+    <name>ТерминДействияЯзык2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Термин действия язык2</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="59b03f2c-acef-4200-83ec-be3fd980a797">
+    <name>ТерминСоисполнители</name>
+    <synonym>
+      <key>ru</key>
+      <value>Термин соисполнители</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="f91cd702-b156-43e1-9ad3-c5f41f25790c">
+    <name>ТерминСоисполнителиЯзык1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Термин соисполнители язык1</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="15bfb705-cc53-4e23-9920-ff9d3562d16a">
+    <name>ТерминСоисполнителиЯзык2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Термин соисполнители язык2</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="b3461154-e049-4b4b-9827-bd4aa9262c91">
+    <name>ШаблонЗаголовка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаблон заголовка</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>250</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="62d87bd7-5966-48d0-91c3-7770752c8b22">
+    <name>ШаблонЗаголовкаЯзык1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаблон заголовка язык1</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>250</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="9173f101-ef22-4d2e-8ff7-2581e5fcfe6f">
+    <name>ШаблонЗаголовкаЯзык2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаблон заголовка язык2</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>250</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="93a6b3ca-03d2-49ff-b099-ed53fe8ade79">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="d3068b94-33ed-460a-a72f-9d76d0c52e7c">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

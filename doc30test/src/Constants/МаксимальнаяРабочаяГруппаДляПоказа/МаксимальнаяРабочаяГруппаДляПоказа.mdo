@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fc4ddc66-1a94-4985-8209-87cea9793b1e">
+  <producedTypes>
+    <managerType typeId="4f71e62e-aaaa-4d1f-9b52-95ed54fb4a8b" valueTypeId="a0aee5f3-adef-45d2-b49c-59169593120b"/>
+    <valueManagerType typeId="24acacba-7ca5-4bc9-b83c-5b227a3347b5" valueTypeId="258c9733-8e74-476e-b0af-a261e01614f0"/>
+    <valueKeyType typeId="c364cde7-2587-4a3f-9f6e-bd8b5da79dca" valueTypeId="41edf066-8322-490c-9af0-9ca93c3a1804"/>
+  </producedTypes>
+  <name>МаксимальнаяРабочаяГруппаДляПоказа</name>
+  <synonym>
+    <key>ru</key>
+    <value>Максимальный размер группы доступа, не считающейся &quot;большой&quot;</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>5</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <toolTip>
+    <key>ru</key>
+    <value>Участники доступа сверх этого количества не отображаются на закладке &quot;Доступ&quot; карточек объектов, а загружаются по кнопке &quot;Показать список доступа&quot;. Это ускоряет открытие карточек. 
+0 — показать весь список без ограничений.</value>
+  </toolTip>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

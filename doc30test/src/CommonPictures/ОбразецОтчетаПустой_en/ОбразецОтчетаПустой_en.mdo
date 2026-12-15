@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b3e0dd07-8c21-413e-a52c-f280ca52fec6">
+  <name>ОбразецОтчетаПустой_en</name>
+  <synonym>
+    <key>ru</key>
+    <value>Образец отчета пустой en</value>
+  </synonym>
+</mdclass:CommonPicture>

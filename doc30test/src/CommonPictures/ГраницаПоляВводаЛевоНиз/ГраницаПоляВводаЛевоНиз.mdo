@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="568c1ca7-68cf-4260-9d8a-3be99cdad6c2">
+  <name>ГраницаПоляВводаЛевоНиз</name>
+  <synonym>
+    <key>ru</key>
+    <value>Граница поля ввода лево низ</value>
+  </synonym>
+</mdclass:CommonPicture>

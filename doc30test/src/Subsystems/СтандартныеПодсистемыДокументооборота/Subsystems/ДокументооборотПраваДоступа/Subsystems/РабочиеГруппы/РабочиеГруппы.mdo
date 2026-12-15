@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fcfd7138-bd9a-408d-9f77-f3ec761afd54">
+  <name>РабочиеГруппы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Рабочие группы</value>
+  </synonym>
+  <content>CommonModule.УправлениеДоступомВызовСервераДокументооборот</content>
+  <content>CommonModule.РаботаСРабочимиГруппами</content>
+  <content>CommonModule.РаботаСРабочимиГруппамиКлиент</content>
+  <content>CommonModule.ОбновлениеИнформационнойБазыПереопределяемый</content>
+  <content>CommonModule.РаботаСШаблонамиДокументовСервер</content>
+  <content>CommonModule.Делопроизводство</content>
+  <content>CommonModule.БизнесПроцессыИЗадачиСервер</content>
+  <content>Role.РаботаСДокументамиПредприятия</content>
+  <content>Role.РегистрацияДокументовПредприятия</content>
+  <content>Role.БазовыеПраваДокументооборот</content>
+  <content>EventSubscription.РабочиеГруппыБизнесПроцессыПередЗаписью</content>
+  <content>EventSubscription.РабочиеГруппыБизнесПроцессыПриЗаписи</content>
+  <content>Catalog.ВидыДокументов</content>
+  <content>Catalog.ДокументыПредприятия</content>
+  <content>Catalog.ШаблоныДокументов</content>
+  <content>InformationRegister.РабочиеГруппы</content>
+  <content>BusinessProcess.Исполнение</content>
+  <content>BusinessProcess.Ознакомление</content>
+  <content>BusinessProcess.Рассмотрение</content>
+  <content>BusinessProcess.Регистрация</content>
+  <content>BusinessProcess.Согласование</content>
+  <content>BusinessProcess.Утверждение</content>
+  <content>DataProcessor.НастройкаПрограммы</content>
+  <content>BusinessProcess.Подписание</content>
+  <content>ScheduledJob.ОбновлениеАвтозаполняемыхРабочихГрупп</content>
+  <content>EventSubscription.РабочиеГруппыДействияПередЗаписью</content>
+  <content>EventSubscription.РабочиеГруппыДействияПриЗаписи</content>
+  <content>EventSubscription.РабочиеГруппыДокументыПередЗаписью</content>
+  <content>EventSubscription.РабочиеГруппыДокументыПриЗаписи</content>
+  <content>Catalog.РабочиеГруппы</content>
+  <content>ScheduledJob.ОбработкаОчередиРасширенияРабочихГрупп</content>
+  <content>ScheduledJob.ОбработкаОчередиРасширенияРабочихГруппОперативная</content>
+  <content>StyleItem.НедействительныеОбъекты</content>
+  <content>InformationRegister.ОчередьРасширенияРабочихГрупп</content>
+  <content>CommonCommand.РабочаяГруппаПоОбъекту</content>
+  <content>CommonForm.РабочаяГруппаПоОбъекту</content>
+  <content>StyleItem.УдаленныйОбъектЦвет</content>
+  <content>StyleItem.УдаленныйОбъектШрифт</content>
+  <content>StyleItem.ЦветТекстаРоли</content>
+  <content>FilterCriterion.РабочиеГруппыСотрудника</content>
+  <content>Catalog.Организации</content>
+  <content>Constant.МаксимальнаяРабочаяГруппаДляПоказа</content>
+  <content>CommonModule.РаботаСРабочимиГруппамиПовтИсп</content>
+  <content>DefinedType.ОбъектСРабочейГруппой</content>
+  <content>CommonModule.РаботаСРабочимиГруппамиВызовСервера</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота.Subsystem.ДокументооборотПраваДоступа</parentSubsystem>
+</mdclass:Subsystem>

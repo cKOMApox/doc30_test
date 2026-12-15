@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cc1cd27a-4285-456e-ae4c-8250408a7965">
+  <name>РезультатыВыполненияПередЗаписьюБизнесПроцесса</name>
+  <synonym>
+    <key>ru</key>
+    <value>Результаты выполнения перед записью бизнес процесса</value>
+  </synonym>
+  <source>
+    <types>BusinessProcessObject.Подписание</types>
+    <types>BusinessProcessObject.Утверждение</types>
+    <types>BusinessProcessObject.Согласование</types>
+    <types>BusinessProcessObject.КомплексныйПроцесс</types>
+    <types>BusinessProcessObject.Приглашение</types>
+    <types>BusinessProcessObject.Регистрация</types>
+  </source>
+  <event>BeforeWrite</event>
+  <handler>CommonModule.РаботаСБизнесПроцессамиВызовСервера.РезультатыВыполненияПередЗаписьюБизнесПроцесса</handler>
+</mdclass:EventSubscription>

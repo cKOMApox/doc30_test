@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bfb0f9e3-e0c5-432d-8abe-29eba984e714">
+  <producedTypes>
+    <containerType typeId="aefa32a0-97d2-4a2a-9949-0c640b9ac0fd" valueTypeId="00ed0beb-d866-4cbd-9f89-afe1117f4df3"/>
+  </producedTypes>
+  <name>РаспознаваемыеРеквизитыДокумента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Распознаваемые реквизиты документа</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.СтавкиНДС</types>
+    <types>CatalogRef.ФизическиеЛица</types>
+    <types>CatalogRef.Контрагенты</types>
+    <types>CatalogRef.Номенклатура</types>
+    <types>CatalogRef.Валюты</types>
+    <types>CatalogRef.ЗначенияСвойствОбъектовИерархия</types>
+    <types>CatalogRef.БанковскиеСчета</types>
+    <types>Boolean</types>
+    <types>CatalogRef.КлассификаторБанков</types>
+    <types>CatalogRef.ЗначенияСвойствОбъектов</types>
+    <types>CatalogRef.Файлы</types>
+    <types>String</types>
+    <types>CatalogRef.СтатьиДвиженияДенежныхСредств</types>
+    <types>CatalogRef.ТематикиДокументов</types>
+    <types>Date</types>
+    <types>CatalogRef.СтраныМира</types>
+    <types>Number</types>
+    <types>CatalogRef.Пользователи</types>
+    <types>CatalogRef.Организации</types>
+    <types>CatalogRef.КлассификаторЕдиницИзмерения</types>
+    <types>CatalogRef.КонтактныеЛица</types>
+    <numberQualifiers>
+      <precision>17</precision>
+      <scale>2</scale>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+    <stringQualifiers>
+      <length>1024</length>
+    </stringQualifiers>
+    <dateQualifiers/>
+  </type>
+</mdclass:DefinedType>

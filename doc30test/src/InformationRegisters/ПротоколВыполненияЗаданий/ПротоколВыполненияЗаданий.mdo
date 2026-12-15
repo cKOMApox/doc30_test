@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a083b87a-ec64-48a5-9519-4a410f99742d">
+  <producedTypes>
+    <selectionType typeId="9913023c-0708-45ca-97a8-8a292e08582e" valueTypeId="10a63c5d-cb47-4e2d-8927-191ca959ce3d"/>
+    <listType typeId="4330f677-c246-41ff-b2f0-63b418b389ea" valueTypeId="37091a6a-2357-4d33-8c9e-bb86e0e14e28"/>
+    <managerType typeId="739a7e96-60c9-4e65-bda3-40cb606ad657" valueTypeId="e9477eeb-a75d-46e5-929e-f0dbcf880a01"/>
+    <recordSetType typeId="79b5f6b6-f9a8-4159-bc4d-ad6570ea241a" valueTypeId="498a5c66-3ec3-4136-a274-1cc959d60344"/>
+    <recordKeyType typeId="9c83b6e5-b714-43c5-971d-95cd35793148" valueTypeId="b8658752-8acb-4c80-bb4a-c18836ca4efb"/>
+    <recordType typeId="efc9f434-9388-4435-99ae-c2d5933f1627" valueTypeId="9a385fe4-f47a-411c-9d76-c01c99db69f4"/>
+    <recordManagerType typeId="49555053-60b1-4de9-b5d9-e63d970d233c" valueTypeId="46cc74a7-37b2-4efa-8485-8bb20cdf5f0b"/>
+  </producedTypes>
+  <name>ПротоколВыполненияЗаданий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Протокол выполнения заданий</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="97388c75-1711-4731-bcc5-1977a4fec386">
+    <name>Протокол</name>
+    <synonym>
+      <key>ru</key>
+      <value>Протокол</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="9d7a5208-4835-4303-9313-d7956de075e5">
+    <name>Задание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Задание</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ОчередьЗаданийДокументооборота</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

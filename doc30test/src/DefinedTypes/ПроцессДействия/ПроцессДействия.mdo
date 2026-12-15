@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c9863469-9e51-44f3-a94c-59e5927f8353">
+  <producedTypes>
+    <containerType typeId="2167e45b-3948-4456-bba4-43dfe1d20447" valueTypeId="b84020f5-ed13-4596-b065-00ef1bda2389"/>
+  </producedTypes>
+  <name>ПроцессДействия</name>
+  <synonym>
+    <key>ru</key>
+    <value>Процесс действия</value>
+  </synonym>
+  <type>
+    <types>BusinessProcessRef.Исполнение</types>
+    <types>BusinessProcessRef.Утверждение</types>
+    <types>BusinessProcessRef.Подписание</types>
+    <types>BusinessProcessRef.Рассмотрение</types>
+    <types>BusinessProcessRef.Согласование</types>
+    <types>BusinessProcessRef.Ознакомление</types>
+    <types>BusinessProcessRef.Регистрация</types>
+  </type>
+</mdclass:DefinedType>

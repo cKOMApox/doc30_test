@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4d1699db-dfc3-4a52-bad3-ede587152a95">
+  <name>ОчередьОбновленияАдреснойКниги</name>
+  <synonym>
+    <key>ru</key>
+    <value>Очередь обновления адресной книги</value>
+  </synonym>
+</mdclass:CommonPicture>

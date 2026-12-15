@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="62956240-7ecb-40b0-aa3e-33ee4da40e33">
+  <producedTypes>
+    <managerType typeId="4169539e-d3f9-4df6-bc7f-4ad4776fde6b" valueTypeId="7164bd07-6f8d-4865-82df-9fe950c4c3a8"/>
+    <valueManagerType typeId="182a01c2-2a95-46d8-b2ad-d8b19081db27" valueTypeId="b9f8f64f-b1cf-4219-a010-5a4963f1521f"/>
+    <valueKeyType typeId="47d0f6b5-edf3-49ee-a32e-a3904ea0d0b4" valueTypeId="63ab65df-a60b-4039-96c7-ea9230acd932"/>
+  </producedTypes>
+  <name>ИспользоватьСохранениеНастроекКакРекомендованных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать сохранение настроек как рекомендованных</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8a4101b8-a3fe-4939-875e-cb0c0e8fe160">
+  <producedTypes>
+    <managerType typeId="13369a89-b798-4f35-b92d-df0c9073b582" valueTypeId="a570d62a-b9da-4018-85ee-9d8c7820f04a"/>
+    <valueManagerType typeId="e59cc51e-27ae-44af-a2dd-36392efb381f" valueTypeId="0effd574-ea21-40a2-9cdd-d39d42c14b41"/>
+    <valueKeyType typeId="ec8c9bce-087b-4084-a6a7-f065a3d69862" valueTypeId="f5a125e6-daca-4a23-8167-9631bfefa37f"/>
+  </producedTypes>
+  <name>ИспользоватьСервисРаспознаванияДокументовДляЗаполненияКарточек</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать сервис распознавания документов для заполнения карточек</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

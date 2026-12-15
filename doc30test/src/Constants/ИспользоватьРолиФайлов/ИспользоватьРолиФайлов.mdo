@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="21820622-438c-4cf0-aea3-8373cb4e1881">
+  <producedTypes>
+    <managerType typeId="442a433d-5974-431c-b792-d127ed5113bb" valueTypeId="c0bb97c2-4bc7-48ca-87a3-c492329e3af5"/>
+    <valueManagerType typeId="3086fb8a-37a0-4f1b-b5df-2164679f0986" valueTypeId="dd18fc76-56ab-446d-a009-aedf5a4c7c1a"/>
+    <valueKeyType typeId="a13079ab-d699-41b9-83ce-2763bf3d61f0" valueTypeId="b052a079-8a32-4533-9b7d-34d1c2083fd8"/>
+  </producedTypes>
+  <name>ИспользоватьРолиФайлов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать роли файлов</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

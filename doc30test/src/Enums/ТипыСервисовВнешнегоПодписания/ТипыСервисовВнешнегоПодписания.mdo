@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c0f6ecdc-7b7e-4bec-9eb2-6f593c712365">
+  <producedTypes>
+    <refType typeId="99b02289-8406-49ec-abf6-35eb592adbe3" valueTypeId="0cc9b1ef-0faf-4afc-8ff5-8d1f3c95a23f"/>
+    <listType typeId="930010ff-30c3-4f51-9653-0be550300e8a" valueTypeId="dd327bde-3cf6-459d-8dfb-4fca4812506f"/>
+    <managerType typeId="2221dd54-ca9a-42aa-86ce-d68ffc4467a0" valueTypeId="672f46cb-0c23-4fac-a6d5-de35ddba3951"/>
+  </producedTypes>
+  <name>ТипыСервисовВнешнегоПодписания</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы сервисов внешнего подписания</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="9ebfe5ff-3047-4cee-b22a-4a1013922853">
+    <name>КабинетСотрудника</name>
+    <synonym>
+      <key>ru</key>
+      <value>Кабинет сотрудника</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

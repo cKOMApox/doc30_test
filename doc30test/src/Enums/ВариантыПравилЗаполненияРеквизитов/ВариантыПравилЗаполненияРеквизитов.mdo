@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="21516ed0-85fc-47ba-9b0b-880685607eef">
+  <producedTypes>
+    <refType typeId="828f7b97-c747-448f-b9fd-14db2987bfaa" valueTypeId="00f39f4e-b3ec-408b-b71d-a80513021112"/>
+    <listType typeId="84c1f831-add2-4db6-989e-54c9a9dee1a1" valueTypeId="386c47d1-6de8-4e9d-8b30-8a74e5593037"/>
+    <managerType typeId="5c8acdd2-5775-4dea-b317-13d920521f9c" valueTypeId="c599d48c-e453-42e4-acb9-b0648d0d2340"/>
+  </producedTypes>
+  <name>ВариантыПравилЗаполненияРеквизитов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Варианты правил заполнения реквизитов</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="5d729fbf-6967-41cc-835d-0b82111efc26">
+    <name>ВыражениеНаВстроенномЯзыке</name>
+    <synonym>
+      <key>ru</key>
+      <value>Из выражения на встроенном языке</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="220a19a4-b9e8-48ac-a5af-03d87bb3bb8d">
+    <name>ИзШаблона</name>
+    <synonym>
+      <key>ru</key>
+      <value>Из шаблона</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="17e172f7-90f2-4d38-b9a1-d8f08f6f39af">
+    <name>РеквизитОбъекта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Из реквизита объекта</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="2abb669d-9ffa-4a5a-aed3-1e0f392deb9e">
+    <name>РеквизитТаблицы</name>
+    <synonym>
+      <key>ru</key>
+      <value>По правилам для отдельных реквизитов таблицы</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b762f237-e729-4300-8d0d-b6a768e3eded">
+    <name>СтрокиТаблицы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отдельные реквизиты нескольких строк</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="295b62f9-78aa-4e68-9811-521dceb3b487">
+    <name>УказанноеЗначение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Из указанного значения</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

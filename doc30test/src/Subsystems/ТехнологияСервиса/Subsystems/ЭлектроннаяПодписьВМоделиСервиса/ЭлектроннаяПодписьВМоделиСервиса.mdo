@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="25d2a3af-a281-4ca9-98b6-b636db7870ed">
+  <name>ЭлектроннаяПодписьВМоделиСервиса</name>
+  <synonym>
+    <key>ru</key>
+    <value>Электронная подпись в модели сервиса</value>
+  </synonym>
+  <content>InformationRegister.ХранилищеСертификатов</content>
+  <content>CommonForm.ВводВременногоПароля</content>
+  <content>Constant.АдресКриптосервиса</content>
+  <content>CommonModule.СервисКриптографии</content>
+  <content>Enum.ТипХранилищаСертификатов</content>
+  <content>CommonForm.ВводВременногоПароляМобильноеПриложение</content>
+  <content>CommonModule.ЭлектроннаяПодписьВМоделиСервисаСлужебный</content>
+  <content>Constant.АдресСервисаПодключенияЭлектроннойПодписиВМоделиСервиса</content>
+  <content>Constant.ИспользоватьЭлектроннуюПодписьВМоделиСервиса</content>
+  <content>FunctionalOption.ИспользоватьЭлектроннуюПодписьВМоделиСервиса</content>
+  <content>CommonPicture.ЗагрузитьФайлСертификата</content>
+  <content>CommonModule.ХранилищеСертификатовСлужебныйВызовСервера</content>
+  <content>CommonModule.СервисКриптографииСлужебный</content>
+  <content>CommonPicture.ВыгрузитьФайлСертификата</content>
+  <content>SessionParameter.МаркерыБезопасности</content>
+  <content>CommonForm.ИзменениеНомераТелефона</content>
+  <content>CommonModule.ЭлектроннаяПодписьВМоделиСервисаКлиентСервер</content>
+  <content>CommonModule.ЭлектроннаяПодписьВМоделиСервиса</content>
+  <content>CommonModule.ХранилищеСертификатовСлужебныйКлиент</content>
+  <content>CommonModule.ХранилищеСертификатовКлиент</content>
+  <content>CommonModule.ХранилищеСертификатов</content>
+  <content>CommonModule.МенеджерСервисаКриптографииКлиент</content>
+  <content>CommonModule.СервисКриптографииСлужебныйКлиент</content>
+  <content>CommonModule.СервисКриптографииСлужебныйВызовСервера</content>
+  <content>CommonModule.СервисКриптографииКлиент</content>
+  <content>Role.ИспользованиеЭлектроннойПодписиВМоделиСервиса</content>
+  <content>CommonForm.НастройкиПолученияВременныхПаролей</content>
+  <content>CommonModule.ЭлектроннаяПодписьВМоделиСервисаКлиент</content>
+  <content>CommonModule.МенеджерСервисаКриптографии</content>
+  <content>CommonModule.ЭлектроннаяПодписьВМоделиСервисаПереопределяемый</content>
+  <content>CommonForm.ОтключениеПодтвержденияКриптоопераций</content>
+  <content>CommonForm.НастройкаПодтвержденияКриптоопераций</content>
+  <content>Enum.СпособыПодтвержденияКриптоопераций</content>
+  <content>CommonModule.МенеджерСервисаКриптографииСлужебныйКлиент</content>
+  <content>CommonModule.МенеджерСервисаКриптографииСлужебныйВызовСервера</content>
+  <content>CommonForm.ПодтверждениеСменыТелефона</content>
+  <content>CommonPicture.ВыгрузитьФайл</content>
+  <parentSubsystem>Subsystem.ТехнологияСервиса</parentSubsystem>
+</mdclass:Subsystem>

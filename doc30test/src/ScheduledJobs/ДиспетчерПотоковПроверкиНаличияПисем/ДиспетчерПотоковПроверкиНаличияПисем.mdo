@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="841a7976-8d53-48d2-8fac-0d560994f163">
+  <name>ДиспетчерПотоковПроверкиНаличияПисем</name>
+  <synonym>
+    <key>ru</key>
+    <value>Диспетчер потоков проверки наличия писем</value>
+  </synonym>
+  <methodName>CommonModule.ВстроеннаяПочтаСервер.ДиспетчерПотоковПроверкиНаличияПисем</methodName>
+  <use>true</use>
+  <predefined>true</predefined>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

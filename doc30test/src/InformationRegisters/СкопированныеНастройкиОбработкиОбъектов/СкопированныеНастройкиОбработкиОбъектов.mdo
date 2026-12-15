@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bfd61294-a37c-4970-a1d8-fcf2b884b2a2">
+  <producedTypes>
+    <selectionType typeId="d0b786dd-0c32-4a52-aa34-3f9a9b1bc264" valueTypeId="5e10162a-8953-46f6-ae60-825015bd2f97"/>
+    <listType typeId="a6ecfcf7-6c65-45c1-bc75-e4e30c6e3690" valueTypeId="36e7c70a-0b66-4973-befa-22d5c95c39d4"/>
+    <managerType typeId="2b00242e-b146-47f2-8321-fe5b9af85f07" valueTypeId="787d8d46-caf1-421d-8a6b-aa0d6aa85b69"/>
+    <recordSetType typeId="25d77b72-5616-499b-88b6-089aaee8b5fd" valueTypeId="feadf088-d11a-4e83-acd4-e609c649e9a9"/>
+    <recordKeyType typeId="7f179831-dddb-44b1-b7f6-1147cdfcc952" valueTypeId="f06f3fbc-90db-4bf7-ba10-c5f2f8460f2c"/>
+    <recordType typeId="a123e1ad-8ffd-418a-919b-9d2bdf9894ce" valueTypeId="17b75043-8bef-4bbc-a824-8d6b0b26b41f"/>
+    <recordManagerType typeId="2d2c1210-a2c2-4148-af0e-fbf8f6a1cd1a" valueTypeId="21f8a405-492f-4597-b53f-38ed6f32b83e"/>
+  </producedTypes>
+  <name>СкопированныеНастройкиОбработкиОбъектов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Скопированные настройки обработки объектов</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <dimensions uuid="f0c8f2d7-cfdc-4bde-b0cd-a044747c9b56">
+    <name>Источник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Источник</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ОбъектыДляКопированияНастроекОбработкиОбъектов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="cf213156-4dd1-48a3-8b4f-cd4bdaf58d14">
+    <name>Копия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Копия</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ОбъектыДляКопированияНастроекОбработкиОбъектов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="5b0664e7-81b7-4e0b-86f6-b5761ff53939">
+    <name>ВидОбъектаПриемник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид объекта приемник</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ВидОбъектаСОбработкой</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cf25b976-7235-4f78-b556-ce43e935aaf4">
+  <producedTypes>
+    <containerType typeId="a38571d2-7222-41f8-9483-f01cec77d423" valueTypeId="2135a5bc-ae75-4a70-89cd-7dac86b567b6"/>
+  </producedTypes>
+  <name>ФункцииУчастниковДействий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Функции участников действий</value>
+  </synonym>
+  <type>
+    <types>EnumRef.ФункцииУчастниковРегистрации</types>
+    <types>EnumRef.ФункцииУчастниковИсполнения</types>
+    <types>EnumRef.ФункцииУчастниковСогласования</types>
+    <types>EnumRef.ФункцииУчастниковУтверждения</types>
+    <types>EnumRef.ФункцииУчастниковПодписания</types>
+    <types>EnumRef.ФункцииУчастниковОзнакомления</types>
+  </type>
+</mdclass:DefinedType>

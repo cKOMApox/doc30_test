@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="44986430-c8f0-46d7-bbf5-54aa47027c73">
+  <name>РаспознаваниеДокументовSDKПереопределяемый</name>
+  <synonym>
+    <key>ru</key>
+    <value>Распознавание документов SDKПереопределяемый</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

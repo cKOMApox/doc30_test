@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:SessionParameter xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8b7a8bd9-c8ff-4c73-b908-483833b59e89">
+  <name>ЗагрузкаОбработанныхДанныхИзДругойСистемы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Загрузка обработанных данных из другой системы</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+</mdclass:SessionParameter>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="66015fae-7cf6-49aa-9c51-3c6978f04511">
+  <name>Вопросы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вопросы</value>
+  </synonym>
+  <content>CommonModule.РаботаСВопросами</content>
+  <content>CommonModule.РаботаСВопросамиКлиент</content>
+  <content>BusinessProcess.РешениеВопросовВыполненияЗадач</content>
+  <content>FunctionalOption.ИспользоватьВопросыВыполненияЗадач</content>
+  <content>Constant.ИспользоватьВопросыВыполненияЗадач</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

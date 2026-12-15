@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ccdafa27-ca10-4c57-a4a1-dae6a7ef48bf">
+  <name>ТаймлистВызовСервераЛокализация</name>
+  <synonym>
+    <key>ru</key>
+    <value>Таймлист вызов сервера локализация</value>
+  </synonym>
+  <server>true</server>
+  <serverCall>true</serverCall>
+</mdclass:CommonModule>

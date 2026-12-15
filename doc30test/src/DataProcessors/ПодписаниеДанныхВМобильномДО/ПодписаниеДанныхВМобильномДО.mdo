@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1ac06244-9830-4c45-9afc-0f912f139697">
+  <producedTypes>
+    <objectType typeId="77e5b32d-fad6-45a6-a829-bc2597a37697" valueTypeId="6a5a0228-3e6c-4eec-82eb-a9497f33edc0"/>
+    <managerType typeId="b177948e-e9dd-4102-82ca-b9d2d650edf8" valueTypeId="ff86ca43-8dab-4a9b-be74-f1b79306070c"/>
+  </producedTypes>
+  <name>ПодписаниеДанныхВМобильномДО</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подписание данных в мобильном ДО</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <forms uuid="4cbe6079-2fd7-4521-8e4a-814bc613aed2">
+    <name>Настройки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="5d1879ef-c09b-4ab0-af2c-fb53aa5abe9a">
+    <name>ПередачаПараметров</name>
+    <synonym>
+      <key>ru</key>
+      <value>Передача параметров</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="6d24fa69-019e-4e77-a6b7-c11423b34d2b">
+    <name>ПодписаниеДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Подписание данных</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

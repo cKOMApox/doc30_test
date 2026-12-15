@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1ca4c896-571b-448a-9ae8-78b06d42f05b">
+  <name>ЦветоваяСхемаСераяВыбрана</name>
+  <synonym>
+    <key>ru</key>
+    <value>Цветовая схема серая выбрана</value>
+  </synonym>
+</mdclass:CommonPicture>

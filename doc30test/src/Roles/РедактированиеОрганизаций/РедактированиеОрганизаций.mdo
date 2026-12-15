@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="565d3238-3462-4dd5-b967-a9a667ef5b8f">
+  <name>РедактированиеОрганизаций</name>
+  <synonym>
+    <key>ru</key>
+    <value>Редактирование организаций</value>
+  </synonym>
+</mdclass:Role>

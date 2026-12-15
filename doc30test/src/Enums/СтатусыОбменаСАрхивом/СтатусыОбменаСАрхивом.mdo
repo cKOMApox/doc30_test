@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d21571e2-4325-40f0-b0e4-d84528922850">
+  <producedTypes>
+    <refType typeId="b85e826f-1672-4f59-9929-316a62edfdfc" valueTypeId="b295dc7c-99a1-485f-82a7-bd4b33da267d"/>
+    <listType typeId="03ad9e7c-b9a8-4d8d-95e0-47d618a5584d" valueTypeId="1a92bcd1-63a5-407a-b8b3-2946f612aef7"/>
+    <managerType typeId="2968e781-4a0d-45c0-a36b-8718ff8c33a8" valueTypeId="1d42d37a-d2b9-4951-8765-f5764173c092"/>
+  </producedTypes>
+  <name>СтатусыОбменаСАрхивом</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы обмена с архивом</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="0baad3f9-ffc6-4258-a83f-5a57a8d3536d">
+    <name>ВыгрузкаВыполнена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выгрузка выполнена</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e8cb86d3-ed2c-418b-9605-f052568419eb">
+    <name>ГотовКВыгрузке</name>
+    <synonym>
+      <key>ru</key>
+      <value>Готов к выгрузке</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="2b129069-590a-4c86-bd4f-ea477069bf79">
+    <name>ЗагрузкаВАрхивВыполнена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загрузка выполнена</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="2c03bbae-2ebd-4e9c-82b9-49e608ef0926">
+    <name>НеГотовКВыгрузке</name>
+    <synonym>
+      <key>ru</key>
+      <value>Не готов к выгрузке</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="8da8d2d9-f2a0-43b5-97be-db4c3ae4cc6f">
+    <name>ОбнаруженыОшибкиПриЗагрузкеВАрхив</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обнаружены ошибки при загрузке</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="57783cd3-f31b-47b5-8469-adc73005f4ff">
+    <name>ОбнаруженыОшибкиПриПроверкеВАрхиве</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обнаружены ошибки при проверке</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="36adc06c-0770-4b99-a126-9e998befa718">
+    <name>ОбнаруженыОшибкиПриВыгрузке</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обнаружены ошибки при выгрузке</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="9be61661-076f-4b8b-8856-4ea78f69b4bd">
+    <name>ПринятВАрхив</name>
+    <synonym>
+      <key>ru</key>
+      <value>Принят в архив</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

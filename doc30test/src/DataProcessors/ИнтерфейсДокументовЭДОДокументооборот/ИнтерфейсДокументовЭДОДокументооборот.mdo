@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cb783ff2-ff7d-41da-a5ab-52a04c906539">
+  <producedTypes>
+    <objectType typeId="9e6e117a-2d08-4464-b1cf-f9cf31343f96" valueTypeId="e9767026-c129-4173-a501-65d134e7f69f"/>
+    <managerType typeId="cf241578-3a35-47b4-b951-e6eacb9d9635" valueTypeId="4b37745b-11e5-4544-a126-52f3a1bb7d31"/>
+  </producedTypes>
+  <name>ИнтерфейсДокументовЭДОДокументооборот</name>
+  <synonym>
+    <key>ru</key>
+    <value>Интерфейс документов ЭДО (Документооборот)</value>
+  </synonym>
+  <forms uuid="7e502c07-058c-460f-b6e7-f113b828b66f">
+    <name>ПросмотрФайлаФормализованногоЭДО</name>
+    <synonym>
+      <key>ru</key>
+      <value>Просмотр файла формализованного ЭДО</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

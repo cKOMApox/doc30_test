@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonTemplate xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="109a91d3-ac23-4f51-b2f6-929d8378887b">
+  <name>ТаймлистАвтопротокол</name>
+  <synonym>
+    <key>ru</key>
+    <value>Таймлист автопротокол</value>
+  </synonym>
+  <templateType>BinaryData</templateType>
+</mdclass:CommonTemplate>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4d24f982-c588-44d9-b1ec-f93d79004d85">
+  <name>ПравилаКоммуникаций</name>
+  <synonym>
+    <key>ru</key>
+    <value>Правила коммуникаций</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>CommonModule.ПравилаКоммуникацийКлиент</content>
+  <content>CommonModule.ПравилаКоммуникацийКлиентСервер</content>
+  <content>FunctionalOption.ИспользоватьПравилаКоммуникаций</content>
+  <content>Constant.ИспользоватьПравилаКоммуникаций</content>
+  <content>Catalog.ПравилаКоммуникаций</content>
+  <content>Enum.ПравилаКоммуникацийПредметы</content>
+  <content>Enum.ПравилаКоммуникацийФункцииУчастников</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

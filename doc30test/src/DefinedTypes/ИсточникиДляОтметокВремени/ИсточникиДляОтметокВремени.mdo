@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1dc3ba40-fbcc-45e2-b2e6-ac81504d1f83">
+  <producedTypes>
+    <containerType typeId="c223934a-3214-4eaf-98f8-a89656e390d7" valueTypeId="8597be68-402d-4c38-9202-b62693f11358"/>
+  </producedTypes>
+  <name>ИсточникиДляОтметокВремени</name>
+  <synonym>
+    <key>ru</key>
+    <value>Источники для отметок времени</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.ИдентификаторыОбъектовМетаданных</types>
+  </type>
+</mdclass:DefinedType>

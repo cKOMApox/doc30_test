@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e84a64f0-2567-4516-a162-a8f114345683">
+  <producedTypes>
+    <objectType typeId="e8216d3a-cbee-4cd3-8c58-a75b2c3e5ec1" valueTypeId="6e0156cd-8cbf-44d9-84f7-0cb1c07f86c5"/>
+    <refType typeId="92a9e139-f3e4-4620-9ee0-32b99bace8d3" valueTypeId="f1b0bdba-9856-4563-a596-9c6d74688e28"/>
+    <selectionType typeId="470be726-7d89-42dc-b9e7-10f608c9c00f" valueTypeId="5e001e8f-87cc-403b-ba23-4278a7ba6bc1"/>
+    <listType typeId="19500d49-b030-4f2a-95e2-ba2ca1a8f066" valueTypeId="ddce1872-e60f-42b0-b6c6-0d33e18a8312"/>
+    <managerType typeId="0d52b931-ec7f-487e-a73e-9006202a9580" valueTypeId="19e09397-d3ce-4b1a-b4a3-a9ba2eaf788d"/>
+  </producedTypes>
+  <name>СхемыПроцессов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Схемы процессов</value>
+  </synonym>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>PredefinedDataName</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Predefined</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>IsFolder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Owner</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Parent</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Description</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Code</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Схема процесса</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultListForm>Catalog.СхемыПроцессов.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="04460feb-8f5c-4e59-8743-c0bf61316f2b">
+    <name>Настройки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a1480c87-7f51-4ed7-8603-50ce627ae898">
+    <name>Схема</name>
+    <synonym>
+      <key>ru</key>
+      <value>Схема</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="21f2e233-e6ad-4640-b6e0-a47dd6c18dda">
+    <name>КарточкаСхемы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Карточка схемы</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="a3ffd559-2ff6-4859-950e-717652bf76cb">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="6f1d7b1d-0515-407e-a756-2cc0b673a455">
+    <name>ШаблонЭлементаВложенныйПроцесс</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаблон элемента &quot;вложенный процесс&quot;</value>
+    </synonym>
+    <templateType>GraphicalSchema</templateType>
+  </templates>
+  <templates uuid="8bb603f9-fe81-48b9-b666-000f79cab412">
+    <name>ШаблонЭлементаДействие</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаблон элемента действие</value>
+    </synonym>
+    <templateType>GraphicalSchema</templateType>
+  </templates>
+  <templates uuid="c90023fe-4be3-4518-aae5-fea135a1b4c7">
+    <name>ШаблонЭлементаДекоративнаяЛиния</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаблон элемента декоративная линия</value>
+    </synonym>
+    <templateType>GraphicalSchema</templateType>
+  </templates>
+  <templates uuid="97f80270-49f4-4ca9-abf1-a7ba18bf1200">
+    <name>ШаблонЭлементаДекорация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаблон элемента декорация</value>
+    </synonym>
+    <templateType>GraphicalSchema</templateType>
+  </templates>
+  <templates uuid="58b7b224-ac7a-45fb-bb13-261d1b7d8c57">
+    <name>ШаблонЭлементаЗавершение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаблон элемента завершение</value>
+    </synonym>
+    <templateType>GraphicalSchema</templateType>
+  </templates>
+  <templates uuid="6ac82ab8-ab8d-4e7f-bacd-417f7f40f56d">
+    <name>ШаблонЭлементаРазделение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаблон элемента разделение</value>
+    </synonym>
+    <templateType>GraphicalSchema</templateType>
+  </templates>
+  <templates uuid="168facd2-2f78-4b40-98e7-f19241049670">
+    <name>ШаблонЭлементаСкрипт</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаблон элемента скрипт</value>
+    </synonym>
+    <templateType>GraphicalSchema</templateType>
+  </templates>
+  <templates uuid="d7137f98-edb6-4ccd-8c0f-cb6c4f5f06a6">
+    <name>ШаблонЭлементаСлияние</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаблон элемента слияние</value>
+    </synonym>
+    <templateType>GraphicalSchema</templateType>
+  </templates>
+  <templates uuid="4b656bff-0763-44ff-b0e7-9d12c5389598">
+    <name>ШаблонЭлементаСтарт</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаблон элемента старт</value>
+    </synonym>
+    <templateType>GraphicalSchema</templateType>
+  </templates>
+  <templates uuid="03404d31-75d7-41f0-b6ae-64a87572e6f0">
+    <name>ШаблонЭлементаУсловие</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаблон элемента условие</value>
+    </synonym>
+    <templateType>GraphicalSchema</templateType>
+  </templates>
+</mdclass:Catalog>

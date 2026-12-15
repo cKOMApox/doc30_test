@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c5bb4f0f-cc71-4711-ba68-f30d90eb0ea5">
+  <producedTypes>
+    <containerType typeId="49a910c9-2b73-407e-9fef-aca05e03aeb2" valueTypeId="edc2b979-d2d6-4be9-8ce6-5a0565f72206"/>
+  </producedTypes>
+  <name>СопоставляемыеОбъектыВнешнегоПодписания</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сопоставляемые объекты внешнего подписания</value>
+  </synonym>
+  <comment>Те типы ссылки, для которых необходимо хранить и использовать отличный от стандартного уникальный идентификатор</comment>
+  <type>
+    <types>CatalogRef.ФизическиеЛица</types>
+    <types>CatalogRef.Организации</types>
+  </type>
+</mdclass:DefinedType>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0499c453-580b-400f-b511-4e98544b1214">
+  <name>ИнформационнаяПоддержкаВидеоматериалыВКВидео</name>
+  <synonym>
+    <key>ru</key>
+    <value>VK Видео</value>
+  </synonym>
+  <group>CommandGroup.ИнформационнаяПоддержка</group>
+  <representation>Auto</representation>
+  <toolTip>
+    <key>ru</key>
+    <value>Канал 1С:Документооборота на VK Видео</value>
+  </toolTip>
+</mdclass:CommonCommand>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0248a6c4-7ce5-4898-bb1d-9ad9509e6795">
+  <name>ИспользоватьДополнительныйЯзык1</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать дополнительный язык1</value>
+  </synonym>
+  <location>Constant.ИспользоватьДополнительныйЯзык1</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>CommonAttribute.НаименованиеЯзык1</content>
+  <content>Catalog.БлокиНавигации.Attribute.ПодсказкаЯзык1</content>
+  <content>InformationRegister.УчастникиОзнакомлений.Attribute.ПредставлениеСотрудникаДляПЭПЯзык1</content>
+  <content>CommonAttribute.КомментарийЯзык1</content>
+  <content>Catalog.ВидыДействийЗадач.Attribute.ТерминДействияЯзык1</content>
+  <content>Catalog.ВариантыОтчетов.Attribute.ОписаниеЯзык1</content>
+  <content>Catalog.ПредопределенныеВариантыОтчетов.Attribute.ОписаниеЯзык1</content>
+  <content>Catalog.ПредопределенныеВариантыОтчетовРасширений.Attribute.ОписаниеЯзык1</content>
+  <content>ChartOfCharacteristicTypes.ДополнительныеРеквизитыИСведения.Attribute.ЗаголовокФормыВыбораЗначенияЯзык1</content>
+  <content>ChartOfCharacteristicTypes.ДополнительныеРеквизитыИСведения.Attribute.ЗаголовокФормыЗначенияЯзык1</content>
+  <content>ChartOfCharacteristicTypes.ДополнительныеРеквизитыИСведения.Attribute.ЗаголовокЯзык1</content>
+  <content>ChartOfCharacteristicTypes.ДополнительныеРеквизитыИСведения.Attribute.ПодсказкаЯзык1</content>
+  <content>InformationRegister.УчастникиОзнакомлений.Attribute.ПредставлениеФактическогоИсполнителяЯзык1</content>
+  <content>Catalog.НастройкиВариантовОтчетовДокументооборот.Attribute.ХранилищеСнимокОтчетаЯзык1</content>
+  <content>Catalog.ВидыДействийЗадач.Attribute.РезультатТекстомЯзык1</content>
+  <content>Catalog.ВидыЗадач.Attribute.ТерминНаправилНаИсполнениеЖенскийЯзык1</content>
+  <content>Catalog.ВидыДействийЗадач.Attribute.ТерминБудущегоДействияЯзык1</content>
+  <content>Catalog.ВидыУчастниковЗадач.Attribute.МножественноеЧислоЯзык1</content>
+  <content>Catalog.ВидыДействийЗадач.Attribute.ТерминСоисполнителиЯзык1</content>
+  <content>Catalog.ВидыДействийЗадач.Attribute.ШаблонЗаголовкаЯзык1</content>
+  <content>Catalog.Виджеты.Attribute.ПредставлениеПустогоЯзык1</content>
+  <content>Catalog.Виджеты.Attribute.ЗаголовокЯзык1</content>
+  <content>InformationRegister.СведенияОбУчастникахДействий.Attribute.ПредставлениеСотрудникаДляПЭПЯзык1</content>
+  <content>Catalog.ПоказателиВиджетов.Attribute.ЗаголовокЯзык1</content>
+  <content>Catalog.ВидыЗадач.Attribute.ЗаголовокФормыВыбораИсполнителейЯзык1</content>
+  <content>Catalog.ПоказателиВиджетов.Attribute.ПодсказкаЯзык1</content>
+  <content>Catalog.БлокиНавигации.Attribute.ЗаголовокЯзык1</content>
+  <content>Catalog.СостоянияУчастниковЗадач.Attribute.ТерминПереходаВСостояниеЖенскийЯзык1</content>
+  <content>Catalog.ВидыЗадач.Attribute.ЗаголовокСпискаВыбранныхУчастниковЯзык1</content>
+  <content>Catalog.СобытияОбновленияЗадач.Attribute.ОписаниеЯзык1</content>
+  <content>Catalog.ВидыЗадач.Attribute.ЗаголовокКомандыПодобратьИсполнителейЯзык1</content>
+  <content>Catalog.ВидыЗадач.Attribute.ТерминНаправитьНаИсполнениеЯзык1</content>
+  <content>InformationRegister.СведенияОбУчастникахДействий.Attribute.ПредставлениеФактическогоИсполнителяЯзык1</content>
+  <content>Catalog.СостоянияУчастниковЗадач.Attribute.ТерминПереходаВСостояниеМужскойЯзык1</content>
+  <content>Catalog.ВидыЗадач.Attribute.ТерминНаправилНаИсполнениеМужскойЯзык1</content>
+  <content>Catalog.РезультатыДействийЗадач.Attribute.ЗаголовокКомандыЯзык1</content>
+  <content>Catalog.ВидыЗадач.Attribute.ТерминНаправленаНаИсполнениеЯзык1</content>
+  <content>Catalog.ВидыЗадач.Attribute.ТерминНеНаправленаНаИсполнениеЯзык1</content>
+  <content>InformationRegister.ФИОФизическихЛиц.Resource.ФИОЯзык1</content>
+  <content>CommonAttribute.НаименованиеПолноеЯзык1</content>
+</mdclass:FunctionalOption>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:StyleItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="18a25e85-c8d6-43e6-9289-61ba349fa641">
+  <name>МК_ШрифтДополнительнойТаблицы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Моб. клиент шрифт дополнительной таблицы</value>
+  </synonym>
+  <type>Font</type>
+  <value xsi:type="core:FontValue">
+    <value xsi:type="core:FontRef">
+      <font>Style.SmallTextFont</font>
+      <height>9.0</height>
+    </value>
+  </value>
+</mdclass:StyleItem>

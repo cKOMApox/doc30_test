@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1f1bd21a-0896-477c-8f2f-90389404f5f6">
+  <name>ТаймлистВызовСервераПовтИсп</name>
+  <synonym>
+    <key>ru</key>
+    <value>Таймлист вызов сервера повт исп</value>
+  </synonym>
+  <server>true</server>
+  <serverCall>true</serverCall>
+  <returnValuesReuse>DuringSession</returnValuesReuse>
+</mdclass:CommonModule>

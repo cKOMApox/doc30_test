@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5f1e6a4d-5f9b-47f1-8744-cb32818a381d">
+  <name>ДокументПрочтен</name>
+  <synonym>
+    <key>ru</key>
+    <value>Документ прочтен</value>
+  </synonym>
+</mdclass:CommonPicture>

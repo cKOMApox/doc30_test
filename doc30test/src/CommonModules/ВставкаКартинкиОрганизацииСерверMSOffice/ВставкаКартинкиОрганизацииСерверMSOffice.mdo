@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a88d7180-dd97-41e8-a5e1-77be7067b43b">
+  <name>ВставкаКартинкиОрганизацииСерверMSOffice</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вставка картинки организации сервер MSOffice</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

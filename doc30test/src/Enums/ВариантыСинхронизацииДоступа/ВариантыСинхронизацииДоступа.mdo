@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c04ecf67-193c-49b0-a5cb-9753d71b6d7d">
+  <producedTypes>
+    <refType typeId="fe0e3740-f6a2-4957-a41f-3dfc7d7105a8" valueTypeId="3efceaa9-622b-4fc0-a9ed-76fb9e04ab8b"/>
+    <listType typeId="56be6e45-2ecf-4411-8388-8398286e2f5c" valueTypeId="ca09e6d3-f329-4616-84dd-505462564913"/>
+    <managerType typeId="4a760758-1624-4b91-8b42-3861cb295537" valueTypeId="dc5ab357-ac1e-4bfc-94ae-62b58e59c503"/>
+  </producedTypes>
+  <name>ВариантыСинхронизацииДоступа</name>
+  <synonym>
+    <key>ru</key>
+    <value>Варианты синхронизации доступа</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="2e6d8dc2-ce8a-4a55-9fb7-a4e7c3345674">
+    <name>Копировать</name>
+    <synonym>
+      <key>ru</key>
+      <value>Копировать</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="2cf0b2ff-c1c9-496c-9797-65b210a7709c">
+    <name>Расширять</name>
+    <synonym>
+      <key>ru</key>
+      <value>Расширять</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

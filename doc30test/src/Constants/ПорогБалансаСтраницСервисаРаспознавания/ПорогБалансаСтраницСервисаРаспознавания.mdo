@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c4c8566a-788a-4dc3-9437-fc4d8028cbd5">
+  <producedTypes>
+    <managerType typeId="01c837be-62eb-40db-ac20-6fd3b7572670" valueTypeId="1bd0ab14-e9d7-457a-8168-f2a18128d560"/>
+    <valueManagerType typeId="3e0083f0-71a9-4722-a921-50dc6552e89d" valueTypeId="1f809ebd-2a10-4e1c-b6d9-12b3e564a436"/>
+    <valueKeyType typeId="b20fa006-71ac-4ac3-930f-4bd85b39cd27" valueTypeId="b159e583-a93b-4f77-8dff-606f9d186700"/>
+  </producedTypes>
+  <name>ПорогБалансаСтраницСервисаРаспознавания</name>
+  <synonym>
+    <key>ru</key>
+    <value>Порог баланса страниц сервиса распознавания</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>5</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

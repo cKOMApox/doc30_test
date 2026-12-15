@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3242d5b2-cf6a-4861-b02f-c8ccfaae56cc">
+  <name>ДобавлениеИзменениеПапокПроектов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Добавление и изменение папок проектов</value>
+  </synonym>
+</mdclass:Role>

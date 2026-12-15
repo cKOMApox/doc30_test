@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="38cc4460-72be-4915-ac14-6821bd5c1b35">
+  <name>РедакцииКонфигурацииСлужебный</name>
+  <synonym>
+    <key>ru</key>
+    <value>Редакции конфигурации служебный</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

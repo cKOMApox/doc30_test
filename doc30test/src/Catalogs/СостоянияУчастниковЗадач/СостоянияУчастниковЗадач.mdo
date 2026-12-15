@@ -1,0 +1,678 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="26a60ef2-ce04-4f45-aff0-9b48ea306e00">
+  <producedTypes>
+    <objectType typeId="307ce1f2-f584-45b6-886e-8251b3654cfd" valueTypeId="645782f2-7472-423d-9f12-53b16702237a"/>
+    <refType typeId="ba59d1d4-6737-4e30-baad-9cf035eb3931" valueTypeId="faa144c5-d9fd-4a29-92db-442cfdc10208"/>
+    <selectionType typeId="3696378c-9990-4e5f-803e-03a6be0998fd" valueTypeId="b0e7c255-0f7b-47f9-b325-9189de8bae7b"/>
+    <listType typeId="7d17f129-a4f3-4e7d-8d84-a555214c5735" valueTypeId="49b02c88-8c60-442c-876e-8f96a98b8654"/>
+    <managerType typeId="de20a7c0-6bd5-43a8-a170-c92b0487ba69" valueTypeId="9d964bff-1e45-40b6-9d4c-a2cf0e0b9715"/>
+  </producedTypes>
+  <name>СостоянияУчастниковЗадач</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояния участников задач</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.СостоянияУчастниковЗадач.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>PredefinedDataName</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Predefined</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>IsFolder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Owner</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Parent</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Description</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Code</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="26489aa9-71f4-45ff-a91e-e05a0d519db6">
+      <name>ВРаботе</name>
+      <description>В работе</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="262ba6eb-2c27-4bdc-a4b9-1b7b1831d484">
+      <name>ВозвращеноНаДоработку</name>
+      <description>Возвращено на доработку</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="587e6373-13df-44ac-bf49-b3f092856fd0">
+      <name>Выполнена</name>
+      <description>Выполнена</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="34254986-5250-4b01-a459-85d29b9c1fa4">
+      <name>Новая</name>
+      <description>Новая</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="35648ab5-c2af-4bb1-9f97-8b7182320fff">
+      <name>Зарегистрировано</name>
+      <description>Зарегистрировано</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d309414f-b084-4560-8597-5cef1a928232">
+      <name>НаИсполнении</name>
+      <description>На исполнении</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="399d9bd8-3d0e-4021-9e08-399365e1c312">
+      <name>НаОбработкеРезолюции</name>
+      <description>На обработке резолюции</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="3916a6f0-48a4-4273-9d6b-1b7422d7a111">
+      <name>НаОбработкеРезультата</name>
+      <description>На обработке результата</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c00cac3c-46b0-414b-9888-cf8f1e029059">
+      <name>НаОзнакомлении</name>
+      <description>На ознакомлении</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2cc79788-353a-4e35-bd01-93d0e60d99ba">
+      <name>НаОзнакомленииСРезультатом</name>
+      <description>На ознакомлении с результатом</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="006c2ba0-325f-48f5-afd8-f04585c6bb42">
+      <name>НаПроверке</name>
+      <description>На проверке</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="bb47f6d5-0510-45e8-839e-58044b589790">
+      <name>НаРассмотрении</name>
+      <description>На рассмотрении</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1df9ffab-2067-43a6-81d8-adfba265c19c">
+      <name>НаРегистрации</name>
+      <description>На регистрации</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1cc1aa88-2f1a-432b-aaef-045125eefa26">
+      <name>НаСогласовании</name>
+      <description>На согласовании</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="79049c3c-d696-4670-828b-2d72affdc21a">
+      <name>НаУтверждении</name>
+      <description>На утверждении</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d5d84cb1-5889-4fef-a4db-4b246fe7994f">
+      <name>НаправленоНаИсполнение</name>
+      <description>Направлено на исполнение</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7ef9c909-349a-456d-9331-2b56cc0368f9">
+      <name>НаправленоНаОзнакомление</name>
+      <description>Направлено на ознакомление</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e6be2f63-56e4-4a60-b168-0274d010b6b9">
+      <name>НаправленоПомощнику</name>
+      <description>Направлено помощинку</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d7c3b2c9-b21b-4bd6-9ee6-6bae733973d0">
+      <name>НеЗарегистрировано</name>
+      <description>Не зарегистрировано</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c15a5002-6d24-4730-9da3-945a0c5dfccf">
+      <name>НеСогласовано</name>
+      <description>Не согласовано</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="26d65b3e-51a0-4236-ada2-e6cf9b4ff013">
+      <name>НеУтверждено</name>
+      <description>Не утверждено</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="3eca6a67-3e33-417e-8b8c-df6668141070">
+      <name>ОбработанаРезолюция</name>
+      <description>Обработана резолюция</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="347f4362-bfd9-4cda-b528-34ec4bf66b07">
+      <name>ОжидаетПроверки</name>
+      <description>Ожидает проверки</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="90b1ac91-ab53-4814-a8e2-3a5ed752377a">
+      <name>Ознакомился</name>
+      <description>Ознакомился</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6e683bdd-81fe-431f-a768-4b9e0cc8efb0">
+      <name>ОтказаноВПереносеСрока</name>
+      <description>Отказано в переносе срока</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="37c1dd95-976d-49ba-9f0d-3c990eae717a">
+      <name>Отклонено</name>
+      <description>Отклонено</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b70786cd-edce-4473-b9a0-f6a68acb072b">
+      <name>Отложена</name>
+      <description>Отложена</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e50e565b-9691-4902-b5c5-cf55e26f58a6">
+      <name>Отменена</name>
+      <description>Отменена</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="3d01624b-f7f5-4a42-b542-facdfc78ad11">
+      <name>ОтмененоПриглашение</name>
+      <description>Отменено приглашение</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="63b0e8eb-5f4a-4245-a21a-f3ed39f972a5">
+      <name>ОтправленоПовторно</name>
+      <description>Отправлено повторно</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e5506521-e69e-4173-9e5a-0897e148107d">
+      <name>ПеренесенСрок</name>
+      <description>Перенесен срок</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="dcc86e94-9d7f-4c8a-aaea-171d54e20c12">
+      <name>ПодтвержденоПриглашение</name>
+      <description>Подтверждено приглашение</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b02b3d69-de0b-471f-a6a8-bb967b490077">
+      <name>Принято</name>
+      <description>Принято</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6596cace-1289-469c-bd79-924c08d0cb8f">
+      <name>Проверено</name>
+      <description>Проверено</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8b0ea1dd-fc7b-47f8-aafa-9f88f6169d76">
+      <name>Рассмотрено</name>
+      <description>Рассмотрено</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="882e193d-0b26-45a4-81eb-97b8a2f2f5a5">
+      <name>Согласовано</name>
+      <description>Согласовано</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="148894fb-9db8-4bbe-81a1-8b33cc73d734">
+      <name>СогласованоСЗамечаниями</name>
+      <description>Согласовано с замечаниями</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1f73d6b4-db7d-4728-99aa-07c51caff062">
+      <name>Утверждено</name>
+      <description>Утверждено</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="28f24f83-a722-4cd2-ac36-c06dd3f3eb72">
+      <name>Подписано</name>
+      <description>Подписано</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b417a133-93b3-435f-8c5d-4a5e070c46ce">
+      <name>НеПодписано</name>
+      <description>Не подписано</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d0725113-c21e-4438-a88f-1ef5017e5038">
+      <name>НаПодписании</name>
+      <description>На подписании</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="774b2b5c-4b1a-42c0-87dd-85ea136865c7">
+      <name>НаОбеспеченииПодписания</name>
+      <description>На обеспечении подписания</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d5435c86-6d9d-4ff7-b025-b9bee587795a">
+      <name>Завершил</name>
+      <description>Завершил</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4f45cc69-4f6d-43ca-a1ac-4e6ce8a30441">
+      <name>НаправленоАвтору</name>
+      <description>Направлено автору</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1569cd68-0484-45be-ab81-5f9dbed625c8">
+      <name>ОжидаетОбработкиСогласовано</name>
+      <description>Ожидает обработки согласовано</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f98576c0-b42b-4173-8d78-8dfef72d3901">
+      <name>ОжидаетОбработкиСогласованоСЗамечаниями</name>
+      <description>Ожидает обработки согласовано с замечаниями</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5b78ac0e-639a-4477-8f97-7753dd6dffc7">
+      <name>ОжидаетОбработкиНеСогласовано</name>
+      <description>Ожидает обработки не согласовано</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ed722ba0-e2c2-4afd-b12b-335af050c7ed">
+      <name>ОжидаетОбработкиУтверждено</name>
+      <description>Ожидает обработки утверждено</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c1e7b5e2-9adb-4244-ac3d-c95991ab4827">
+      <name>ОжидаетОбработкиНеУтверждено</name>
+      <description>Ожидает обработки не утверждено</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4d36c58f-ce86-4623-ad21-4f7dd4e16fe7">
+      <name>ОжидаетОбработкиЗарегистрировано</name>
+      <description>Ожидает обработки зарегистрировано</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e8d141a8-dde9-4249-a2b0-24fbc06f069a">
+      <name>ОжидаетОбработкиНеЗарегистрировано</name>
+      <description>Ожидает обработки не зарегистрировано</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a6afb55e-8502-4a9a-906a-da7956a75368">
+      <name>ОжидаетОбработкиПринято</name>
+      <description>Ожидает обработки принято</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="3357dc41-719c-4c34-bfd0-7d4fa90cc037">
+      <name>ОжидаетОбработкиОтклонено</name>
+      <description>Ожидает обработки отклонено</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2c226b67-2c87-4136-be0c-05f3150ed051">
+      <name>ОжидаетОбработкиПодписано</name>
+      <description>Ожидает обработки подписано</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fe1b6765-47a2-401b-b1ee-b36712dfeab9">
+      <name>ОжидаетОбработкиНеПодписано</name>
+      <description>Ожидает обработки не подписано</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a52febd0-0c63-4c31-b229-942e63a6f413">
+      <name>ОжидаетОбработкиПеренесенСрок</name>
+      <description>Ожидает обработки перенесен срок</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b0ccedac-c666-4c3a-9d3a-accb4fbb8f7e">
+      <name>ОжидаетОбработкиОтказаноВПереносеСрока</name>
+      <description>Ожидает обработки отказано в переносе срока</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="89c98496-c941-4184-9ba6-b950d38d6ff8">
+      <name>ОжидаетОбработкиРассмотрено</name>
+      <description>Ожидает обработки рассмотрено</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8813a14e-1bea-4d69-8993-5a90e93424b7">
+      <name>ВОчереди</name>
+      <description>В очереди</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.СостоянияУчастниковЗадач.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.СостоянияУчастниковЗадач.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="86c9dbdb-bd5e-4298-bc99-8c8fa05205b5">
+    <name>ВидСостояния</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид состояния</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ВидыСостоянийУчастниковЗадач</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="01c2cc5d-18ad-4b58-83d3-31d3ea281d62">
+    <name>РезультатДействия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Результат действия</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.РезультатыДействийЗадач</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="33e92715-2e1d-4561-9175-6c8de4dc1205">
+    <name>ТерминПереходаВСостояниеЖенский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Термин перехода в состояние женский</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="b74e965e-9de4-49ea-9249-c8df3dd60261">
+    <name>ТерминПереходаВСостояниеЖенскийЯзык1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Термин перехода в состояние женский язык1</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="dc480fdc-4799-4f7a-b310-39335087030c">
+    <name>ТерминПереходаВСостояниеЖенскийЯзык2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Термин перехода в состояние женский язык2</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="358ab6a2-de13-4167-b5d4-d34850276824">
+    <name>ТерминПереходаВСостояниеМужской</name>
+    <synonym>
+      <key>ru</key>
+      <value>Термин перехода в состояние мужской</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="8ebc7b95-3f36-4fb0-a506-9535b96314e6">
+    <name>ТерминПереходаВСостояниеМужскойЯзык1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Термин перехода в состояние мужской язык1</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="cdf20b7a-d6d9-4389-b342-875ead452674">
+    <name>ТерминПереходаВСостояниеМужскойЯзык2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Термин перехода в состояние мужской язык2</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="bb95ec16-9175-43d4-ba53-d46cec110387">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="13a3dda5-1204-4832-ab55-f3a384db088c">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

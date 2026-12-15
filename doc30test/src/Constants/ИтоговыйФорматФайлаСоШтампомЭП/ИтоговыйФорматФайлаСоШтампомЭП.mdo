@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d750f898-b1b1-400b-89ed-dae76c0f91a7">
+  <producedTypes>
+    <managerType typeId="d34f397a-5bde-45c3-817e-0fd789d4910a" valueTypeId="b42d79de-8132-4c44-ad63-1c6c6183ef91"/>
+    <valueManagerType typeId="3b2630a9-6edd-4e10-9f41-6b515edeac19" valueTypeId="fae6075f-9880-4a24-bbd5-fe9dfcd33329"/>
+    <valueKeyType typeId="f1476545-a966-454d-a603-ba96ed2936fb" valueTypeId="b9cb4a60-f6d5-4161-befb-99173bb41ea8"/>
+  </producedTypes>
+  <name>ИтоговыйФорматФайлаСоШтампомЭП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Итоговый формат файла со штампом ЭП</value>
+  </synonym>
+  <type>
+    <types>EnumRef.ИтоговыйФорматФайлаСоШтампомЭП</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

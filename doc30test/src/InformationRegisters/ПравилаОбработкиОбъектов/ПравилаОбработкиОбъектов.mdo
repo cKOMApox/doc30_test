@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="09645951-5bd2-4146-906e-ce9a2fe1976f">
+  <producedTypes>
+    <selectionType typeId="3f37d913-ce1e-41b6-a1ec-342d37a88878" valueTypeId="5c351ee1-9aa4-45b8-93f0-5f0512882e46"/>
+    <listType typeId="4f141a3d-2d9e-417c-8321-7ca465e19405" valueTypeId="ab2d64a6-e458-475c-8b53-26e4ee523a93"/>
+    <managerType typeId="ba05963e-e914-42ad-80c4-16f9fbed6bf2" valueTypeId="6343e7fa-3834-40e0-9581-49a0e42126b0"/>
+    <recordSetType typeId="0b9080f1-68d4-4011-8062-61a545a56677" valueTypeId="7d9df60b-3263-48a4-ad73-0517cf20a00a"/>
+    <recordKeyType typeId="08ace63e-c219-45d6-9c06-5a29ee4c0b35" valueTypeId="a5372297-ad6f-4b43-92f5-f3212a63a354"/>
+    <recordType typeId="4ed0533b-0552-4b0d-9cba-5555e7b2b860" valueTypeId="1cf7a997-19b5-4cd2-938d-12a2032da422"/>
+    <recordManagerType typeId="1e263b4e-8cc7-4f59-b9b0-bb0c6cc88733" valueTypeId="347144c5-8813-4705-a235-8f38bf778cd3"/>
+  </producedTypes>
+  <name>ПравилаОбработкиОбъектов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Правила обработки объектов</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <defaultListForm>InformationRegister.ПравилаОбработкиОбъектов.Form.ПравилаОбработкиОбъектов</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="76f9b830-3987-4934-a9bd-ce64b5a0b3f4">
+    <name>Настройка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройка</value>
+    </synonym>
+    <type>
+      <types>DefinedType.НастройкиДействий</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </resources>
+  <resources uuid="27eeb64b-95e4-4f8f-908d-f70abbe1f9e3">
+    <name>НастройкаВключена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройка включена</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </resources>
+  <attributes uuid="70687bcf-4614-4bdc-b2b5-6278c7f464ff">
+    <name>ВидОбъекта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид объекта</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ВидОбъектаСОбработкой</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="570ebd7e-3880-4cf7-bef7-18a56bb5418e">
+    <name>ПравилоОбработки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Правило обработки</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ПравилаОбработки</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="176dc68e-fd65-4957-9fd8-1ea0b108e31a">
+    <name>ВидДействия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид действия</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВидыДействий</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="c8f5ba2c-a65e-4044-8d5c-a4a5e1c02765">
+    <name>ПравилаОбработкиОбъектов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Правила обработки</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <commands uuid="0f247d1c-b130-425f-874b-4b6f2535b0a5">
+    <name>ПоТематике</name>
+    <synonym>
+      <key>ru</key>
+      <value>Правила обработки документов</value>
+    </synonym>
+    <group>FormNavigationPanelSeeAlso</group>
+    <commandParameterType>
+      <types>CatalogRef.ТематикиДокументов</types>
+    </commandParameterType>
+    <representation>Auto</representation>
+  </commands>
+  <commands uuid="3635d71d-0f7c-4720-a4fd-e85f98210448">
+    <name>ПоЭлементуВидовогоСостава</name>
+    <synonym>
+      <key>ru</key>
+      <value>Правила обработки документов</value>
+    </synonym>
+    <group>FormNavigationPanelSeeAlso</group>
+    <commandParameterType>
+      <types>DefinedType.ВидОбъектаСОбработкой</types>
+    </commandParameterType>
+    <representation>Auto</representation>
+  </commands>
+  <commands uuid="525f351f-5f8f-42eb-a0fe-eb169dd6bafe">
+    <name>ПравилаОбработкиДокументов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Правила обработки документов</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:InformationRegister>

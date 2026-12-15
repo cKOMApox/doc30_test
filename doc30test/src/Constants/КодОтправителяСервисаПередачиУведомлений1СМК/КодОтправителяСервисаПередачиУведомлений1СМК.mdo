@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0a8e7235-f18e-417a-bbe7-60410666d96c">
+  <producedTypes>
+    <managerType typeId="2921b4e4-7030-44cc-ac61-f459ae838f35" valueTypeId="90a24d7c-dc85-4b38-9d45-dd2dc81b7ed8"/>
+    <valueManagerType typeId="01ac33ff-2034-4e8f-9595-5869ebb21819" valueTypeId="e0f10f5a-6724-42f1-94cd-a1561198b3a4"/>
+    <valueKeyType typeId="cdf0bc9e-6102-484a-ace0-0a41b0230711" valueTypeId="fe8accf8-a35b-488e-ac83-45c4bcf46a14"/>
+  </producedTypes>
+  <name>КодОтправителяСервисаПередачиУведомлений1СМК</name>
+  <synonym>
+    <key>ru</key>
+    <value>Код отправителя сервиса передачи уведомлений1 СМК</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>54</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

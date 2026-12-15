@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ee506a85-b44b-440e-bb42-1bc767cf92ea">
+  <producedTypes>
+    <selectionType typeId="6b2e663c-c158-4f45-a9ec-cd31d41ddb04" valueTypeId="9485f17d-6593-4d18-bb15-465fb5098589"/>
+    <listType typeId="5e21a189-e323-4ab2-80a3-6ab08d5dd7f4" valueTypeId="d2770dde-ca55-407a-bbaa-9c64a6622ff2"/>
+    <managerType typeId="3ebb24dd-2a7c-4464-aca5-5bc81ef0fcf9" valueTypeId="b6474040-88c5-45ed-973a-452de01c201e"/>
+    <recordSetType typeId="70ff21a6-c5a1-4944-b1f3-302493a8a310" valueTypeId="893c68e1-c3b2-4f6b-ac72-b8381e439a11"/>
+    <recordKeyType typeId="46070337-896d-48c5-bbd5-250fb4cd40cc" valueTypeId="26d54e57-1b3c-4234-9e5a-b1c2eaab348c"/>
+    <recordType typeId="8673bb7b-5734-4277-a3d8-e8b06f361846" valueTypeId="0d0fb970-617f-4a7a-9f82-d851109c6944"/>
+    <recordManagerType typeId="46b866db-980c-4931-ab20-9e5b67efbd99" valueTypeId="6a8afb80-b15e-4059-9248-036b83b97a9a"/>
+  </producedTypes>
+  <name>СведенияОбУчастникахДействий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сведения об участниках действий</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="2ee04dc2-a40c-407f-821f-f07bfc1425df">
+    <name>ДатаНачала</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата начала</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="1a72b962-11b6-4024-a50d-0a810a133def">
+    <name>СрокРассчитанный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Срок рассчитанный</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="d510c770-5c2d-44ec-b4a9-4f45fb62224a">
+    <name>ФактическийИсполнитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Фактический исполнитель</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФактическиеИсполнители</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="79723d0d-3a81-426a-9b80-ab73cc31323a">
+    <name>ПредставлениеСотрудникаДляПЭП</name>
+    <synonym>
+      <key>ru</key>
+      <value>Представление сотрудника для ПЭП</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>255</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </attributes>
+  <attributes uuid="6517cb03-b362-4097-8f29-d11f76b9fdb1">
+    <name>ПредставлениеСотрудникаДляПЭПЯзык1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Представление сотрудника для ПЭП Язык1</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>255</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </attributes>
+  <attributes uuid="624f2ce8-308f-427f-bed8-908cace2eef1">
+    <name>ПредставлениеСотрудникаДляПЭПЯзык2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Представление сотрудника для ПЭП Язык2</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>255</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </attributes>
+  <attributes uuid="24c0b3a0-673d-44f5-94d2-410b33f88186">
+    <name>ПредставлениеФактическогоИсполнителя</name>
+    <synonym>
+      <key>ru</key>
+      <value>Представление фактического исполнителя</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>255</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </attributes>
+  <attributes uuid="7ec38e13-586a-4bd5-8f3f-b8fa04eac573">
+    <name>ПредставлениеФактическогоИсполнителяЯзык1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Представление фактического исполнителя язык1</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>255</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </attributes>
+  <attributes uuid="29111974-1776-4175-95d2-5fb2dabd6055">
+    <name>ПредставлениеФактическогоИсполнителяЯзык2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Представление фактического исполнителя язык2</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>255</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </attributes>
+  <dimensions uuid="ed417f3d-d4c2-4046-aae4-9ab886cf71e4">
+    <name>Действие</name>
+    <synonym>
+      <key>ru</key>
+      <value>Действие</value>
+    </synonym>
+    <type>
+      <types>DefinedType.Действия</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="26573673-cdb6-4029-89cd-e492242e6931">
+    <name>ИдентификаторУчастника</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор участника</value>
+    </synonym>
+    <type>
+      <types>UUID</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

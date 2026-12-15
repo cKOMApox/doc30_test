@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6660938f-8e20-4644-8849-468eab74b35a">
+  <producedTypes>
+    <refType typeId="bb6a64c3-a974-4dd9-b3dd-19aed87040a5" valueTypeId="9e593ff6-3ea9-452e-a12b-6f317144794b"/>
+    <listType typeId="9230d1bd-f31d-405b-8386-6e67a93d01b3" valueTypeId="0a86e409-d751-4b2c-a2a0-364665977e6b"/>
+    <managerType typeId="be819059-9d24-4c5b-8c84-30120793676e" valueTypeId="537cd620-6fd1-48c3-8066-bf1bad9c46a9"/>
+  </producedTypes>
+  <name>ДействияВиджетов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Действия виджетов</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="9a9d4c9a-7fcd-4fbe-a6f0-b15864388a93">
+    <name>НичегоНеДелать</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ничего не делать</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="97a86737-fbcf-4067-b851-d642d1aca145">
+    <name>ОбработатьИсточник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обработать источник</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f562cddc-3154-4414-82ee-f0f635b5f35d">
+    <name>ОткрытьРеестр</name>
+    <synonym>
+      <key>ru</key>
+      <value>Открыть реестр</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="17899377-26db-406a-a082-e597027bddb0">
+    <name>ОткрытьФорму</name>
+    <synonym>
+      <key>ru</key>
+      <value>Открыть форму</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="6204f718-0b98-4e7c-b1fb-6019bacf92ab">
+    <name>ПереходПоСсылке</name>
+    <synonym>
+      <key>ru</key>
+      <value>Переход по ссылке</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="0616fc49-fb5f-48b1-b571-bdfeb7529982">
+    <name>ПоказатьБлок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Показать блок</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="0a549882-4da6-49ac-8fcc-08795767ee80">
+    <name>ПоказатьВыборИзМеню</name>
+    <synonym>
+      <key>ru</key>
+      <value>Показать выбор из меню</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7c4b1684-f123-4409-9ce0-206f486f48c8">
+    <name>ПоказатьПредыдущийБлок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Показать предыдущий блок</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="8b21ebe1-f8e9-4dd4-b9a9-411ce4421dc2">
+    <name>ПоказатьСледующийБлок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Показать следующий блок</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e8abf41a-8564-4529-a9a5-87d1edc00580">
+    <name>СоздатьДокумент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Создать документ</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="caa2e257-0818-4162-951a-03c03728a14b">
+    <name>СоздатьЕжедневныйОтчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Создать ежедневный отчет</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="116a54cb-67a7-4c2d-a818-e783814548fc">
+    <name>СоздатьЭлемент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Создать элемент</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="aca59573-d127-4351-bf10-3aa8e95501a6">
+    <name>СоздатьЭлементРеестра</name>
+    <synonym>
+      <key>ru</key>
+      <value>Создать элемент реестра</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

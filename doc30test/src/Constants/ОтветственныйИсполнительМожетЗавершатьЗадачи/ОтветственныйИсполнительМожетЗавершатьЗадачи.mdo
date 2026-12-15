@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b72a9b91-51ac-4613-8b6f-034a518d0462">
+  <producedTypes>
+    <managerType typeId="f75ab38f-f5c5-488e-adb6-58897a6ad2f1" valueTypeId="c60bae5d-8796-4620-a86d-583caaf2ddaa"/>
+    <valueManagerType typeId="668dae87-1fef-4960-9d74-06a982ef5d3e" valueTypeId="8f5fa8fa-e6da-4789-846d-e73c05f5db6b"/>
+    <valueKeyType typeId="b349fd8f-4b2f-4eaf-aa46-d18c624d1569" valueTypeId="f925ac38-09bd-4ed3-a74a-f8fc780f35de"/>
+  </producedTypes>
+  <name>ОтветственныйИсполнительМожетЗавершатьЗадачи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ответственный исполнитель может завершать задачи</value>
+  </synonym>
+  <type>
+    <types>EnumRef.ВариантыЗавершенияЗадачОтветственным</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

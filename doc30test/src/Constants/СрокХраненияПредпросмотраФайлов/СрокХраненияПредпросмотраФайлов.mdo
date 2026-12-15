@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="38ce236f-f32f-4f4f-8f8b-2784e091c620">
+  <producedTypes>
+    <managerType typeId="66e675dc-7cf2-4884-b91c-aef9b4c0958c" valueTypeId="2098c64c-cbf6-4df1-b19a-14f3428ae2c8"/>
+    <valueManagerType typeId="f09e74b1-e59a-4272-a219-d60c5b26eb1f" valueTypeId="8c5fe305-41d4-4d3a-bf4b-495dce3b99db"/>
+    <valueKeyType typeId="eab34b32-85fb-449a-859a-b95d4becdb26" valueTypeId="27c7dec9-50c7-4f5b-99ce-8639c8022e3c"/>
+  </producedTypes>
+  <name>СрокХраненияПредпросмотраФайлов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Срок хранения предпросмотра файлов</value>
+  </synonym>
+  <comment>дни</comment>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>10</precision>
+    </numberQualifiers>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

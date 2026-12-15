@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0c3883f6-1735-4bb4-9cc0-fa1d7e725f95">
+  <name>ОзнакомитьсяСОбновлениемЗадачи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ознакомиться с обновлением задачи</value>
+  </synonym>
+</mdclass:CommonPicture>

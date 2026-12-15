@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fdaddfaf-cfb4-4b71-a31c-9511f3b51a5f">
+  <name>МиграцияДанныхИзВнешнихСистем</name>
+  <synonym>
+    <key>ru</key>
+    <value>Миграция данных из внешних систем</value>
+  </synonym>
+  <comment>Переход с предыдущих версий программы</comment>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>CommonModule.МиграцияДанныхИзВнешнихСистемСервер</content>
+  <content>CommonModule.МиграцияДанныхИзВнешнихСистемСерверПереопределяемый</content>
+  <content>Constant.ПереходСтадия</content>
+  <content>DataProcessor.МиграцияДанныхИзВнешнихСистемМонитор</content>
+  <content>InformationRegister.МиграцияДанныхИзВнешнихСистемФоновыеЗадания</content>
+  <content>Constant.ПереходКаталог</content>
+  <content>ScheduledJob.МиграцияДанныхИзВнешнихСистемЗагрузка</content>
+  <content>CommonModule.МиграцияДанныхИзВнешнихСистемДО21</content>
+  <content>InformationRegister.ОчередьПостОбработкиЗагрузки</content>
+  <content>ScheduledJob.РазборОчередиПостобработки</content>
+  <content>Constant.ДатаПоследнейПроверкиРазборОчередиПостобработки</content>
+  <content>CommonAttribute.ИсточникДанных</content>
+  <content>Role.ПросмотрМонитораМиграцииИзВнешнихСистем</content>
+  <content>WebService.DMReg</content>
+  <content>XDTOPackage.DMReg</content>
+  <content>Constant.ЧислоПотоковЗагрузкиИз21</content>
+  <content>InformationRegister.МиграцияДанныхИзВнешнихСистемОшибки</content>
+  <content>InformationRegister.МиграцияДанныхИзВнешнихСистемКоличествоЗагруженных</content>
+  <content>Constant.МиграцияДанныхИзВнешнихСистемИменаОстановленныхРегламентныхЗаданий</content>
+  <content>Constant.МиграцияДанныхИзВнешнихСистемДатаПоследнегоЗапускаСвертки</content>
+  <content>Constant.ВнешнийОбменВ21Завершен</content>
+  <content>Constant.ДатаНачалаЗагрузкиИзВнешнейСистемы</content>
+  <content>Constant.ЗагружатьДанныеИз21</content>
+  <content>CommonModule.МиграцияДанныхИзВнешнихСистемВызовСервера</content>
+  <content>CommonModule.МиграцияДанныхИзВнешнихСистемКлиентПовтИсп</content>
+  <content>SessionParameter.МиграцияДанныхРазрешеноПрерываниеПроцессов</content>
+  <content>EventSubscription.МиграцияДанныхИзВнешнихСистемПередЗаписьюДокумента</content>
+  <content>EventSubscription.МиграцияДанныхИзВнешнихСистемПередЗаписьюЗадачи</content>
+  <content>EventSubscription.МиграцияДанныхИзВнешнихСистемПередЗаписьюОбъекта</content>
+  <content>EventSubscription.МиграцияДанныхИзВнешнихСистемПередЗаписьюПроцесса</content>
+  <content>EventSubscription.МиграцияДанныхИзВнешнихСистемПриКопировании</content>
+  <content>EventSubscription.ОбменДаннымиДО20ДО21ПередЗаписью</content>
+  <content>EventSubscription.ОбменДаннымиДО20ДО21ПередЗаписьюДокумента</content>
+  <content>EventSubscription.ОбменДаннымиДО20ДО21ПередЗаписьюРегистра</content>
+  <content>FunctionalOption.ЗагружатьДанныеИз21</content>
+  <content>SessionParameter.ЗагрузкаОбработанныхДанныхИзДругойСистемы</content>
+  <parentSubsystem>Subsystem.НастройкаИАдминистрирование</parentSubsystem>
+</mdclass:Subsystem>

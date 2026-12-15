@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a6d6e414-80e6-4515-a7e1-339796a5924b">
+  <name>РаспознаваниеДокументовСериализацияСлужебныйКлиентСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Распознавание документов сериализация служебный клиент сервер</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

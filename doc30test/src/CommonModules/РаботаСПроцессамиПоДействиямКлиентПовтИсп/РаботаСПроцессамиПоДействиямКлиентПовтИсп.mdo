@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6e18a9a2-4d71-431d-aebc-9df7615f91fd">
+  <name>РаботаСПроцессамиПоДействиямКлиентПовтИсп</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работа с процессами по действиям (клиент)</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+  <returnValuesReuse>DuringSession</returnValuesReuse>
+</mdclass:CommonModule>

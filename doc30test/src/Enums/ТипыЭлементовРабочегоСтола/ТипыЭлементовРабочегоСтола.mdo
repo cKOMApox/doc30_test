@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1237dfe2-285a-42f1-8b12-1786a7e43836">
+  <producedTypes>
+    <refType typeId="6cc54ccb-046c-419b-a55e-85da0f39d639" valueTypeId="467cf21d-59a4-4dec-a989-116db5ce8092"/>
+    <listType typeId="dd6a7245-15eb-4ec6-9cb7-8fcf24b92b2b" valueTypeId="0afeb7ff-3e41-4ea5-a8d3-dc3d3ef4c0e9"/>
+    <managerType typeId="b72f4415-bca9-4350-beb7-35acff3bc2b3" valueTypeId="62986bef-c02a-4384-ad57-d4c7f79e036d"/>
+  </producedTypes>
+  <name>ТипыЭлементовРабочегоСтола</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы элементов рабочего стола</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="58cab882-bede-4659-885e-95562e2829c7">
+    <name>БлокНавигации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Блок навигации</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4adcd2cc-93fc-4968-884c-02e7d2ec0d79">
+    <name>Виджет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Виджет</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="c17eccb9-5113-423a-96a9-473c7e18c76d">
+    <name>Группа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Группа</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="41c774c9-5fa5-4708-98bb-319aa1bc770f">
+    <name>Страница</name>
+    <synonym>
+      <key>ru</key>
+      <value>Страница</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="50edcf70-7c77-480b-b99f-f8419e88086f">
+    <name>Страницы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Страницы</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

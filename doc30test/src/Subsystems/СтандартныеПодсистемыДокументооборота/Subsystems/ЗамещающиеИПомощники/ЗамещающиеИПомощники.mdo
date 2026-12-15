@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2c9bf19d-c8d3-4658-8946-efc211ce945d">
+  <name>ЗамещающиеИПомощники</name>
+  <synonym>
+    <key>ru</key>
+    <value>Замещающие и помощники</value>
+  </synonym>
+  <content>Catalog.ЗамещающиеИПомощники</content>
+  <content>Catalog.ОбластиЗамещения</content>
+  <content>Role.ДобавлениеИзменениеЗамещающихИПомощников</content>
+  <content>InformationRegister.ВсеИсполнителиДействийЗадач</content>
+  <content>Role.ДобавлениеИзменениеЗамещающихИПомощниковБезОграничения</content>
+  <content>ScheduledJob.ОбработкаСроковЗамещающихИПомощников</content>
+  <content>DefinedType.ЗначениеОтбораОбластиЗамещения</content>
+  <content>Enum.ВидыЗамещения</content>
+  <content>InformationRegister.УчастникиПроцессов</content>
+  <content>InformationRegister.ИсполнителиРолейИДелегаты</content>
+  <content>CommonModule.ЗамещающиеИПомощникиКлиент</content>
+  <content>CommonModule.ЗамещающиеИПомощникиКлиентСервер</content>
+  <content>CommonModule.ЗамещающиеИПомощники</content>
+  <content>InformationRegister.СоставСубъектовПравДоступа</content>
+  <content>Constant.ДобавлятьРуководителямДоступПодчиненных</content>
+  <content>CommonModule.ЗамещающиеИПомощникиПовтИсп</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

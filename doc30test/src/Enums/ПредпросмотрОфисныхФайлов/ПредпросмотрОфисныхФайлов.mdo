@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="19334140-d03c-4e8f-931b-a307046f27ae">
+  <producedTypes>
+    <refType typeId="19cccb38-0279-4e01-bdd8-ddc8da786298" valueTypeId="6c38f70a-77b9-43b0-90b9-a7856ef62723"/>
+    <listType typeId="971522bc-afa8-4edf-82f7-c0731e4f1a78" valueTypeId="febde2d5-7148-4af3-9e18-905bb1eac82b"/>
+    <managerType typeId="fcc2f39c-3c49-49a6-a4f2-143dc5a6ae8a" valueTypeId="0624e9b2-be06-4e38-93a2-256e740b2c25"/>
+  </producedTypes>
+  <name>ПредпросмотрОфисныхФайлов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Предпросмотр офисных файлов</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="6ddca174-7ce1-48db-9943-d5f4ec989ee5">
+    <name>MSOffice</name>
+    <synonym>
+      <key>ru</key>
+      <value>MS Office</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7f4b81a4-2c09-4057-b8b0-f478284047dc">
+    <name>OpenOffice</name>
+    <synonym>
+      <key>ru</key>
+      <value>Open Office</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e800acba-f6e2-412a-bd7d-84568b2ce8f7">
+    <name>OpenOfficeMSOffice</name>
+    <synonym>
+      <key>ru</key>
+      <value>Open Office и MS Office</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ecfc2bc5-76f5-4bf2-a6bb-822c3b8210b6">
+    <name>НеИспользовать</name>
+    <synonym>
+      <key>ru</key>
+      <value>Не использовать</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="5f5e446a-1653-4058-8481-959c3c64b37e">
+    <name>Р7Builder</name>
+    <synonym>
+      <key>ru</key>
+      <value>Р7 Builder</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="56ac078f-c9dd-4f28-b46f-7386fff2f37e">
+  <name>МК_ВариантГруппировкиЗадач</name>
+  <synonym>
+    <key>ru</key>
+    <value>МК вариант группировки задач</value>
+  </synonym>
+</mdclass:CommonPicture>

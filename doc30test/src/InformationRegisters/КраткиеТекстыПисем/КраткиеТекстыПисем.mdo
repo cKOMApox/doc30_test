@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7b0667ce-6d0a-44f5-a0c4-6d29fb69668e">
+  <producedTypes>
+    <selectionType typeId="2eb84925-87f9-4055-b172-970801422a37" valueTypeId="70cf1011-7a80-4d03-9cab-36e4dc9b4da7"/>
+    <listType typeId="cdc9bd22-faf1-47e8-bd28-0aa243968f8a" valueTypeId="c357175e-ff2f-4bec-bc37-b9c095135473"/>
+    <managerType typeId="0e380884-8738-4685-8c7c-31460a46d79b" valueTypeId="543c4872-f034-4a1e-a726-d91a5269a696"/>
+    <recordSetType typeId="817ccf6b-87d8-45d8-93da-56e7cdec16e2" valueTypeId="3e5911fe-4525-41f4-ab47-c9d8ca2e3f15"/>
+    <recordKeyType typeId="72d260a6-4424-4e31-9128-2a4ae6eed0e8" valueTypeId="b6c05f15-7609-42ef-bee2-209e3be4bf09"/>
+    <recordType typeId="80034ead-910a-4978-ad84-f3336c2b0126" valueTypeId="90cec7c6-9c4e-4add-af63-eed17b0421f5"/>
+    <recordManagerType typeId="e179e84a-a24e-48cd-a03b-25f3f7bbbdce" valueTypeId="d42062e7-d294-42c4-b53a-e6a615702bea"/>
+  </producedTypes>
+  <name>КраткиеТекстыПисем</name>
+  <synonym>
+    <key>ru</key>
+    <value>Краткие тексты писем</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="680067b2-23e7-4887-b73d-6df31a50b028">
+    <name>ТекстКратко</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текст кратко</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="efb6d2ea-cc16-408a-b306-2464834e1e65">
+    <name>Письмо</name>
+    <synonym>
+      <key>ru</key>
+      <value>Письмо</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ВходящееПисьмо</types>
+      <types>DocumentRef.ИсходящееПисьмо</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

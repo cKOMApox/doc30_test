@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f3ac45d3-f4ab-4465-a35d-2c8b99bc987a">
+  <name>ИспользоватьЗадания</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать задания</value>
+  </synonym>
+  <location>Constant.ИспользоватьЗадания</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.ОчередьЗаданийДокументооборота</content>
+  <content>InformationRegister.ПротоколВыполненияЗаданий</content>
+  <content>DataProcessor.ВыполнениеЗаданийНаКлиенте</content>
+  <content>Constant.ГотовитьПредставленияФайловДляПредпросмотраНаКлиенте</content>
+</mdclass:FunctionalOption>

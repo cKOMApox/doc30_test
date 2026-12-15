@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="58f565a5-3224-42ca-ab0e-940a9a90bec7">
+  <name>ПроцессыПоОбработкамОбъектов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Процессы по обработкам объектов</value>
+  </synonym>
+  <content>CommonModule.РаботаСПроцессамиПоДействиям</content>
+  <content>CommonModule.РаботаСПроцессамиПоДействиямВызовСервера</content>
+  <content>CommonModule.РаботаСПроцессамиПоДействиямКлиент</content>
+  <content>CommonModule.РаботаСПроцессамиПоДействиямСобытия</content>
+  <content>DefinedType.ПроцессДействия</content>
+  <content>InformationRegister.ПроцессыДействий</content>
+  <content>CommonModule.РаботаСПроцессамиПоДействиямСобытияКлиент</content>
+  <content>CommonForm.ПроцессПоДействию</content>
+  <content>Catalog.ПараметрыСхемДляОбработокОбъектов</content>
+  <content>CommonModule.РаботаСПроцессамиПоОбработкамОбъектовСобытия</content>
+  <content>CommonModule.РаботаСПроцессамиПоОбработкамОбъектов</content>
+  <content>CommonModule.РаботаСПроцессамиПоДействиямПовтИсп</content>
+  <content>CommonModule.РаботаСПроцессамиПоДействиямКлиентПовтИсп</content>
+  <content>CommonModule.РаботаСПроцессамиПоОбработкамОбъектовПовтИсп</content>
+  <content>CommonModule.РаботаСПроцессамиПоОбработкамОбъектовКлиент</content>
+  <content>CommonModule.РаботаСПроцессамиПоОбработкамОбъектовВызовСервера</content>
+  <content>CommonModule.РаботаСПроцессамиПоОбработкамОбъектовКлиентПовтИсп</content>
+  <content>CommonForm.КарточкаСхемыОбработкиОбъекта</content>
+  <content>CommonModule.РаботаСПроцессамиПоОбработкамОбъектовКлиентСервер</content>
+  <content>CommonForm.ВыборВидаДляДействияСхемыОбработкиОбъекта</content>
+  <content>CommonForm.НастройкаУсловияСхемыОбработкиОбъекта</content>
+  <content>CommonTemplate.СтруктураУсловияСхемыОбработкиОбъекта</content>
+  <content>CommonForm.ВыборРезультатаВыполненияДействияСхемыОбработкиОбъекта</content>
+  <content>InformationRegister.ПроцессыОбработокОбъектов</content>
+  <content>CommonForm.ПроцессПоОбработке</content>
+  <content>Catalog.СкриптыСхемДляОбработокОбъектов</content>
+  <content>InformationRegister.РезультатыПроверкиСхемДляОбработокОбъектов</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота.Subsystem.БизнесПроцессыИЗадачи</parentSubsystem>
+</mdclass:Subsystem>

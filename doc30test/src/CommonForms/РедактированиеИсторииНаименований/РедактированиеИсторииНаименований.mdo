@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bf863739-5d5b-465e-8df1-0fb2612e2975">
+  <name>РедактированиеИсторииНаименований</name>
+  <synonym>
+    <key>ru</key>
+    <value>Редактирование истории наименований</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+</mdclass:CommonForm>

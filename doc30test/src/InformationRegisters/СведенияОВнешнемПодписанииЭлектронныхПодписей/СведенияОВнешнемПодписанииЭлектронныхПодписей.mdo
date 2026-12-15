@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a29f370d-deb1-4d69-83ad-7ff9234514f0">
+  <producedTypes>
+    <selectionType typeId="23feb43a-ac2e-4b64-955d-134968644a50" valueTypeId="ad0b1987-18cc-47a6-aa4f-7c00ec2af286"/>
+    <listType typeId="ef22940d-3995-4b8e-9251-b573848f8a95" valueTypeId="98c1a9a5-6176-4934-842f-d612030ee9a2"/>
+    <managerType typeId="6ff891b2-c3c4-4aaf-aadb-60e2e3f5e380" valueTypeId="7a58bf2f-63bf-4816-a2f7-cf5299c9eb7d"/>
+    <recordSetType typeId="de5fa959-5fff-4fbd-bc1b-d8a6f2aeeb0a" valueTypeId="948f32b9-4f43-4166-9aa7-4c632e9fc8fa"/>
+    <recordKeyType typeId="1b210471-72c5-4b0d-acce-2176000a9f6a" valueTypeId="db964b7c-95dc-4d1d-8d93-ab5f4894b848"/>
+    <recordType typeId="878b678f-60dc-4cd4-b4c9-27d026dea729" valueTypeId="4b753f66-2307-4e26-8cd9-b7a4e0694260"/>
+    <recordManagerType typeId="39d12be9-2d93-4b77-b831-552424915ea4" valueTypeId="ae9dfd8f-533f-4b38-8d25-a12b35c02ff7"/>
+  </producedTypes>
+  <name>СведенияОВнешнемПодписанииЭлектронныхПодписей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сведения о внешнем подписании электронных подписей</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Сведения о внешнем подписании электронной подписи</value>
+  </recordPresentation>
+  <resources uuid="90fcda7c-3213-47a3-b654-6ae299b575ea">
+    <name>Сведения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сведения</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.СведенияОВнешнемПодписании</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="8aeef5c2-19a8-4ee6-9637-fbac1d5e4631">
+    <name>УникальныйИдентификатор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Уникальный идентификатор</value>
+    </synonym>
+    <type>
+      <types>UUID</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </dimensions>
+</mdclass:InformationRegister>

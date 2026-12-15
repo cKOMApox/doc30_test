@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8250bde4-d012-4d66-8f0d-213593ee00a9">
+  <producedTypes>
+    <managerType typeId="9839c85c-0a5f-4efc-a9c8-393b3890b7c7" valueTypeId="4717571f-f84d-419e-8fb9-8729e1019a27"/>
+    <valueManagerType typeId="e2088f23-8e9a-42c2-b752-b76198b31b6e" valueTypeId="dddabf29-13e0-4a4c-9e5a-bab51ed6a248"/>
+    <valueKeyType typeId="1d2d32b0-3889-4379-977e-68ad95f1d1c4" valueTypeId="93d9096e-4cd3-49c0-b5fe-6969997cf4cb"/>
+  </producedTypes>
+  <name>ПороговыйКоэффициентДляЗаписиПравПоштучно</name>
+  <synonym>
+    <key>ru</key>
+    <value>Пороговый коэффициент для записи прав поштучно</value>
+  </synonym>
+  <comment>Служит для того, чтобы определить, как быстрее записать изменение прав</comment>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>10</precision>
+      <scale>3</scale>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <explanation>
+    <key>ru</key>
+    <value>Если отношение общего количества записей в правах по дескриптору к количеству записей, измененных в процессе пересчета, превышает это значение, изменения записываются точечно, по одной записи.
+В противном случае новый набор прав записывается целиком.</value>
+  </explanation>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

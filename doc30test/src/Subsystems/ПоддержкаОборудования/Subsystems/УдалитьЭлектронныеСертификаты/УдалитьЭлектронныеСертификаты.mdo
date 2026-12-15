@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="70137e91-c9f7-47c3-a0a6-1ccfecec5e02">
+  <name>УдалитьЭлектронныеСертификаты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Удалить электронные сертификаты</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>CommonTemplate.КомпонентаИнтеграцииНСПК</content>
+  <content>InformationRegister.ОшибкиПодтвержденияНСПК</content>
+  <content>CommonForm.ПодборСертификатовЭСНСПК</content>
+  <content>DefinedType.НоменклатураБПО</content>
+  <content>Enum.ПротоколОбменаФЭСНСПК</content>
+  <content>CommonModule.СертификатыНУЦМинцифры</content>
+  <content>CommonModule.СертификатыНУЦМинцифрыКлиент</content>
+  <content>CommonModule.СертификатыНУЦМинцифрыПовтИсп</content>
+  <content>CommonTemplate.СертификатыНУЦМинцифры_ru</content>
+  <parentSubsystem>Subsystem.ПоддержкаОборудования</parentSubsystem>
+</mdclass:Subsystem>

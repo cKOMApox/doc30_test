@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c8edb846-b3bf-47ca-9471-3b7e838b5800">
+  <producedTypes>
+    <selectionType typeId="ba90c5d0-a926-4685-9ec0-26126dbff4e1" valueTypeId="855a7ea1-e64d-413a-9535-722f8eca9e07"/>
+    <listType typeId="338b62e9-1825-4a2b-833d-9a63fca70dc2" valueTypeId="8c3c7d03-6703-4748-a33f-d7d4ddbd62a7"/>
+    <managerType typeId="5210c7c9-1139-4a24-8433-294183fd31c7" valueTypeId="a01c56f7-3ab1-464a-92b4-e9f34a7cee27"/>
+    <recordSetType typeId="e65270db-446c-47f8-982c-b461d0c6d21b" valueTypeId="5e354536-215b-4db7-8238-c3ff0ba66b62"/>
+    <recordKeyType typeId="2dbb2ccf-de11-4ff9-aed6-966068ba5374" valueTypeId="35798e49-6f5d-4e9c-9803-12fe01f54a77"/>
+    <recordType typeId="0b76b829-4f28-4eb8-ae24-046c4e1989dc" valueTypeId="16b02400-314d-4d12-a1db-87bafbc3ace6"/>
+    <recordManagerType typeId="e6199ae0-b2b5-48e2-904a-a509276d8b6f" valueTypeId="b84ffb82-19c9-4900-80d6-0db29e30d82b"/>
+  </producedTypes>
+  <name>ППГ_СтатусыОзнакомленийСДокументамиSaby</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы ознакомлений с документами (Saby)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="1db701df-fe86-48fe-8c13-62185e578ca3">
+    <name>ДатаОзнакомления</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата ознакомления</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="6dd2c7e0-6f0a-4a9b-aae0-b93d6fb15d47">
+    <name>ИДСобытия</name>
+    <synonym>
+      <key>ru</key>
+      <value>ИДСобытия</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>64</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <dimensions uuid="7c821935-dbf7-4061-86c3-00987591f7e8">
+    <name>ДокументПредприятия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ предприятия</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ДокументыПредприятия</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="e4f6f201-e401-480a-a481-1e68ca3acdcb">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

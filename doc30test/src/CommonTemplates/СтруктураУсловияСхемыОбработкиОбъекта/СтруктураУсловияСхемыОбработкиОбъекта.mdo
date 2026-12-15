@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonTemplate xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5ea8ca13-1c41-42ac-a8d3-a83305d97c20">
+  <name>СтруктураУсловияСхемыОбработкиОбъекта</name>
+  <synonym>
+    <key>ru</key>
+    <value>Структура условия схемы обработки объекта</value>
+  </synonym>
+  <templateType>DataCompositionSchema</templateType>
+</mdclass:CommonTemplate>

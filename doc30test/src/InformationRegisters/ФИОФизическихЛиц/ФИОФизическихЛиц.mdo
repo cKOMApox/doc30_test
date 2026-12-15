@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="689d0430-2796-435c-914b-75e7e9a63c8a">
+  <producedTypes>
+    <selectionType typeId="b8009b94-0f2f-464a-af2c-1c118afa5595" valueTypeId="1fe7386b-02ca-442c-9218-abd42b2ea95e"/>
+    <listType typeId="5d3e83ab-aa7c-4715-8dd3-66fdeee6c6fe" valueTypeId="5ae7891f-6f46-4e6c-9114-5249977be265"/>
+    <managerType typeId="eb8630f2-63ee-4636-bd4b-c50d5f1fe406" valueTypeId="321c1b54-0fe7-40c4-acf6-c93811930849"/>
+    <recordSetType typeId="75e704a1-93cf-4a1c-a9f1-ac8dfb67b5fc" valueTypeId="517709c9-5d65-4a06-ba62-016598369e9b"/>
+    <recordKeyType typeId="a3cd4569-2578-483d-a75e-4ca3e0260ae3" valueTypeId="d302bd49-9929-43a5-ac20-11bb2e16c8d3"/>
+    <recordType typeId="17af04ca-68aa-485b-9847-adeca060914a" valueTypeId="aae8743f-97d3-4820-aef7-5b0eed0aead7"/>
+    <recordManagerType typeId="9b64c950-7fb0-4164-88d7-67846f7a7944" valueTypeId="bc6613a4-ab74-4c33-914d-14e6484a6952"/>
+  </producedTypes>
+  <name>ФИОФизическихЛиц</name>
+  <synonym>
+    <key>ru</key>
+    <value>ФИО физических лиц</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.ФИОФизическихЛиц.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.ФИОФизическихЛиц.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <informationRegisterPeriodicity>Day</informationRegisterPeriodicity>
+  <mainFilterOnPeriod>true</mainFilterOnPeriod>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>ФИО Физического лица</value>
+  </recordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>ФИО физических лиц</value>
+  </listPresentation>
+  <resources uuid="d7cc1b7b-dec1-4615-8ebc-155d915f2ab8">
+    <name>ВинительныйПадеж</name>
+    <synonym>
+      <key>ru</key>
+      <value>Винительный падеж</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ФИО</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="70355e08-0909-4bc2-b5b8-f15a0dcb1e17">
+    <name>ДательныйПадеж</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дательный падеж</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ФИО</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="9f4ec0db-20dd-466a-b2e0-0eabdce60b29">
+    <name>ИменительныйПадеж</name>
+    <synonym>
+      <key>ru</key>
+      <value>Именительный падеж</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ФИО</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="d6d413a2-7861-4798-8719-7a0b89b2624b">
+    <name>ПредложныйПадеж</name>
+    <synonym>
+      <key>ru</key>
+      <value>Предложный падеж</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ФИО</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="32b628fb-b87b-41bc-9d45-14ce17a1d57c">
+    <name>РодительныйПадеж</name>
+    <synonym>
+      <key>ru</key>
+      <value>Родительный падеж</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ФИО</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="9c48ab28-8d30-480a-8cc7-9a1db471412b">
+    <name>ТворительныйПадеж</name>
+    <synonym>
+      <key>ru</key>
+      <value>Творительный падеж</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ФИО</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="ef6b2285-2c23-4004-bee1-e943de9ff6b0">
+    <name>ФИО</name>
+    <synonym>
+      <key>ru</key>
+      <value>ФИО</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ФИО</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="cb745ddd-cb78-4cd2-bb84-2baee3405e04">
+    <name>ФИОЯзык1</name>
+    <synonym>
+      <key>ru</key>
+      <value>ФИО Язык1</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ФИО</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="1e58684c-7c9f-4f67-85f2-700e10affb88">
+    <name>ФИОЯзык2</name>
+    <synonym>
+      <key>ru</key>
+      <value>ФИО Язык2</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ФИО</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="35ace989-1dd4-4f3b-9bc9-856eda86c04b">
+    <name>ФизическоеЛицо</name>
+    <synonym>
+      <key>ru</key>
+      <value>Физическое лицо</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="f4bd473d-9262-486c-9a9b-0f3e5e99b258">
+    <name>СменаФИО</name>
+    <synonym>
+      <key>ru</key>
+      <value>Смена ФИО</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="fd3c8ae7-04b9-4b3f-b562-679b133fb179">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="1fd40160-3240-4535-94a2-89f165e41a39">
+    <name>ФормаНабораЗаписей</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма набора записей</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="21b2e307-18b2-45ea-8459-693e82dff977">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

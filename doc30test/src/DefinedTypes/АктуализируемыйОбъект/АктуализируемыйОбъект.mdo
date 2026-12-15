@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bc9ad2c5-6d9b-4c68-be87-93bf370a9768">
+  <producedTypes>
+    <containerType typeId="290bad7c-bbaa-44f2-a4af-157a55461894" valueTypeId="cda99a85-87e8-41a5-a5ef-7e8463bcfefb"/>
+  </producedTypes>
+  <name>АктуализируемыйОбъект</name>
+  <synonym>
+    <key>ru</key>
+    <value>Актуализируемый объект</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.Сотрудники</types>
+    <types>BusinessProcessRef.Приглашение</types>
+    <types>CatalogRef.ПолныеРоли</types>
+  </type>
+</mdclass:DefinedType>

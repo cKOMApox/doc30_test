@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d7af82c6-c234-4b75-852f-e09a7db37214">
+  <producedTypes>
+    <refType typeId="ab0f084b-2fb8-4097-9a8c-7bafabda9a06" valueTypeId="a74d633a-76ee-4676-a537-041bea3e4309"/>
+    <listType typeId="9379c915-bf37-44d4-ba9b-31cfedee685d" valueTypeId="05808a83-5f8d-4b21-8513-a1b11335167e"/>
+    <managerType typeId="ea2b5cd7-3ef5-4699-8b59-8b5d4219c2ff" valueTypeId="5c6b1833-46ad-4d51-b3db-217f9a36132d"/>
+  </producedTypes>
+  <name>СпособВключенияСотрудниковПодразделения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Способ включения сотрудников в подразделения</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="1bd33143-64ce-408c-84e2-d46502770f02">
+    <name>БезПодчиненных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудники подразделения (без нижестоящих)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3413786c-391e-4381-8b09-b8894d8235c2">
+    <name>СПодчиненными</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудники (включая нижестоящие подразделения)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="8b667227-da7d-4933-9070-8d2f5bdfe6e3">
+    <name>ТолькоРуководитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Только руководитель</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

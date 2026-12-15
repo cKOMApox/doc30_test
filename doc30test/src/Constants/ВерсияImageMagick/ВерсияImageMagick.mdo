@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a646205d-928e-42b2-82fe-4d3cd3b00c60">
+  <producedTypes>
+    <managerType typeId="8812f07e-118a-4341-b60e-56b393c7421e" valueTypeId="864c951e-a1ce-4ee2-92c7-23cbe84fc15e"/>
+    <valueManagerType typeId="ae1d6b9e-f793-44be-94f1-210e6d6c6936" valueTypeId="68712954-587b-442b-bab4-fb3f8046c438"/>
+    <valueKeyType typeId="98d967ec-b771-493c-859f-6ec6ff8175e6" valueTypeId="6dc9265b-3ddd-4fda-a7ae-9863fb3504d9"/>
+  </producedTypes>
+  <name>ВерсияImageMagick</name>
+  <synonym>
+    <key>ru</key>
+    <value>Версия image magick</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>20</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

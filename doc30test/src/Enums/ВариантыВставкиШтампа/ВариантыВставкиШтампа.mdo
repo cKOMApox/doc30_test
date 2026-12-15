@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a836016f-76b6-4774-8331-5f548d23df61">
+  <producedTypes>
+    <refType typeId="752bd860-fbee-4459-89e6-9d9610aa93d2" valueTypeId="dac254b3-c645-4db4-bde5-f02d3ec16d0b"/>
+    <listType typeId="7df48404-6c36-4321-b9b9-86514c1ec86a" valueTypeId="a5289d72-4307-408d-98e9-ba1b86ead06d"/>
+    <managerType typeId="a7f64867-b24d-4ac0-b5ef-d5d1f6d9ea63" valueTypeId="c3e8446d-c661-4614-9d6e-13865e5e8743"/>
+  </producedTypes>
+  <name>ВариантыВставкиШтампа</name>
+  <synonym>
+    <key>ru</key>
+    <value>Варианты вставки штампа</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="741bf7b9-340a-40b4-943a-c99142181deb">
+    <name>РаздвигаяТекст</name>
+    <synonym>
+      <key>ru</key>
+      <value>Раздвигая текст</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="9dce92fd-3fae-498f-b305-ee0d3e103214">
+    <name>НадТекстом</name>
+    <synonym>
+      <key>ru</key>
+      <value>Над текстом</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

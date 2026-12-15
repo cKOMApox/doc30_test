@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="d6851eb2-53c3-4bf3-a620-1f1d8d15656a" extendedConfigurationObject="6984eaa4-3ab7-4397-93da-c61d2b29e536">
+  <producedTypes>
+    <objectType typeId="4d3843c6-fac6-486c-ba38-d3d0a6512929" valueTypeId="b022a7d8-b4e7-4f22-bee2-7a3d0a518995"/>
+    <refType typeId="a911dfb8-0223-466a-bdfe-0ecb58fe6174" valueTypeId="4edaa878-1637-4c86-842e-b1d70135621a"/>
+    <selectionType typeId="a62f3584-bb7f-400b-bcea-f7c1566386ac" valueTypeId="c2f6206c-92ba-4327-9e61-1d3fa88ff358"/>
+    <listType typeId="8f06e735-db36-4585-a160-aa2d81cb6d5d" valueTypeId="3de73870-b283-4f67-8a43-f080f7922bd9"/>
+    <managerType typeId="074e0666-6bd4-48dc-a26f-43190a0849df" valueTypeId="7bcd2a73-a990-4bdb-bd63-1c449d1af669"/>
+  </producedTypes>
+  <name>НастройкиДоступностиПоСостоянию</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <templates uuid="684dd053-93d4-409e-bfdf-8f770d288e6e" extendedConfigurationObject="e75c4314-40b0-4346-92d0-91b465f50080">
+    <name>НастройкиПолейКомандДокументПредприятия</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicTemplateExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <template>Extended</template>
+    </extension>
+  </templates>
+</mdclass:Catalog>

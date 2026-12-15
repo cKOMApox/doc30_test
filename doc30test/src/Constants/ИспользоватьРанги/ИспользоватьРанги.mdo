@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="338f9864-9663-485b-bc7c-fc6737336ed1">
+  <producedTypes>
+    <managerType typeId="508c1613-7785-49b1-8c02-454dfaa65e3d" valueTypeId="b0328cb6-dede-43b2-bf67-10993ded80e6"/>
+    <valueManagerType typeId="327618f6-edd5-4cd7-ab95-ad329548505a" valueTypeId="53940026-2fd1-4658-a689-35633ccd1937"/>
+    <valueKeyType typeId="23b25603-dcbf-4ff8-8f9f-5317b5374341" valueTypeId="23e7a204-6b13-4115-bd43-ac7af2e3edca"/>
+  </producedTypes>
+  <name>ИспользоватьРанги</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать ранги</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

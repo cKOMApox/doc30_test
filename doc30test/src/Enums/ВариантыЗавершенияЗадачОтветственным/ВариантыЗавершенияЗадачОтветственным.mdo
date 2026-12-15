@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="df4032db-1dea-45de-9a21-13d3157dbcfc">
+  <producedTypes>
+    <refType typeId="aaa4cd19-026a-4f37-8f2a-8f3d8f0c62cd" valueTypeId="13529cce-8220-4a5b-9381-6abb2194b4f2"/>
+    <listType typeId="7c16df1c-3ecf-4acf-9bc1-d76a3ffff65a" valueTypeId="2b361734-0685-4d13-8ff8-0d44488450d0"/>
+    <managerType typeId="ef86a7f8-9af9-4167-a8bf-421ae404001d" valueTypeId="a64a0522-62eb-4511-bd88-16679d617e6e"/>
+  </producedTypes>
+  <name>ВариантыЗавершенияЗадачОтветственным</name>
+  <synonym>
+    <key>ru</key>
+    <value>Варианты завершения задач ответственным</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="bbc563e6-ceea-4eba-838b-c643f58e8f39">
+    <name>НезависимоОтСоисполнителей</name>
+    <synonym>
+      <key>ru</key>
+      <value>Независимо от соисполнителей</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="5403c6bd-0e34-443e-ac1e-9144be4ce4a5">
+    <name>ПослеСоисполнителей</name>
+    <synonym>
+      <key>ru</key>
+      <value>После соисполнителей</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2098f1b9-be8f-4222-b7a5-561bb477ebb6">
+  <name>ДобавлениеИзменениеНастроекОбработкиОбъектов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Добавление и изменение настроек обработки объектов</value>
+  </synonym>
+</mdclass:Role>

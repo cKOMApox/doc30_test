@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4fef4782-40e1-403f-b84b-6a820ca18b8c">
+  <name>МК_ВиджетОтсутствия</name>
+  <synonym>
+    <key>ru</key>
+    <value>М к виджет отсутствия</value>
+  </synonym>
+</mdclass:CommonPicture>

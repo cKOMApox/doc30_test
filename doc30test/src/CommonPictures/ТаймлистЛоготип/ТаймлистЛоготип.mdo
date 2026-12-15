@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d23f35b4-7bf1-419b-a949-a01fa441406c">
+  <name>ТаймлистЛоготип</name>
+  <synonym>
+    <key>ru</key>
+    <value>Таймлист логотип</value>
+  </synonym>
+  <availabilityForChoice>true</availabilityForChoice>
+</mdclass:CommonPicture>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5b022cc2-4ace-4017-8ddb-1fe61ace7419">
+  <name>ОбменСАрхивомТранспорт</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обмен с 1С:Архивом транспорт</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

@@ -1,0 +1,628 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form:Form xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:form="http://g5.1c.ru/v8/dt/form" xmlns:schema="http://g5.1c.ru/v8/dt/data-composition-system/schema">
+  <items xsi:type="form:FormGroup">
+    <name>СписокКомпоновщикНастроекПользовательскиеНастройки</name>
+    <id>1</id>
+    <visible>true</visible>
+    <enabled>true</enabled>
+    <userVisible>
+      <common>true</common>
+    </userVisible>
+    <title>
+      <key>ru</key>
+      <value>User settings group</value>
+    </title>
+    <verticalStretch>false</verticalStretch>
+    <extendedTooltip>
+      <name>СписокКомпоновщикНастроекПользовательскиеНастройкиРасширеннаяПодсказка</name>
+      <id>2</id>
+      <type>Label</type>
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <extInfo xsi:type="form:LabelDecorationExtInfo">
+        <horizontalAlign>Left</horizontalAlign>
+      </extInfo>
+    </extendedTooltip>
+    <type>UsualGroup</type>
+    <extInfo xsi:type="form:UsualGroupExtInfo">
+      <group>Vertical</group>
+      <representation>WeakSeparation</representation>
+      <showLeftMargin>true</showLeftMargin>
+      <united>true</united>
+      <throughAlign>Auto</throughAlign>
+      <currentRowUse>Auto</currentRowUse>
+    </extInfo>
+  </items>
+  <items xsi:type="form:Table">
+    <name>Список</name>
+    <id>3</id>
+    <visible>true</visible>
+    <enabled>true</enabled>
+    <userVisible>
+      <common>true</common>
+    </userVisible>
+    <dataPath xsi:type="form:DataPath">
+      <segments>Список</segments>
+    </dataPath>
+    <defaultItem>true</defaultItem>
+    <titleLocation>None</titleLocation>
+    <items xsi:type="form:FormField">
+      <name>Наименование</name>
+      <id>16</id>
+      <visible>true</visible>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <dataPath xsi:type="form:DataPath">
+        <segments>Список.Наименование</segments>
+      </dataPath>
+      <defaultItem>true</defaultItem>
+      <extendedTooltip>
+        <name>НаименованиеРасширеннаяПодсказка</name>
+        <id>18</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <contextMenu>
+        <name>НаименованиеКонтекстноеМеню</name>
+        <id>17</id>
+        <autoFill>true</autoFill>
+      </contextMenu>
+      <type>LabelField</type>
+      <editMode>Enter</editMode>
+      <showInHeader>true</showInHeader>
+      <headerHorizontalAlign>Left</headerHorizontalAlign>
+      <showInFooter>true</showInFooter>
+      <extInfo xsi:type="form:LabelFieldExtInfo">
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+      </extInfo>
+    </items>
+    <commandBarLocation>None</commandBarLocation>
+    <autoCommandBar>
+      <name>СписокКоманднаяПанель</name>
+      <id>5</id>
+      <horizontalAlign>Left</horizontalAlign>
+    </autoCommandBar>
+    <searchStringAddition>
+      <name>СписокСтрокаПоиска</name>
+      <id>7</id>
+      <extendedTooltip>
+        <name>СписокСтрокаПоискаРасширеннаяПодсказка</name>
+        <id>9</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <contextMenu>
+        <name>СписокСтрокаПоискаКонтекстноеМеню</name>
+        <id>8</id>
+        <autoFill>true</autoFill>
+      </contextMenu>
+      <source>Список</source>
+      <extInfo xsi:type="form:SearchStringAdditionExtInfo">
+        <autoMaxWidth>true</autoMaxWidth>
+      </extInfo>
+    </searchStringAddition>
+    <viewStatusAddition>
+      <name>СписокСостояниеПросмотра</name>
+      <id>10</id>
+      <extendedTooltip>
+        <name>СписокСостояниеПросмотраРасширеннаяПодсказка</name>
+        <id>12</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <contextMenu>
+        <name>СписокСостояниеПросмотраКонтекстноеМеню</name>
+        <id>11</id>
+        <autoFill>true</autoFill>
+      </contextMenu>
+      <type>ViewStatusAddition</type>
+      <source>Список</source>
+      <extInfo xsi:type="form:ViewStatusAdditionExtInfo">
+        <autoMaxWidth>true</autoMaxWidth>
+      </extInfo>
+    </viewStatusAddition>
+    <searchControlAddition>
+      <name>СписокУправлениеПоиском</name>
+      <id>13</id>
+      <extendedTooltip>
+        <name>СписокУправлениеПоискомРасширеннаяПодсказка</name>
+        <id>15</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <contextMenu>
+        <name>СписокУправлениеПоискомКонтекстноеМеню</name>
+        <id>14</id>
+        <autoFill>true</autoFill>
+      </contextMenu>
+      <type>SearchControlAddition</type>
+      <source>Список</source>
+      <extInfo xsi:type="form:SearchControlAdditionExtInfo">
+        <autoMaxWidth>true</autoMaxWidth>
+      </extInfo>
+    </searchControlAddition>
+    <extendedTooltip>
+      <name>СписокРасширеннаяПодсказка</name>
+      <id>6</id>
+      <type>Label</type>
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <extInfo xsi:type="form:LabelDecorationExtInfo">
+        <horizontalAlign>Left</horizontalAlign>
+      </extInfo>
+    </extendedTooltip>
+    <contextMenu>
+      <name>СписокКонтекстноеМеню</name>
+      <id>4</id>
+      <autoFill>true</autoFill>
+    </contextMenu>
+    <changeRowSet>true</changeRowSet>
+    <changeRowOrder>true</changeRowOrder>
+    <autoMaxWidth>true</autoMaxWidth>
+    <autoMaxHeight>true</autoMaxHeight>
+    <autoMaxRowsCount>true</autoMaxRowsCount>
+    <selectionMode>MultiRow</selectionMode>
+    <header>true</header>
+    <headerHeight>1</headerHeight>
+    <footerHeight>1</footerHeight>
+    <horizontalScrollBar>AutoUse</horizontalScrollBar>
+    <verticalScrollBar>AutoUse</verticalScrollBar>
+    <horizontalLines>true</horizontalLines>
+    <verticalLines>true</verticalLines>
+    <useAlternationRowColor>true</useAlternationRowColor>
+    <searchOnInput>Auto</searchOnInput>
+    <initialListView>Auto</initialListView>
+    <initialTreeView>ExpandTopLevel</initialTreeView>
+    <horizontalStretch>true</horizontalStretch>
+    <verticalStretch>true</verticalStretch>
+    <enableStartDrag>true</enableStartDrag>
+    <enableDrag>true</enableDrag>
+    <fileDragMode>AsFileRef</fileDragMode>
+    <rowPictureDataPath xsi:type="form:DataPath">
+      <segments>Список.DefaultPicture</segments>
+    </rowPictureDataPath>
+    <extInfo xsi:type="form:DynamicListTableExtInfo">
+      <autoRefreshPeriod>60</autoRefreshPeriod>
+      <period>
+        <startDate>0001-01-01T00:00:00</startDate>
+        <endDate>0001-01-01T00:00:00</endDate>
+      </period>
+      <topLevelParent xsi:type="core:UndefinedValue"/>
+      <showRoot>true</showRoot>
+      <allowGettingCurrentRowURL>true</allowGettingCurrentRowURL>
+      <userSettingsGroup>СписокКомпоновщикНастроекПользовательскиеНастройки</userSettingsGroup>
+    </extInfo>
+  </items>
+  <autoCommandBar>
+    <name>ФормаКоманднаяПанель</name>
+    <id>-1</id>
+    <horizontalAlign>Left</horizontalAlign>
+    <autoFill>true</autoFill>
+  </autoCommandBar>
+  <handlers>
+    <event>OnCreateAtServer</event>
+    <name>ПриСозданииНаСервере</name>
+  </handlers>
+  <saveWindowSettings>true</saveWindowSettings>
+  <autoTitle>true</autoTitle>
+  <autoUrl>true</autoUrl>
+  <group>Vertical</group>
+  <autoFillCheck>true</autoFillCheck>
+  <allowFormCustomize>true</allowFormCustomize>
+  <enabled>true</enabled>
+  <showTitle>true</showTitle>
+  <showCloseButton>true</showCloseButton>
+  <attributes>
+    <name>Список</name>
+    <id>1</id>
+    <valueType>
+      <types>DynamicList</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+    <main>true</main>
+    <extInfo xsi:type="form:DynamicListExtInfo">
+      <queryText>ВЫБРАТЬ 
+       ВидыЗадач.Ссылка, 
+       ВидыЗадач.ПометкаУдаления, 
+       ВидыЗадач.Наименование, 
+       ВидыЗадач.ВидДействияИсполнителя, 
+       ВидыЗадач.ВидДействияПроверяющего, 
+       ВидыЗадач.ВидУчастникаИсполнитель, 
+       ВидыЗадач.ВидУчастникаОтветственный, 
+       ВидыЗадач.ВидУчастникаПроверяющий, 
+       ВидыЗадач.ДоступенДляВыбора, 
+       ВидыЗадач.ЗаголовокКомандыПодобратьИсполнителей, 
+       ВидыЗадач.ЗаголовокКомандыПодобратьИсполнителейЯзык1, 
+       ВидыЗадач.ЗаголовокКомандыПодобратьИсполнителейЯзык2, 
+       ВидыЗадач.ЗаголовокСпискаВыбранныхУчастников, 
+       ВидыЗадач.ЗаголовокСпискаВыбранныхУчастниковЯзык1, 
+       ВидыЗадач.ЗаголовокСпискаВыбранныхУчастниковЯзык2, 
+       ВидыЗадач.ЗаголовокФормыВыбораИсполнителей, 
+       ВидыЗадач.ЗаголовокФормыВыбораИсполнителейЯзык1, 
+       ВидыЗадач.ЗаголовокФормыВыбораИсполнителейЯзык2, 
+       ВидыЗадач.ЗакрыватьПодзадачи, 
+       ВидыЗадач.НаборСостояний, 
+       ВидыЗадач.РезультатЗадачиИсполнено, 
+       ВидыЗадач.РезультатИсполнителяВыполнена, 
+       ВидыЗадач.РезультатПроверяющегоВозвращеноНаДоработку, 
+       ВидыЗадач.РезультатПроверяющегоПроверено, 
+       ВидыЗадач.СостояниеЗадачиВРаботе, 
+       ВидыЗадач.СостояниеЗадачиЗакрыта, 
+       ВидыЗадач.СостояниеЗадачиНаПроверке, 
+       ВидыЗадач.СостояниеЗадачиНовая, 
+       ВидыЗадач.СостояниеЗадачиОтложена, 
+       ВидыЗадач.СостояниеЗадачиОтменена, 
+       ВидыЗадач.СостояниеЗадачиЧерновик, 
+       ВидыЗадач.СостояниеУчастниковВозвращеноНаДоработку, 
+       ВидыЗадач.СостояниеУчастниковВРаботе, 
+       ВидыЗадач.СостояниеУчастниковВыполнена, 
+       ВидыЗадач.СостояниеУчастниковНаПроверке, 
+       ВидыЗадач.СостояниеУчастниковНовая, 
+       ВидыЗадач.СостояниеУчастниковОжидаетПроверки, 
+       ВидыЗадач.СостояниеУчастниковОтменена, 
+       ВидыЗадач.СостояниеУчастниковПроверено, 
+       ВидыЗадач.ТерминНаправилНаИсполнениеЖенский, 
+       ВидыЗадач.ТерминНаправилНаИсполнениеЖенскийЯзык1, 
+       ВидыЗадач.ТерминНаправилНаИсполнениеЖенскийЯзык2, 
+       ВидыЗадач.ТерминНаправилНаИсполнениеМужской, 
+       ВидыЗадач.ТерминНаправилНаИсполнениеМужскойЯзык1, 
+       ВидыЗадач.ТерминНаправилНаИсполнениеМужскойЯзык2, 
+       ВидыЗадач.ТерминНаправитьНаИсполнение, 
+       ВидыЗадач.ТерминНаправитьНаИсполнениеЯзык1, 
+       ВидыЗадач.ТерминНаправитьНаИсполнениеЯзык2, 
+       ВидыЗадач.ТерминНаправленаНаИсполнение, 
+       ВидыЗадач.ТерминНаправленаНаИсполнениеЯзык1, 
+       ВидыЗадач.ТерминНаправленаНаИсполнениеЯзык2, 
+       ВидыЗадач.ТерминНеНаправленаНаИсполнение, 
+       ВидыЗадач.ТерминНеНаправленаНаИсполнениеЯзык1, 
+       ВидыЗадач.ТерминНеНаправленаНаИсполнениеЯзык2, 
+       ВидыЗадач.ШаблонЗаголовка, 
+       ВидыЗадач.ШаблонЗаголовкаЯзык1, 
+       ВидыЗадач.ШаблонЗаголовкаЯзык2, 
+       ВидыЗадач.НаименованиеЯзык1, 
+       ВидыЗадач.НаименованиеЯзык2, 
+       ВидыЗадач.ВидыДействий.*, 
+       ВидыЗадач.Предопределенный, 
+       ВидыЗадач.ИмяПредопределенныхДанных
+ ИЗ 
+       Справочник.ВидыЗадач
+ КАК 
+       ВидыЗадач</queryText>
+      <mainTable>Catalog.ВидыЗадач</mainTable>
+      <dynamicDataRead>true</dynamicDataRead>
+      <autoFillAvailableFields>true</autoFillAvailableFields>
+      <customQuery>true</customQuery>
+      <autoSaveUserSettings>true</autoSaveUserSettings>
+      <getInvisibleFieldPresentations>true</getInvisibleFieldPresentations>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>РезультатЗадачиИсполненоОтрицательно</dataPath>
+        <field>РезультатЗадачиИсполненоОтрицательно</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>РезультатЗадачиИсполненоСЗамечаниями</dataPath>
+        <field>РезультатЗадачиИсполненоСЗамечаниями</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>РезультатИсполнителяВыполненаОтрицательно</dataPath>
+        <field>РезультатИсполнителяВыполненаОтрицательно</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>РезультатИсполнителяВыполненаСЗамечаниями</dataPath>
+        <field>РезультатИсполнителяВыполненаСЗамечаниями</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СостояниеЗадачиЗакрытаОтрицательно</dataPath>
+        <field>СостояниеЗадачиЗакрытаОтрицательно</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СостояниеЗадачиЗакрытаСЗамечаниями</dataPath>
+        <field>СостояниеЗадачиЗакрытаСЗамечаниями</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СостояниеУчастниковВыполненаОтрицательно</dataPath>
+        <field>СостояниеУчастниковВыполненаОтрицательно</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СостояниеУчастниковВыполненаСЗамечаниями</dataPath>
+        <field>СостояниеУчастниковВыполненаСЗамечаниями</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СостояниеУчастниковОжидаетПроверкиОтрицательно</dataPath>
+        <field>СостояниеУчастниковОжидаетПроверкиОтрицательно</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СостояниеУчастниковОжидаетПроверкиСЗамечаниями</dataPath>
+        <field>СостояниеУчастниковОжидаетПроверкиСЗамечаниями</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaNestedDataSet">
+        <dataPath>ВидыДействий</dataPath>
+        <field>ВидыДействий</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Ссылка</dataPath>
+        <field>Ссылка</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ПометкаУдаления</dataPath>
+        <field>ПометкаУдаления</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Наименование</dataPath>
+        <field>Наименование</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ВидДействияИсполнителя</dataPath>
+        <field>ВидДействияИсполнителя</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ВидДействияПроверяющего</dataPath>
+        <field>ВидДействияПроверяющего</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ВидУчастникаИсполнитель</dataPath>
+        <field>ВидУчастникаИсполнитель</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ВидУчастникаОтветственный</dataPath>
+        <field>ВидУчастникаОтветственный</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ВидУчастникаПроверяющий</dataPath>
+        <field>ВидУчастникаПроверяющий</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ДоступенДляВыбора</dataPath>
+        <field>ДоступенДляВыбора</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ЗаголовокКомандыПодобратьИсполнителей</dataPath>
+        <field>ЗаголовокКомандыПодобратьИсполнителей</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ЗаголовокКомандыПодобратьИсполнителейЯзык1</dataPath>
+        <field>ЗаголовокКомандыПодобратьИсполнителейЯзык1</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ЗаголовокКомандыПодобратьИсполнителейЯзык2</dataPath>
+        <field>ЗаголовокКомандыПодобратьИсполнителейЯзык2</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ЗаголовокСпискаВыбранныхУчастников</dataPath>
+        <field>ЗаголовокСпискаВыбранныхУчастников</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ЗаголовокСпискаВыбранныхУчастниковЯзык1</dataPath>
+        <field>ЗаголовокСпискаВыбранныхУчастниковЯзык1</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ЗаголовокСпискаВыбранныхУчастниковЯзык2</dataPath>
+        <field>ЗаголовокСпискаВыбранныхУчастниковЯзык2</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ЗаголовокФормыВыбораИсполнителей</dataPath>
+        <field>ЗаголовокФормыВыбораИсполнителей</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ЗаголовокФормыВыбораИсполнителейЯзык1</dataPath>
+        <field>ЗаголовокФормыВыбораИсполнителейЯзык1</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ЗаголовокФормыВыбораИсполнителейЯзык2</dataPath>
+        <field>ЗаголовокФормыВыбораИсполнителейЯзык2</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ЗакрыватьПодзадачи</dataPath>
+        <field>ЗакрыватьПодзадачи</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>НаборСостояний</dataPath>
+        <field>НаборСостояний</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>РезультатЗадачиИсполнено</dataPath>
+        <field>РезультатЗадачиИсполнено</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>РезультатИсполнителяВыполнена</dataPath>
+        <field>РезультатИсполнителяВыполнена</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>РезультатПроверяющегоВозвращеноНаДоработку</dataPath>
+        <field>РезультатПроверяющегоВозвращеноНаДоработку</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>РезультатПроверяющегоПроверено</dataPath>
+        <field>РезультатПроверяющегоПроверено</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СостояниеЗадачиВРаботе</dataPath>
+        <field>СостояниеЗадачиВРаботе</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СостояниеЗадачиЗакрыта</dataPath>
+        <field>СостояниеЗадачиЗакрыта</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СостояниеЗадачиНаПроверке</dataPath>
+        <field>СостояниеЗадачиНаПроверке</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СостояниеЗадачиНовая</dataPath>
+        <field>СостояниеЗадачиНовая</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СостояниеЗадачиОтложена</dataPath>
+        <field>СостояниеЗадачиОтложена</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СостояниеЗадачиОтменена</dataPath>
+        <field>СостояниеЗадачиОтменена</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СостояниеЗадачиЧерновик</dataPath>
+        <field>СостояниеЗадачиЧерновик</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СостояниеУчастниковВозвращеноНаДоработку</dataPath>
+        <field>СостояниеУчастниковВозвращеноНаДоработку</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СостояниеУчастниковВРаботе</dataPath>
+        <field>СостояниеУчастниковВРаботе</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СостояниеУчастниковВыполнена</dataPath>
+        <field>СостояниеУчастниковВыполнена</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СостояниеУчастниковНаПроверке</dataPath>
+        <field>СостояниеУчастниковНаПроверке</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СостояниеУчастниковНовая</dataPath>
+        <field>СостояниеУчастниковНовая</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СостояниеУчастниковОжидаетПроверки</dataPath>
+        <field>СостояниеУчастниковОжидаетПроверки</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СостояниеУчастниковОтменена</dataPath>
+        <field>СостояниеУчастниковОтменена</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>СостояниеУчастниковПроверено</dataPath>
+        <field>СостояниеУчастниковПроверено</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ТерминНаправилНаИсполнениеЖенский</dataPath>
+        <field>ТерминНаправилНаИсполнениеЖенский</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ТерминНаправилНаИсполнениеЖенскийЯзык1</dataPath>
+        <field>ТерминНаправилНаИсполнениеЖенскийЯзык1</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ТерминНаправилНаИсполнениеЖенскийЯзык2</dataPath>
+        <field>ТерминНаправилНаИсполнениеЖенскийЯзык2</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ТерминНаправилНаИсполнениеМужской</dataPath>
+        <field>ТерминНаправилНаИсполнениеМужской</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ТерминНаправилНаИсполнениеМужскойЯзык1</dataPath>
+        <field>ТерминНаправилНаИсполнениеМужскойЯзык1</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ТерминНаправилНаИсполнениеМужскойЯзык2</dataPath>
+        <field>ТерминНаправилНаИсполнениеМужскойЯзык2</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ТерминНаправитьНаИсполнение</dataPath>
+        <field>ТерминНаправитьНаИсполнение</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ТерминНаправитьНаИсполнениеЯзык1</dataPath>
+        <field>ТерминНаправитьНаИсполнениеЯзык1</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ТерминНаправитьНаИсполнениеЯзык2</dataPath>
+        <field>ТерминНаправитьНаИсполнениеЯзык2</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ТерминНаправленаНаИсполнение</dataPath>
+        <field>ТерминНаправленаНаИсполнение</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ТерминНаправленаНаИсполнениеЯзык1</dataPath>
+        <field>ТерминНаправленаНаИсполнениеЯзык1</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ТерминНаправленаНаИсполнениеЯзык2</dataPath>
+        <field>ТерминНаправленаНаИсполнениеЯзык2</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ТерминНеНаправленаНаИсполнение</dataPath>
+        <field>ТерминНеНаправленаНаИсполнение</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ТерминНеНаправленаНаИсполнениеЯзык1</dataPath>
+        <field>ТерминНеНаправленаНаИсполнениеЯзык1</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ТерминНеНаправленаНаИсполнениеЯзык2</dataPath>
+        <field>ТерминНеНаправленаНаИсполнениеЯзык2</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ШаблонЗаголовка</dataPath>
+        <field>ШаблонЗаголовка</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ШаблонЗаголовкаЯзык1</dataPath>
+        <field>ШаблонЗаголовкаЯзык1</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ШаблонЗаголовкаЯзык2</dataPath>
+        <field>ШаблонЗаголовкаЯзык2</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>НаименованиеЯзык1</dataPath>
+        <field>НаименованиеЯзык1</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>НаименованиеЯзык2</dataPath>
+        <field>НаименованиеЯзык2</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ВидыДействий.Ссылка</dataPath>
+        <field>ВидыДействий.Ссылка</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ВидыДействий.НомерСтроки</dataPath>
+        <field>ВидыДействий.НомерСтроки</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ВидыДействий.ВидДействия</dataPath>
+        <field>ВидыДействий.ВидДействия</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Предопределенный</dataPath>
+        <field>Предопределенный</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ИмяПредопределенныхДанных</dataPath>
+        <field>ИмяПредопределенныхДанных</field>
+      </fields>
+    </extInfo>
+  </attributes>
+  <commandInterface>
+    <navigationPanel/>
+    <commandBar/>
+  </commandInterface>
+  <extInfo xsi:type="form:DynamicListFormExtInfo"/>
+</form:Form>

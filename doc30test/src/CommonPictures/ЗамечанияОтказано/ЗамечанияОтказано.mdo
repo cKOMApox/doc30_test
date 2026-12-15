@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="15991820-991c-4199-a026-3ecbdc87ac4e">
+  <name>ЗамечанияОтказано</name>
+  <synonym>
+    <key>ru</key>
+    <value>Замечания отказано</value>
+  </synonym>
+</mdclass:CommonPicture>

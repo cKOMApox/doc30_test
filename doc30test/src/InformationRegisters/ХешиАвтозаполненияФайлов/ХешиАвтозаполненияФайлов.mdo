@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="42a26420-0e0c-4cae-ae7c-6f681645adfa">
+  <producedTypes>
+    <selectionType typeId="3ec9850e-5fa7-4b18-9f97-f60cb465dce1" valueTypeId="a5de6c8c-a740-4d72-af9b-ad51443374e6"/>
+    <listType typeId="7f044515-3dda-43b1-9332-4a81a1fa7d86" valueTypeId="7c650822-ba6c-4a8c-a7cf-a2a4da251c0d"/>
+    <managerType typeId="4f736271-8dbf-4005-b106-4739d6beb780" valueTypeId="8b326323-0641-4d2b-9b93-a6abd563e983"/>
+    <recordSetType typeId="a0a43c62-03ce-4aa3-b678-f3db818a52b6" valueTypeId="75bb57c4-5abf-4971-ad1b-da81e7d7a26e"/>
+    <recordKeyType typeId="0b64cd41-7356-463d-9116-bf0a5dc67198" valueTypeId="3945cbfb-be14-4b69-b8f9-8b266a8432a8"/>
+    <recordType typeId="09efea0b-8ffa-4a2c-b22b-9ebe72a56a3e" valueTypeId="e646a3e5-cbfb-4361-958a-f6244f53867e"/>
+    <recordManagerType typeId="f036325c-7bc8-4b00-8a8a-b8dc48ae3eec" valueTypeId="b77bee80-9844-4cbe-984b-6068d3d2a772"/>
+  </producedTypes>
+  <name>ХешиАвтозаполненияФайлов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Хеши автозаполнения файлов</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="31b65f31-e459-4d97-a23d-44486b8334c8">
+    <name>ХешСумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Хеш сумма</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ХешСуммаMD5</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </resources>
+  <dimensions uuid="4277a842-4930-4e8f-a416-7ddc5cb450b1">
+    <name>Файл</name>
+    <synonym>
+      <key>ru</key>
+      <value>Файл</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Файлы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

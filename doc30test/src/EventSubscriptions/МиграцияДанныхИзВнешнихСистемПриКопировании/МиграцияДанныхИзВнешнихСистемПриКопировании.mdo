@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8f83e36b-5038-4385-9335-07951cec5452">
+  <name>МиграцияДанныхИзВнешнихСистемПриКопировании</name>
+  <synonym>
+    <key>ru</key>
+    <value>Миграция данных из внешних систем при копировании</value>
+  </synonym>
+  <source>
+    <types>CatalogObject.ВерсииФайлов</types>
+    <types>CatalogObject.Проекты</types>
+    <types>CatalogObject.ДействияСогласования</types>
+    <types>DocumentObject.ЕженедельныйОтчет</types>
+    <types>CatalogObject.Резолюции</types>
+    <types>CatalogObject.ДействияУтверждения</types>
+    <types>CatalogObject.Мероприятия</types>
+    <types>CatalogObject.ДокументыПредприятия</types>
+    <types>DocumentObject.Задача</types>
+    <types>DocumentObject.ВходящееПисьмо</types>
+    <types>CatalogObject.ДействияПодписания</types>
+    <types>CatalogObject.СообщенияОбсуждений</types>
+    <types>DocumentObject.ДействиеЗадачи</types>
+    <types>DocumentObject.ЕжедневныйОтчет</types>
+    <types>CatalogObject.ПроектныеЗадачи</types>
+    <types>DocumentObject.ИсходящееПисьмо</types>
+    <types>CatalogObject.ВизыСогласования</types>
+    <types>CatalogObject.ДействияИсполнения</types>
+    <types>DocumentObject.Отсутствие</types>
+    <types>CatalogObject.Файлы</types>
+    <types>CatalogObject.ТомаХраненияФайлов</types>
+    <types>CatalogObject.ДействияРегистрации</types>
+    <types>DocumentObject.Бронь</types>
+    <types>CatalogObject.ДействияОзнакомления</types>
+    <types>BusinessProcessObject</types>
+    <types>TaskObject</types>
+  </source>
+  <event>OnCopy</event>
+  <handler>CommonModule.МиграцияДанныхИзВнешнихСистемСервер.МиграцияДанныхИзВнешнихСистемПриКопированииПриКопировании</handler>
+</mdclass:EventSubscription>

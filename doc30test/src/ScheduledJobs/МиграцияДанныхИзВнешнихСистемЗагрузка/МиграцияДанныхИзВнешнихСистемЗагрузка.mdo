@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2faa2f65-1c84-4a05-8693-d4de18e86f4e">
+  <name>МиграцияДанныхИзВнешнихСистемЗагрузка</name>
+  <synonym>
+    <key>ru</key>
+    <value>Миграция с предыдущей версии. Загрузка</value>
+  </synonym>
+  <methodName>CommonModule.МиграцияДанныхИзВнешнихСистемСервер.РегламентнаяЗагрузка</methodName>
+  <key>1</key>
+  <predefined>true</predefined>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

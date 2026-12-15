@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="114808cd-eff1-4fdd-a400-f626e8b89c28">
+  <producedTypes>
+    <managerType typeId="46032a90-9b0a-46ad-98bc-6ee4a3c061d2" valueTypeId="02249a42-0044-4685-9f87-9887679379d2"/>
+    <valueManagerType typeId="5fbc681d-e852-4e19-8484-4d30a194b3f2" valueTypeId="ddf56690-2ee9-4417-8ea3-e8568248c6c3"/>
+    <valueKeyType typeId="659a9dc9-6447-4229-9bfd-a4e3712877cf" valueTypeId="aa09fab2-a59d-4e4d-b104-6461c965f6bc"/>
+  </producedTypes>
+  <name>ИспользуетсяРаспознаваниеТаймлист</name>
+  <synonym>
+    <key>ru</key>
+    <value>Распознавать аудио- и видеофайлы с помощью Таймлист</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

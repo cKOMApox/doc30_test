@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fdbf8ae1-1e9b-4384-a368-fbafa85d7df0">
+  <producedTypes>
+    <managerType typeId="b1bbe096-717a-4a91-a1b0-df18d096bd7c" valueTypeId="cd2bf59b-7eab-4eb9-98c7-b8fa3fe5328b"/>
+    <valueManagerType typeId="5af67d5a-4093-43bc-9a8b-25f6c48912aa" valueTypeId="d1799001-4575-418f-b938-e81c9ac586c2"/>
+    <valueKeyType typeId="d9ab5a04-fd56-4c39-9906-0273e77e928c" valueTypeId="085253d5-1460-450c-85be-b3eeb767487e"/>
+  </producedTypes>
+  <name>ПереходКаталог</name>
+  <synonym>
+    <key>ru</key>
+    <value>Переход каталог</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>250</length>
+    </stringQualifiers>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

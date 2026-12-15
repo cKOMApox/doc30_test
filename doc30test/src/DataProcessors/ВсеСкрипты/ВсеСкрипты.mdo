@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3646fe4d-f1d5-4928-aaef-359588eab6ce">
+  <producedTypes>
+    <objectType typeId="801213ad-3fcd-4e4a-88d9-d4b2319c6788" valueTypeId="7d4605c7-87dd-48d5-9dab-1779bcad36fa"/>
+    <managerType typeId="1930a972-e1f2-4984-820f-d3e606b75e3a" valueTypeId="243a0cd7-7e4e-457b-9b36-ecb3d324e5e9"/>
+  </producedTypes>
+  <name>ВсеСкрипты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Все скрипты</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ВсеСкрипты.Form.ВсеСкрипты</defaultForm>
+  <forms uuid="c4fde914-f011-49c0-a3ce-901f603fdf38">
+    <name>ВсеСкрипты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Все скрипты</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

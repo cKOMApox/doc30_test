@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5120f644-1537-4677-837b-26c0329c8e2a">
+  <name>ЧтениеРеестров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Чтение реестров</value>
+  </synonym>
+</mdclass:Role>

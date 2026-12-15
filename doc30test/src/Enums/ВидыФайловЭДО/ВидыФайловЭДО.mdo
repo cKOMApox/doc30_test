@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ed85c19e-6e34-440a-b5ae-7137eb9bbe7d">
+  <producedTypes>
+    <refType typeId="92c5046b-8444-4fa1-9d4e-82f8a600266c" valueTypeId="f2dec78a-4b7b-41ac-9f9a-2a3516194ecc"/>
+    <listType typeId="42ec89b9-c48a-4a65-a43a-8a8f4edc7852" valueTypeId="b81a0e71-74f5-4139-9b36-27cc359df41b"/>
+    <managerType typeId="654529bb-41c5-46b2-96ac-956e0c775a5f" valueTypeId="171df08a-4531-42aa-b7c4-1c9b7370009b"/>
+  </producedTypes>
+  <name>ВидыФайловЭДО</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды файлов ЭДО</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="d7210209-17c6-44ad-be01-188a0b58d799">
+    <name>ОтправленныйФайл</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отправленный файл</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="6a0acfaf-d258-455c-85f6-baf2440758be">
+    <name>ФайлСтаройКонцепции</name>
+    <synonym>
+      <key>ru</key>
+      <value>Файл старой концепции</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="aeeb89a8-e64a-45dd-a81d-e269652a6d97">
+  <producedTypes>
+    <refType typeId="46dce4db-2bc9-4fc2-ae8c-e7ddb210339e" valueTypeId="40ddd143-3737-47bd-ac87-5e2acba17c41"/>
+    <listType typeId="2b77407d-34ce-4649-bb91-8a6fef32a2bc" valueTypeId="d11aa2f2-0d07-4c66-8e9e-9879125cc1e5"/>
+    <managerType typeId="b98000bf-8053-4834-8ee1-4eb9dcafd536" valueTypeId="558607ad-3803-4706-bcb8-78b7d1cacd8b"/>
+  </producedTypes>
+  <name>ИтоговыйФорматФайлаСоШтампомЭП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Итоговый формат файла со штампом ЭП</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="c45ddbd0-eb7c-4219-8724-f02eb1e2214e">
+    <name>PDFA</name>
+    <synonym>
+      <key>ru</key>
+      <value>PDF/A</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="021b45fb-4c76-4c5c-bc3e-c7ffdb4d0cb7">
+    <name>Оригинальный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оригинальный</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

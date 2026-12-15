@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="14f3d676-398d-4855-a8c9-be49ed1cc165">
+  <producedTypes>
+    <refType typeId="b04b8bb0-3aef-4bb2-81d4-462fa5f235a9" valueTypeId="347722fe-a170-48c8-80a0-2f22e545a292"/>
+    <listType typeId="965a039e-5e38-446a-8f26-d6429c0d0305" valueTypeId="fd1795a0-6479-4da7-bff9-cc9c5a1e23d0"/>
+    <managerType typeId="727abf1e-86e0-4566-ae76-811fecc135da" valueTypeId="acca1547-372c-49d4-8932-36fb0c70d930"/>
+  </producedTypes>
+  <name>ТипыРеестров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы реестров</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="d1033309-135e-411e-b9e2-18a19673d0c8">
+    <name>ВсеЗадачи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Все задачи</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="5731be25-0d46-422f-9d8c-4d6ec23c29d7">
+    <name>ЗадачиМне</name>
+    <synonym>
+      <key>ru</key>
+      <value>Задачи мне</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="437c0c61-6499-4506-be86-466d515413e9">
+    <name>ЗадачиОтМеня</name>
+    <synonym>
+      <key>ru</key>
+      <value>Задачи от меня</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7cf0fa3c-8a96-4502-8447-e9d3a46ef89d">
+    <name>ЗадачиПодразделения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Задачи подразделения</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="34acfb5b-440b-4fd5-8392-0a1adb6f7907">
+    <name>ЗадачиПодразделенияБезРуководителя</name>
+    <synonym>
+      <key>ru</key>
+      <value>Задачи подразделения без руководителя</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ca1567ed-5e57-47e2-947f-4a037a926a14">
+    <name>ЗадачиПодчиненных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Задачи подчиненных</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="aaa555b2-43d9-4cfa-80e4-08aa15d25f65">
+    <name>ЗадачиПоПроектам</name>
+    <synonym>
+      <key>ru</key>
+      <value>Задачи по проектам</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d1d8ca93-f453-4e00-9a4f-e28414afee03">
+    <name>ЗадачиПроекта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Задачи проекта</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a2be9659-a649-43b3-a007-c79d84f4ca7a">
+    <name>Реестр</name>
+    <synonym>
+      <key>ru</key>
+      <value>Реестр</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1049cae9-9aac-40cd-a1db-77ced9f9fc4e">
+  <name>ОтветственныйИсполнитель</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ответственный исполнитель</value>
+  </synonym>
+</mdclass:CommonPicture>

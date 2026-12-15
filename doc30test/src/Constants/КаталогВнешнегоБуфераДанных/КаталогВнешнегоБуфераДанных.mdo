@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="39ea4d44-98be-415b-b7d6-0901ecfa7b1c">
+  <producedTypes>
+    <managerType typeId="eeccaf1d-0968-4648-8e6e-f294c96bf1c4" valueTypeId="18848e64-c7b5-4ce7-a7b9-658de5417b43"/>
+    <valueManagerType typeId="e535d14e-f938-4e99-9ba0-f695a1554f3d" valueTypeId="27e58dad-fe64-4b64-ab85-058efd930c7a"/>
+    <valueKeyType typeId="7ab66fce-c962-48b4-8091-826b0985b400" valueTypeId="fd48ec66-cc23-4891-b970-dfe5993c7e54"/>
+  </producedTypes>
+  <name>КаталогВнешнегоБуфераДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Каталог внешнего буфера данных</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers/>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

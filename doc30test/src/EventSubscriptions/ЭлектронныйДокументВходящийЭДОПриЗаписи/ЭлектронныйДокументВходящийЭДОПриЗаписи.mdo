@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a98cd6e4-9255-44b4-b976-fb297551d0fd">
+  <name>ЭлектронныйДокументВходящийЭДОПриЗаписи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Электронный документ входящий ЭДО при записи</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.ЭлектронныйДокументВходящийЭДО</types>
+  </source>
+  <event>OnWrite</event>
+  <handler>CommonModule.ОбменЭДОДокументооборот.ЭлектронныйДокументВходящийЭДОПриЗаписи</handler>
+</mdclass:EventSubscription>

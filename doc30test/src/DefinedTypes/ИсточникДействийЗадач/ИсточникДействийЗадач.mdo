@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="50d41708-df23-45fe-b0e8-c0eb6b381b28">
+  <producedTypes>
+    <containerType typeId="d5b86185-e222-4a64-9081-8411818c2a22" valueTypeId="a7316daf-d2b7-4819-88fe-ab2471f543c2"/>
+  </producedTypes>
+  <name>ИсточникДействийЗадач</name>
+  <synonym>
+    <key>ru</key>
+    <value>Источник действий задач</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.ДействияОзнакомления</types>
+    <types>TaskRef.ЗадачаИсполнителя</types>
+  </type>
+</mdclass:DefinedType>

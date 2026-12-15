@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bbe5ef50-8663-46c9-bad7-7978d5be43ab">
+  <producedTypes>
+    <selectionType typeId="a2b71b24-4148-4afa-9b59-7de5a5723604" valueTypeId="8967a6e7-9214-409e-b5c7-d18ec0f37d10"/>
+    <listType typeId="81657445-cab5-4f04-9bc4-f077328cbe56" valueTypeId="a902001a-2615-4caf-83d7-0decd9601bc0"/>
+    <managerType typeId="8d7e091c-d930-4132-94b4-c589ea2600ce" valueTypeId="7eb87cde-7099-401e-89e7-0ab205729db7"/>
+    <recordSetType typeId="09ac8223-7932-4777-b694-ef8a1c0da579" valueTypeId="62956e0a-6cad-4663-ad67-cf20a8f23f78"/>
+    <recordKeyType typeId="ccedf8b5-6172-4823-a1fd-40860ce8897f" valueTypeId="05b10a12-1cb6-470d-aaa0-61c5938b13de"/>
+    <recordType typeId="f9d2b4d2-0b22-48a7-a98d-ba30ec946c08" valueTypeId="d5c68404-13cf-4625-97f2-38b250a15412"/>
+    <recordManagerType typeId="5c921ff7-8dd8-4335-90c1-cd4dcaededb1" valueTypeId="f8fa9968-17f8-4aff-9d85-abe6f3a23818"/>
+  </producedTypes>
+  <name>УведомленияОкном</name>
+  <synonym>
+    <key>ru</key>
+    <value>Уведомления окном</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Уведомление окном</value>
+  </recordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Уведомления окном</value>
+  </listPresentation>
+  <resources uuid="7067ab28-451c-4a76-80c1-b46712981b78">
+    <name>ВидУведомления</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид уведомления</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ВидыУведомленийПрограммы</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Вид уведомления программы</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="aa04ebe1-6054-4357-8804-bc07f493617d">
+    <name>КраткоеОписание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Краткое описание</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>300</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="6c9b608f-b22f-4897-aae3-214a63b30ee8">
+    <name>Объект</name>
+    <synonym>
+      <key>ru</key>
+      <value>Объект</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ОбъектУведомления</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Объект уведомления</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="8dd62a45-0d14-477d-8bcb-cfd71e05934e">
+    <name>Пользователь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пользователь</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="295297b7-b25c-43e4-9447-1d012a7a817c">
+    <name>Просмотрено</name>
+    <synonym>
+      <key>ru</key>
+      <value>Просмотрено</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </resources>
+  <resources uuid="8c8f6444-75d5-4cdf-9106-7afd71f6c09d">
+    <name>Расшифровывать</name>
+    <synonym>
+      <key>ru</key>
+      <value>Расшифровывать</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="9e581a55-dbe1-4d95-ad71-d03e360072a0">
+    <name>ОтборПользователь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отбор пользователь</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="79ef91f5-3196-46dd-ada8-17dd206f7f0c">
+    <name>Дата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="e0d407ad-aaf8-4806-a60f-3581b01355f1">
+    <name>Уведомление</name>
+    <synonym>
+      <key>ru</key>
+      <value>Уведомление</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УведомленияПрограммы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

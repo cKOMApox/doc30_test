@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="01eec306-6c75-4e89-b2a6-0a53329ca648">
+  <producedTypes>
+    <selectionType typeId="85b34050-88bd-445f-957c-0e7a4016f897" valueTypeId="63c82538-7df9-4ada-a923-332a981da1fc"/>
+    <listType typeId="6310ee0d-5a1b-469a-b77b-f5299dccceda" valueTypeId="1c0b0ac8-a24f-406d-b188-65fe7e5bcec9"/>
+    <managerType typeId="c90b2258-d61c-4a82-93e1-3365587d75c7" valueTypeId="961e9c06-29f0-41df-83bd-166fdc94dc30"/>
+    <recordSetType typeId="18bfea12-11ac-483a-a4fa-89de16f7ad9b" valueTypeId="227ec513-945e-4eba-b827-c7564b23a867"/>
+    <recordKeyType typeId="0dddf6c1-751e-4179-90dc-338965528aa5" valueTypeId="eb177275-9ee8-46ed-972b-d27311e1a14f"/>
+    <recordType typeId="70d96db0-b0fd-4a7e-ba81-03e43430b3e3" valueTypeId="a5c9e19e-831e-4903-94f3-965d554212d2"/>
+    <recordManagerType typeId="8289f5c8-8664-4eac-a12c-e66b869a1a9a" valueTypeId="4c47a81b-12cd-4c2b-b987-f0f70423431c"/>
+  </producedTypes>
+  <name>ИспользованиеРекомендованныхНастроек</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использование рекомендованных настроек</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.ИспользованиеРекомендованныхНастроек.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.ИспользованиеРекомендованныхНастроек.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="0cdc4a10-5b3d-43ce-8a34-374a6df3c1b2">
+    <name>ВерсияНастроек</name>
+    <synonym>
+      <key>ru</key>
+      <value>Версия настроек</value>
+    </synonym>
+    <type>
+      <types>UUID</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="3694f3ec-3070-466a-8fdb-abb3ac8e3509">
+    <name>ИмяФормы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Имя формы</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </attributes>
+  <dimensions uuid="be05206f-16b9-4e69-bfaf-20901801f9c6">
+    <name>СокращенноеИмяФормы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сокращенное имя формы</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>128</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="21bbe3d3-3811-4f05-aeb6-94565e67ec5f">
+    <name>КлючНазначенияИспользования</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ключ назначения использования</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>128</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="c9dfae5a-2b84-4c60-a8dd-442617733671">
+    <name>Пользователь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пользователь</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="4d4d95e9-20f3-46c7-91f6-f66476816a00">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="04674516-2835-41ab-bafe-5a309404cbb7">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

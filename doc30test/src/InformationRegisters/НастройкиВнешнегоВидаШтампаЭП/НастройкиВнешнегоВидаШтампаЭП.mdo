@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4c055fa0-7039-4d08-b04e-765babd8f252">
+  <producedTypes>
+    <selectionType typeId="574c821e-cc83-4da9-b6b1-6a963f377cdb" valueTypeId="15aa9b70-1400-4ce7-8905-7df52f7fb7a8"/>
+    <listType typeId="d1549c6d-cc5b-495d-80ab-2301373a2897" valueTypeId="c0b1b7b3-67c8-45dc-b4cd-37a5d247898f"/>
+    <managerType typeId="a0f54179-cf59-4f23-b5c9-b9cfe950c2ae" valueTypeId="e3d010c7-5882-4198-bd2e-81fd6ee70e9b"/>
+    <recordSetType typeId="0278ee68-75aa-446c-95a2-97443d833e2b" valueTypeId="41c36f5b-ef83-44c7-84ec-5e4ca3b6bb0f"/>
+    <recordKeyType typeId="586062b9-581f-470a-a585-d19ee03aa8a9" valueTypeId="33347d6c-89e7-4f90-a9f9-d2b2ef3707bd"/>
+    <recordType typeId="ab6e1434-8af8-4890-a80b-2de6715ee500" valueTypeId="bdc44681-188f-4550-8f02-509e50255c45"/>
+    <recordManagerType typeId="7c0cb52e-7fc5-458e-a064-ee699ec726cc" valueTypeId="76b2b354-3a0b-48b2-aa2f-b987f2ce164f"/>
+  </producedTypes>
+  <name>НастройкиВнешнегоВидаШтампаЭП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройки внешнего вида штампа ЭП</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="69524fc9-a09d-4a2f-bbc9-4183b434f508">
+    <name>ЗначениеПоля</name>
+    <synonym>
+      <key>ru</key>
+      <value>Значение поля</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <dimensions uuid="749c061e-d010-4988-ad2b-29fefc8ee71e">
+    <name>ИмяПоля</name>
+    <synonym>
+      <key>ru</key>
+      <value>Имя поля</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>255</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="0c0a783d-5875-4610-8acd-3b24c9483d05">
+    <name>НастройкаШтампа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройка штампа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

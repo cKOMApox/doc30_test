@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:StyleItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d7f3dc41-c436-4dbb-bb26-7a8b0c19b7ab">
+  <name>МК_ЦветТекстаАкцентнойКнопки</name>
+  <synonym>
+    <key>ru</key>
+    <value>МК цвет текста акцентной кнопки</value>
+  </synonym>
+  <value xsi:type="core:ColorValue">
+    <value xsi:type="core:ColorRef">
+      <color>Web.White</color>
+    </value>
+  </value>
+</mdclass:StyleItem>

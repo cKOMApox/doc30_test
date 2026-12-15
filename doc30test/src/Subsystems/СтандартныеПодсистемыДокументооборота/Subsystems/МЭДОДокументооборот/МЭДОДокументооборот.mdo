@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ddefd24e-4b52-4644-b719-ee0f6167f4ef">
+  <name>МЭДОДокументооборот</name>
+  <synonym>
+    <key>ru</key>
+    <value>МЭДО Документооборот</value>
+  </synonym>
+  <explanation>
+    <key>ru</key>
+    <value>Объекты, относящиеся к МЭДО, хотя бы частично, но имеющиеся только в Документообороте, разных версий</value>
+  </explanation>
+  <content>CommonModule.МЭДОДокументооборот</content>
+  <content>CommonModule.Делопроизводство</content>
+  <content>DataProcessor.НастройкаПрограммы</content>
+  <content>Catalog.СпособыДоставки</content>
+  <content>Catalog.Контрагенты</content>
+  <content>Catalog.Организации</content>
+  <content>InformationRegister.СвязиОбъектовИнтегрированныхСистем</content>
+  <content>InformationRegister.СлужебныеФайлыДокументов</content>
+  <content>CommonModule.РегламентныеЗаданияПереопределяемый</content>
+  <content>Catalog.ДокументыПредприятия</content>
+  <content>CommonModule.РаботаСЭП</content>
+  <content>InformationRegister.ДанныеДокументовПредприятия</content>
+  <content>CommonModule.УправлениеДоступомПереопределяемый</content>
+  <content>CommonModule.РаботаСФайламиВызовСервера</content>
+  <content>CommonModule.РаботаСКартинками</content>
+  <content>DefinedType.ОтметкиВремениКонстанты</content>
+  <content>DefinedType.ОтметкиВремениРегистры</content>
+  <content>DefinedType.ОтметкиВремениСсылочныеОбъекты</content>
+  <content>CommonModule.МиграцияДанныхИзВнешнихСистемСервер</content>
+  <content>Enum.МестаВставкиКартинки</content>
+  <content>CommonModule.НастройкиРаспознаванияЛокализация</content>
+  <content>CommonModule.РаботаСЭПЛокализация</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

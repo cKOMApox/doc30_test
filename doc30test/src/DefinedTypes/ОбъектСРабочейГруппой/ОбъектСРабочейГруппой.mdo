@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="85b73672-1fd1-464e-ad79-cd36abcc0f29">
+  <producedTypes>
+    <containerType typeId="df297059-8eeb-42b6-a453-349672824224" valueTypeId="3c2a6542-bc23-4c73-a7eb-6bd76ce50a78"/>
+  </producedTypes>
+  <name>ОбъектСРабочейГруппой</name>
+  <synonym>
+    <key>ru</key>
+    <value>Объект с рабочей группой</value>
+  </synonym>
+  <comment>Объекты, у которых есть закладка &quot;Доступ&quot;</comment>
+  <type>
+    <types>CatalogRef.ТемыОбсуждений</types>
+    <types>CatalogRef.ШаблоныУтверждения</types>
+    <types>CatalogRef.Проекты</types>
+    <types>BusinessProcessRef.РешениеВопросовВыполненияЗадач</types>
+    <types>BusinessProcessRef.Исполнение</types>
+    <types>CatalogRef.ШаблоныОзнакомления</types>
+    <types>BusinessProcessRef.Приглашение</types>
+    <types>CatalogRef.ЗаписиРабочегоКалендаря</types>
+    <types>CatalogRef.ШаблоныРассмотрения</types>
+    <types>CatalogRef.ШаблоныСогласования</types>
+    <types>DocumentRef.Задача</types>
+    <types>BusinessProcessRef.Утверждение</types>
+    <types>CatalogRef.ШаблоныДокументов</types>
+    <types>CatalogRef.ДокументыПредприятия</types>
+    <types>DocumentRef.ДействиеЗадачи</types>
+    <types>BusinessProcessRef.КомплексныйПроцесс</types>
+    <types>CatalogRef.ШаблоныКомплексныхБизнесПроцессов</types>
+    <types>CatalogRef.ГруппыКонтактовПользователей</types>
+    <types>CatalogRef.ШаблоныПриглашения</types>
+    <types>CatalogRef.ШаблоныИсполнения</types>
+    <types>CatalogRef.УчетныеЗаписиЭлектроннойПочты</types>
+    <types>CatalogRef.ШаблоныПодписания</types>
+    <types>BusinessProcessRef.Подписание</types>
+    <types>BusinessProcessRef.Рассмотрение</types>
+    <types>CatalogRef.ШаблоныРегистрации</types>
+    <types>CatalogRef.Мероприятия</types>
+    <types>CatalogRef.ПроектныеЗадачи</types>
+    <types>BusinessProcessRef.Согласование</types>
+    <types>BusinessProcessRef.Ознакомление</types>
+    <types>BusinessProcessRef.Регистрация</types>
+  </type>
+</mdclass:DefinedType>

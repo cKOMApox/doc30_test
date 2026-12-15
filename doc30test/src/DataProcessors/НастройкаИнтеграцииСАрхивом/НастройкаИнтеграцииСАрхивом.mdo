@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="75157006-ef75-4c1c-b92c-543b8a9aecae">
+  <producedTypes>
+    <objectType typeId="179789a4-1528-4f14-a2b3-d9ce7bdf54a2" valueTypeId="c03f3430-ee90-4f20-8178-39bd0c3c7dd9"/>
+    <managerType typeId="0a4a8d19-9ea2-4ebe-8fcc-72e765c455b9" valueTypeId="b101f547-84a3-4ea1-90f4-22c209cbaeb5"/>
+  </producedTypes>
+  <name>НастройкаИнтеграцииСАрхивом</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройка интеграции с 1С:Архивом</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.НастройкаИнтеграцииСАрхивом.Form.НастройкаИнтеграцииСАрхивом</defaultForm>
+  <forms uuid="b3ebc6c1-8c9f-4e03-8a59-b2a9aabc838d">
+    <name>НастройкаИнтеграцииСАрхивом</name>
+    <synonym>
+      <key>ru</key>
+      <value>Интеграция с 1С:Архивом</value>
+    </synonym>
+    <includeHelpInContents>true</includeHelpInContents>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

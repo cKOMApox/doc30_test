@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7fd8a0e0-ae60-46d5-8720-a77b9397787f">
+  <producedTypes>
+    <managerType typeId="c41720ad-5d3f-43ab-8e28-7d6ee73bf7de" valueTypeId="274678c7-3721-4e4a-ab7b-15f0e18495ca"/>
+    <valueManagerType typeId="27b496b1-648a-49dc-ba2f-957453fa6f9b" valueTypeId="d927f05c-7f92-40b0-af1d-f913299aaaec"/>
+    <valueKeyType typeId="b3648fd5-8b6d-4ff9-a970-ccf84a546f03" valueTypeId="8ae38e03-20ed-4b82-bfd8-06fe39e42a62"/>
+  </producedTypes>
+  <name>РазмерПорцииДанныхДляПоиска</name>
+  <synonym>
+    <key>ru</key>
+    <value>Размер порции данных для поиска</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>10</precision>
+    </numberQualifiers>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

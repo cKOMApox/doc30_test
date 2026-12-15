@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="396b6ebc-9351-45be-9a08-b6db54461647">
+  <name>ОбменСАрхивом</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обмен с 1С:Архивом</value>
+  </synonym>
+  <methodName>CommonModule.ОбменСАрхивом.ВыполнитьОбмен</methodName>
+  <predefined>true</predefined>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

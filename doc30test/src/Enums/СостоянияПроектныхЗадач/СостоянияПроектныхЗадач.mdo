@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="95afac27-3505-487f-8aae-db6cbc7d1c13">
+  <producedTypes>
+    <refType typeId="ad573643-fdc6-48bc-b715-7265a2819bfd" valueTypeId="88c59430-7619-4198-9069-fa381a282c45"/>
+    <listType typeId="eaf7d992-d03d-4a93-9b29-26b644821850" valueTypeId="36f5787a-6a02-4ca7-9fcc-0db9cae62f82"/>
+    <managerType typeId="6907d330-d0f5-41ef-b72c-40e8a1d9d9d0" valueTypeId="f93f4e1f-506d-4c3e-af2c-d7cc59964109"/>
+  </producedTypes>
+  <name>СостоянияПроектныхЗадач</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояния проектных задач</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="ec8187fd-62e7-4561-847f-79660085b17d">
+    <name>Завершены</name>
+    <synonym>
+      <key>ru</key>
+      <value>Завершены</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="29224c1a-f9b9-45a9-a3f7-2d286b4d320c">
+    <name>ВыполняютсяБезПросрочки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выполняются без просрочки</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="6b4ffeca-809f-4ef1-918c-95aa05c09d3e">
+    <name>ВыполняютсяСПросрочкой</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выполняются с просрочкой</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4701c022-ea7c-441a-a777-3fe5d8269038">
+    <name>НеНачатыВовремя</name>
+    <synonym>
+      <key>ru</key>
+      <value>Не начаты вовремя</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b7b09f75-efb8-4db6-b422-b556d51ebe3d">
+    <name>НеНачаты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Не начаты</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

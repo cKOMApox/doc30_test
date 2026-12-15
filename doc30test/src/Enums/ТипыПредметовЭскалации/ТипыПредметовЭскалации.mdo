@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ee7ff507-90f0-47ae-8f02-c92052570d0f">
+  <producedTypes>
+    <refType typeId="0b3b7ff7-a776-4d86-bf97-64140588330a" valueTypeId="ad581ba7-0485-4fc2-abbc-c834d1e5e289"/>
+    <listType typeId="19e73728-ac17-4c08-8187-ea1cc5561248" valueTypeId="f5cb6a81-30c2-4ee7-9974-3cc7c52fc669"/>
+    <managerType typeId="f395d345-56cc-4f62-bac4-8926c2616cc0" valueTypeId="cd9a0cae-fc78-4656-8e64-aa0042c750d4"/>
+  </producedTypes>
+  <name>ТипыПредметовЭскалации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы предметов эскалации</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="ab9e01cb-e69d-43e2-90e0-396704381ca7">
+    <name>Процессы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Процессы</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="9432724d-b532-4389-b9fa-daea1bf0c00e">
+    <name>Действия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Действия</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="08750bd5-c98d-44d1-9bcc-d29e4bfa1084">
+  <name>ИспользоватьСогласованиеСЗамечаниями</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать согласование с замечаниями</value>
+  </synonym>
+  <location>Constant.ИспользоватьСогласованиеСЗамечаниями</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

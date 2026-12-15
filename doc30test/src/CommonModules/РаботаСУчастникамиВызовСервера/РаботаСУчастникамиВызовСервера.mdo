@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="08444b0f-6800-451a-b322-0eca4a2ec837">
+  <name>РаботаСУчастникамиВызовСервера</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работа с участниками вызов сервера</value>
+  </synonym>
+  <server>true</server>
+  <serverCall>true</serverCall>
+</mdclass:CommonModule>

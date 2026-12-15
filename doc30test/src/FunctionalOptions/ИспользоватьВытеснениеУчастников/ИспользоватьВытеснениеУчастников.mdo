@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d3712fb6-d83b-4a24-b620-f004d0d894b6">
+  <name>ИспользоватьВытеснениеУчастников</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать вытеснение участников</value>
+  </synonym>
+  <location>Constant.ИспользоватьВытеснениеУчастников</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

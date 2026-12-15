@@ -1,0 +1,984 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bbd42502-41e8-4423-b4a8-5b1a1f2ffffa">
+  <producedTypes>
+    <objectType typeId="05c6e14b-27bb-44a9-8a24-8d1afe227ea7" valueTypeId="b107e42f-d406-4dbd-8832-f36594c30adc"/>
+    <refType typeId="bb8f44be-d375-42f4-a8a4-43110b708068" valueTypeId="552f275a-c737-47d2-a054-bd1bb39e5a9b"/>
+    <selectionType typeId="0864b307-f898-4b86-8cb1-61af0407ffec" valueTypeId="1c7c0be1-799b-42a0-a35c-b6f6c1d4eb0f"/>
+    <listType typeId="c55e4453-2e13-4ca6-a443-4672d545423f" valueTypeId="70823c4b-9f07-45e0-bf95-5cfc570b9119"/>
+    <managerType typeId="6038b5f0-295e-4042-ab58-650460d97f67" valueTypeId="9424eb73-87e8-4fbe-b5a7-b26d99bd9492"/>
+  </producedTypes>
+  <name>ПравилаЗагрузкиДанныхВДО</name>
+  <synonym>
+    <key>ru</key>
+    <value>Правила загрузки данных в 1С:Документооборот</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ПравилаЗагрузкиДанныхВДО.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>PredefinedDataName</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Predefined</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>IsFolder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Owner</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Parent</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Description</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Code</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Правило загрузки данных в 1С:Документооборот</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ПравилаЗагрузкиДанныхВДО.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.ПравилаЗагрузкиДанныхВДО.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Catalog.ПравилаЗагрузкиДанныхВДО.Form.ФормаВыбора</defaultChoiceForm>
+  <attributes uuid="a2b4ed15-df64-4bad-a85e-16ae28d2a35d">
+    <name>ВидДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид документа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВидыДокументов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="bfade89f-3221-49fb-9785-a97eed9eafa8">
+    <name>ИзМакета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Из макета</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="2768eca5-97f4-4ea1-9f24-6ba25a4a8e7d">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Произвольная строка</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="ab9abfae-9b4f-4fe5-b5c3-5b52c61b5ee4">
+    <name>ПредставлениеОбъектаДО</name>
+    <synonym>
+      <key>ru</key>
+      <value>Представление объекта 1С:Документооборота</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="da27cbb1-2c9a-4f8c-ad80-60474e9f1671">
+    <name>ПредставлениеОбъектаИС</name>
+    <synonym>
+      <key>ru</key>
+      <value>Представление объекта потребителя</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="989fa4ab-c519-43da-951a-57db55b873de">
+    <name>ТипОбъектаДО</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип объекта документооборота</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1024</length>
+      </stringQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Типа объекта конфигурации 1С:Документооборота</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="da2d7a6e-1884-4865-b79d-79e72199426a">
+    <name>ТипОбъектаИС</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип объекта-потребителя</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1024</length>
+      </stringQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Тип объекта конфигурации потребителя</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="70ed6143-d4eb-4574-90a1-b4bed71eb9da">
+    <name>ТипФайловСохраненияПечатныхФорм</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип файлов сохранения печатных форм</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ТипыФайловСохраненияПечатныхФормОбъектов</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Тип файла, в котором сохраняется печатная форма</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="e11c1c92-90aa-4380-87c5-2c26b583820a">
+    <name>УзелИнтегрированнойСистемы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Узел интегрированной системы</value>
+    </synonym>
+    <type>
+      <types>ExchangePlanRef.ИнтегрированныеСистемы</types>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1024</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="103c67cd-3425-4960-bf63-45367080ab0d">
+    <name>Шаблон</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаблон</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ШаблоныДокументов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="d7f9dddb-8e54-47d2-9040-9c8813713d62">
+    <producedTypes>
+      <objectType typeId="40f12808-79fb-4e84-b4b0-d65f45690ae0" valueTypeId="a816774c-9bfb-4187-af82-d30f543dedbe"/>
+      <rowType typeId="44a6b546-75b5-4114-a2d9-67ffa7975335" valueTypeId="89ace5d1-a43e-413c-b0f6-a74a4efd3725"/>
+    </producedTypes>
+    <name>ПравилаЗаполненияРеквизитовДО</name>
+    <synonym>
+      <key>ru</key>
+      <value>Правила заполнения реквизитов</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="d559bfde-d4a8-4e72-b60c-3d35d52f1ee5">
+      <name>ID</name>
+      <synonym>
+        <key>ru</key>
+        <value>ID</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="07eb3d9b-f3f4-4fce-bd77-ca91151aaa36">
+      <name>Вариант</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вариант</value>
+      </synonym>
+      <type>
+        <types>EnumRef.ВариантыПравилЗаполненияРеквизитов</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="270f98b6-a553-4c06-a0a7-68b42551cb91">
+      <name>ВычисляемоеВыражение</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вычисляемое выражение</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Выражение на встроенном языке</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="294dec03-45c8-4ef7-817d-ce0f76fdab4c">
+      <name>ДополнительныйРеквизитДО</name>
+      <synonym>
+        <key>ru</key>
+        <value>Дополнительный реквизит объекта значение</value>
+      </synonym>
+      <type>
+        <types>ChartOfCharacteristicTypesRef.ДополнительныеРеквизитыИСведения</types>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Дополнительный реквизит объекта ДО</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="4eff5906-6d93-41ce-8aba-bdb694a85994">
+      <name>ЗначениеРеквизитаДО</name>
+      <synonym>
+        <key>ru</key>
+        <value>Значение реквизита</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+        <types>String</types>
+        <types>Date</types>
+        <types>Number</types>
+        <types>AnyRef</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>5</scale>
+        </numberQualifiers>
+        <stringQualifiers>
+          <length>1024</length>
+        </stringQualifiers>
+        <dateQualifiers/>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Значение реквизита объекта ДО</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="1124d055-d22d-4503-8fba-b457de2fa27a">
+      <name>ЗначениеРеквизитаДОСтрока</name>
+      <synonym>
+        <key>ru</key>
+        <value>Значение строкового реквизита</value>
+      </synonym>
+      <comment>Хранит в себе строку неограниченной длины</comment>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Значение реквизита объекта ДО, в случае если это строка неограниченной длины</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="aaf3a3e1-0b08-4ff2-8fef-e3cd0118deef">
+      <name>ИмяМетодаДляЗаполнения</name>
+      <synonym>
+        <key>ru</key>
+        <value>Имя метода для заполнения</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="3bf82311-4e98-420c-b1ea-d2fafb6fd2f1">
+      <name>ИмяМетодаПроверкиДоступностиПоСостоянию</name>
+      <synonym>
+        <key>ru</key>
+        <value>Имя метода проверки доступности по состоянию</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="e45ee2fa-3499-4ea5-b36b-89762731d8e5">
+      <name>ИмяПоляПроверкиДоступностиПоСостоянию</name>
+      <synonym>
+        <key>ru</key>
+        <value>Имя поля проверки доступности по состоянию</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="eced4478-cb7b-4e2b-ac73-ab8dcb77ce88">
+      <name>ИмяРеквизитаОбъектаДО</name>
+      <synonym>
+        <key>ru</key>
+        <value>Имя реквизита объекта документооборота</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>1024</length>
+        </stringQualifiers>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Имя реквизита объекта Документооборота</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="17705dd0-eaa1-4e8b-b84b-a29247c866f2">
+      <name>ИмяРеквизитаОбъектаИС</name>
+      <synonym>
+        <key>ru</key>
+        <value>Имя реквизита объекта интегрированной системы</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>1024</length>
+        </stringQualifiers>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Имя заполняемого реквизита объекта ИС</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="a3b75502-4e26-4b6f-ab6e-b3f57146ddb2">
+      <name>МестоВыполненияВыражения</name>
+      <synonym>
+        <key>ru</key>
+        <value>Место выполнения выражения</value>
+      </synonym>
+      <type>
+        <types>EnumRef.МестаВыполненияВыраженийНаВстроенномЯзыке</types>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Указывает где именно нужно выполнять выражение на встроенном языке: на стороне ДО или на стороне ИС</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="f9719b3d-3a82-4fa4-bd7e-52de8b4cc480">
+      <name>Обновлять</name>
+      <synonym>
+        <key>ru</key>
+        <value>Обновлять значение</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Обновлять значение автоматически</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="42af28fb-4ab4-45f7-8d01-d6d06107b915">
+      <name>ПравилаЗаполненияСтрокТаблицы</name>
+      <synonym>
+        <key>ru</key>
+        <value>Правила заполнения строк таблицы</value>
+      </synonym>
+      <type>
+        <types>ValueStorage</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="fe6e80c1-af03-4158-9423-b41f89382e52">
+      <name>Таблица</name>
+      <synonym>
+        <key>ru</key>
+        <value>Таблица</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>1024</length>
+        </stringQualifiers>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Табличная часть или коллекция свойств, которой принадлежит реквизит</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="f64cf7f1-3fdf-41c2-a8da-ec0182c81231">
+      <name>ЭтоДополнительныйРеквизитДО</name>
+      <synonym>
+        <key>ru</key>
+        <value>Дополнительный реквизит</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Это дополнительный реквизит Документооборота</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="1104e61f-49df-4134-8b38-46abb757820d">
+      <name>ЭтоТаблица</name>
+      <synonym>
+        <key>ru</key>
+        <value>Это таблица</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="923fe45e-6e6e-4787-8299-5051f7c86bff">
+    <producedTypes>
+      <objectType typeId="e607b077-2a3a-4e6e-bde6-e96c61eddae8" valueTypeId="77220bed-1501-4ea7-b4ea-228c7809ecdc"/>
+      <rowType typeId="c5a03705-8a50-4f1e-aac2-d5b3a248f5e8" valueTypeId="4fd88209-58e9-493c-b534-26b32e72ff3f"/>
+    </producedTypes>
+    <name>ПрисоединяемыеПечатныеФормы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Присоединяемые печатные формы</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="9f605b5b-8eee-4c48-9e17-7050b255a6d2">
+      <name>ИмяКоманды</name>
+      <synonym>
+        <key>ru</key>
+        <value>Имя команды</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Имя команды менеджера печати</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="452a2fa8-358d-44b4-b3ef-415f4bc35f8a">
+      <name>МенеджерПечати</name>
+      <synonym>
+        <key>ru</key>
+        <value>Менеджер печати</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Имя менеджера печати, как оно задано в конфигураторе</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="fa2aeab8-4359-4252-ba4c-50544f8809c3">
+      <name>Обновлять</name>
+      <synonym>
+        <key>ru</key>
+        <value>Обновлять значение</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="1b8477d9-6eed-4ae4-9f6f-d8873f286ec9">
+      <name>ПредставлениеКоманды</name>
+      <synonym>
+        <key>ru</key>
+        <value>Представление команды</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Представление команды печати для отображения на формах</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="79e531f8-860c-4f37-a383-47a2f7ca47fe">
+      <name>РольФайла</name>
+      <synonym>
+        <key>ru</key>
+        <value>Роль файла</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.РолиФайлов</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="0dbdcb1d-bd9f-4043-abd9-cac8c62bf98d">
+      <name>ДополнительныеПараметры</name>
+      <synonym>
+        <key>ru</key>
+        <value>Дополнительные параметры</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="f2e3f277-1f0c-4aab-ab54-a14fa934491e">
+    <producedTypes>
+      <objectType typeId="3397d5f4-2538-48a9-a136-45b049d2b27e" valueTypeId="dc9f0d8e-a70f-47f3-aa76-339e36c19d84"/>
+      <rowType typeId="f500f705-4a22-4d2b-a6f8-30cd718c6241" valueTypeId="7cdfcbf1-0fea-4978-818e-7d054ae6be8f"/>
+    </producedTypes>
+    <name>СозданиеСвязей</name>
+    <synonym>
+      <key>ru</key>
+      <value>Создание связей</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="d2c6c2c3-e30f-4368-b94a-0ff7c544f5c7">
+      <name>ИмяРеквизитаОбъектаИС</name>
+      <synonym>
+        <key>ru</key>
+        <value>Имя реквизита объекта ИС</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>1024</length>
+        </stringQualifiers>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Имя реквизита объекта интегрированной системы, значение которого будет связано с исходным объектом ДО</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="c345457f-a346-40b9-959f-5682f7c780c1">
+      <name>ТабличнаяЧастьОбъектаИС</name>
+      <synonym>
+        <key>ru</key>
+        <value>Табличная часть объекта ИС</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>1024</length>
+        </stringQualifiers>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Табличная часть или коллекция свойств, которой принадлежит реквизит объекта интегрированной системы</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="68fb8009-ca7c-4da6-bfc5-e5416a31cde7">
+      <name>ТипОбъектаДО</name>
+      <synonym>
+        <key>ru</key>
+        <value>Тип объекта документооборота</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>1024</length>
+        </stringQualifiers>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Тип объекта конфигурации 1С:Документооборота, в который должно быть преобразовано значение реквизита объекта интегрированной системы</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="d4cd01d0-6ab7-4456-9cb3-bda2e46ed1a3">
+      <name>ВидДокументаДО</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вид документа ДО</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ВидыДокументов</types>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Заполнен, если тип объекта ДО - документ предприятия</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="eea83652-4810-48dc-8906-404749cba56c">
+      <name>ТипСвязи</name>
+      <synonym>
+        <key>ru</key>
+        <value>Тип связи</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ТипыСвязей</types>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Тип создаваемой связи</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="b2a59f14-a75b-44cf-a379-c67fdb69580c">
+      <name>Комментарий</name>
+      <synonym>
+        <key>ru</key>
+        <value>Комментарий</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Комментарий к связи</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="a7aa2e21-48a1-4cf4-8a4c-20dfb6beb9b3">
+      <name>СоздаватьСвязь</name>
+      <synonym>
+        <key>ru</key>
+        <value>Создавать связь</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <forms uuid="78e26577-b1df-4a9c-abd6-9cee86a33410">
+    <name>ВыборОбъектаМетаданных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выбор объекта</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="c648f040-fa42-45f8-8915-695116ecf23e">
+    <name>ВыборРеквизитаИнтегрированнойСистемы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выбор реквизита интегрированной системы</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="7cbde3f2-2429-413a-bad3-c9fa6a9c5879">
+    <name>ВыборТипаСвязи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выбор типа связи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="2560ae56-acd4-477d-befd-31c4dfe5e4eb">
+    <name>ВыражениеНаВстроенномЯзыке</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выражение на встроенном языке</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="d67a7105-57a6-4079-b818-db336fa6d0dc">
+    <name>ЗаполнениеНесколькихСтрокТаблицы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заполнение нескольких строк таблицы</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="e9eeba20-cd9d-40f4-a56f-772a439a9a17">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="0b3aeaf6-16d2-4b95-9b0e-85d8ef9dc89a">
+    <name>ФормаВыбораПравилаБезСвязи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора правила без связи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="e3a917aa-b342-45f7-8747-8564f91fb1aa">
+    <name>ФормаПравила</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма правила</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="68a452eb-0245-430e-8dce-dcf03c354d06">
+    <name>ФормаПравилаДляТаблицы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма правила для таблицы</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="c9833948-3892-4231-a603-1a1e498a4cd5">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="855f5597-f37e-44a0-905b-7fbfb31a95e4">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

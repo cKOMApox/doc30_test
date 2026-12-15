@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f249e8ea-c414-4107-a1ef-45c29890599d">
+  <producedTypes>
+    <containerType typeId="d6989755-91c8-4e4d-83da-808a20cfab3b" valueTypeId="44e48bd1-1d4d-47f9-9c1b-2b21cbe48604"/>
+  </producedTypes>
+  <name>ПредметДействияОбъект</name>
+  <synonym>
+    <key>ru</key>
+    <value>Объект предмета действия</value>
+  </synonym>
+  <type>
+    <types>CatalogObject.Мероприятия</types>
+    <types>CatalogObject.ДокументыПредприятия</types>
+  </type>
+</mdclass:DefinedType>

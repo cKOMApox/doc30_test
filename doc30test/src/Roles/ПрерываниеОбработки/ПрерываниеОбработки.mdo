@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e57e387f-0af4-4a0e-b3b6-a572f6a2207a">
+  <name>ПрерываниеОбработки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Прерывание и остановка обработки</value>
+  </synonym>
+</mdclass:Role>

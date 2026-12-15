@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4999174d-b487-4140-9fc8-338b0991f977">
+  <name>СотрудникиИПодразделения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сотрудники и подразделения</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+</mdclass:CommonForm>

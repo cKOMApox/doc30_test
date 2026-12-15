@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:StyleItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ba0de59b-7236-4d6d-8b15-606e29cb23bd">
+  <name>ПравилоЗаполненияРеквизитаТаблицы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Правило заполнения реквизита таблицы</value>
+  </synonym>
+  <type>Font</type>
+  <value xsi:type="core:FontValue">
+    <value xsi:type="core:FontRef">
+      <font>Style.NormalTextFont</font>
+      <height>9.0</height>
+    </value>
+  </value>
+</mdclass:StyleItem>

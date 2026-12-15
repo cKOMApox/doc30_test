@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4b08db49-7813-4947-85f1-7a63b1420a1e">
+  <name>ИспользоватьСохранениеНастроекКакРекомендованных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать сохранение настроек как рекомендованных</value>
+  </synonym>
+  <location>Constant.ИспользоватьСохранениеНастроекКакРекомендованных</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>InformationRegister.ИспользованиеРекомендованныхНастроек</content>
+  <content>InformationRegister.РекомендованныеНастройки</content>
+</mdclass:FunctionalOption>

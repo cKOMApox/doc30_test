@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dc465fcc-bfd4-414e-b7bd-1ae3b69b8c71">
+  <producedTypes>
+    <managerType typeId="ef088238-8c67-48d7-b92d-d213e4570abc" valueTypeId="3ffb0af2-cf5e-4d98-b1ab-bf9f35c36b72"/>
+    <valueManagerType typeId="ff10cf8d-dd15-4460-ace9-dc6e947ee347" valueTypeId="97d83daa-3762-41ab-bea2-97c9d0da2980"/>
+    <valueKeyType typeId="ef13c4b1-d2a3-4ae1-b63e-609cfe0e05a9" valueTypeId="3cce29bf-8933-4eda-958f-de523fa9efcb"/>
+  </producedTypes>
+  <name>ИспользоватьМетрики</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать метрики</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

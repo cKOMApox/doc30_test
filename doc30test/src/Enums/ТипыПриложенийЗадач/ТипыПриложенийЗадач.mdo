@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c4813ab9-66a5-47b8-ade1-faeeed61bd88">
+  <producedTypes>
+    <refType typeId="32760889-59a2-4686-b483-1c8a39bfa8a6" valueTypeId="279b7a10-6549-45bd-a8ab-68a776da0dd3"/>
+    <listType typeId="df27e1d0-54f6-483f-afd0-e057add7fe93" valueTypeId="c7a5e516-63b1-466e-9047-2030b79308a5"/>
+    <managerType typeId="9bbaf871-e327-407c-b685-d9fd0602ad34" valueTypeId="01212230-bc90-43f7-9973-4e32097c77d4"/>
+  </producedTypes>
+  <name>ТипыПриложенийЗадач</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы приложений задач</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="4ee8981f-cf9b-41de-8f2e-d354e9e6d82b">
+    <name>БезПриложений</name>
+    <synonym>
+      <key>ru</key>
+      <value>Без приложений</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4009be5f-9c19-4148-bcc2-a9b8787b0be7">
+    <name>Брони</name>
+    <synonym>
+      <key>ru</key>
+      <value>Брони</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="404e0a73-c90b-442a-98fa-79ebbd76e577">
+    <name>Документы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документы</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a0f1f900-098c-4d63-99b3-fe5a90b38a84">
+    <name>Контрагенты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контрагенты</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="02f64da0-60d5-43bb-b832-405f95c07555">
+    <name>Мероприятия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Мероприятия</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="da8ac1f9-586a-4a0a-879a-d3ba031cb8d5">
+    <name>НесколькоПриложений</name>
+    <synonym>
+      <key>ru</key>
+      <value>Несколько приложений</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="de6e9b12-ba2f-4344-b253-1a5ab9bb428a">
+    <name>Письма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Письма</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="43239711-188a-40fe-bf34-70f51b635920">
+    <name>ПроектныеЗадачи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Проектные задачи</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="fc3fa130-517b-4f1a-ada2-33d73f22496a">
+    <name>Проекты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Проекты</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="27a29771-18af-42a2-b90c-e29e688dd7ab">
+    <name>ПротоколыМероприятий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Протоколы мероприятий</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f4a6637c-e82f-4bf3-a41d-c5f4df53c177">
+    <name>СообщенияФорума</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сообщения форума</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="580f82fa-b0bf-4836-a6d0-810d556e2ced">
+    <name>Сотрудники</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудники</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="30e49e7a-aa7d-437c-94d4-cca908dd468d">
+    <name>ТемыФорума</name>
+    <synonym>
+      <key>ru</key>
+      <value>Темы форума</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ee2bf808-b345-42f4-b0f3-495d73a06487">
+    <name>Файлы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Файлы</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

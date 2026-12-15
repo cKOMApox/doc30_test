@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="8f060254-aa8d-4ef0-af85-03f98b8f2508" extendedConfigurationObject="e450626c-4a30-4172-b578-75423114f935">
+  <producedTypes>
+    <objectType typeId="dab9b259-4314-45c2-9bce-2f9579bebd65" valueTypeId="846c314f-3402-400e-84fd-0a1cb12cc0e9"/>
+    <refType typeId="5ee65af0-a6e8-45d8-88b3-bcf5cfde01c0" valueTypeId="b7ceeacb-10a7-4343-a066-0f16a807db35"/>
+    <selectionType typeId="a97c1c50-179b-43a2-b58c-234dc2cd023a" valueTypeId="5c27318c-b89d-4f0f-9212-3b3bf0cb2cc0"/>
+    <listType typeId="d5cd7338-025e-4788-8c97-106f3c61f042" valueTypeId="7d6c5dd3-def3-4745-ae44-35471dcc7b0e"/>
+    <managerType typeId="1285b26a-08af-4c5f-b17a-9510f49ce51f" valueTypeId="412b5de5-aae3-42e9-b3d6-f2fe99243d41"/>
+  </producedTypes>
+  <name>КлассификаторПолномочийФНСМЧД002</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <forms uuid="8c7833ca-9027-4baa-9130-8711a1f139f5" extendedConfigurationObject="55214d8b-6d15-4184-9c73-2edc3ca77f49">
+    <name>ФормаВыбора</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Catalog>

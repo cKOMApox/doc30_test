@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="eb590492-d388-4aed-8555-984c4575815c">
+  <name>РазрешитьГрупповоеВыполнениеЗадачСЭП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Разрешить групповое выполнение задач СЭП</value>
+  </synonym>
+  <location>Constant.РазрешитьГрупповоеВыполнениеЗадачСЭП</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

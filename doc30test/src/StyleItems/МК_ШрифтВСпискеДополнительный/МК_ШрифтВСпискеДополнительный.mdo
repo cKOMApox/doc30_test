@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:StyleItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2fea2bb0-4c13-467e-b29d-4bfd22276d4a">
+  <name>МК_ШрифтВСпискеДополнительный</name>
+  <synonym>
+    <key>ru</key>
+    <value>Моб. клиент шрифт в списке дополнительный</value>
+  </synonym>
+  <type>Font</type>
+  <value xsi:type="core:FontValue">
+    <value xsi:type="core:FontDef">
+      <faceName>Arial</faceName>
+      <height>7.0</height>
+    </value>
+  </value>
+</mdclass:StyleItem>

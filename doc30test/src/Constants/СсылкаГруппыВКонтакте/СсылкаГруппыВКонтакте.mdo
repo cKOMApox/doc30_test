@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="860910a0-10a9-4ff6-b3c3-c448da90a369">
+  <producedTypes>
+    <managerType typeId="c66eb751-9fd3-4179-a163-733b371e2d54" valueTypeId="c01cb995-90cd-403f-b1ae-3dc0739196e9"/>
+    <valueManagerType typeId="3fbf5331-64a3-4c86-918a-2e913401bbad" valueTypeId="8cd55bca-f634-4609-8bb7-4c046cc66cf6"/>
+    <valueKeyType typeId="b3435a8b-7588-47f8-aee4-e2b419f226fc" valueTypeId="26651b21-9d74-44ec-af23-47630e9deadb"/>
+  </producedTypes>
+  <name>СсылкаГруппыВКонтакте</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ссылка группы ВКонтакте</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>150</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f70fedf3-143f-4e88-982d-739162b6b96c">
+  <name>ОбщегоНазначенияКлиентПереопределяемыйЛокализация</name>
+  <synonym>
+    <key>ru</key>
+    <value>Общего назначения клиент переопределяемый локализация</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

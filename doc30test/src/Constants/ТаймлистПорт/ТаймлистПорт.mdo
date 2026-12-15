@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="69b1d0dc-ef91-46da-b5b2-2c9cf883155c">
+  <producedTypes>
+    <managerType typeId="36194b12-dbc3-4e0c-a118-604aeaa76715" valueTypeId="b2771323-6ed6-4bc3-9b90-1198f302fa35"/>
+    <valueManagerType typeId="c7b6ee7b-e443-4efe-ac39-2869c7361760" valueTypeId="ef737da2-b5fc-4e33-a6ed-7e092ca322e3"/>
+    <valueKeyType typeId="5e466884-db06-48ae-9c20-1ae0e5ef9569" valueTypeId="b481b72d-26d7-4dc2-9f41-dbf25e9c3590"/>
+  </producedTypes>
+  <name>ТаймлистПорт</name>
+  <synonym>
+    <key>ru</key>
+    <value>Таймлист порт</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>5</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

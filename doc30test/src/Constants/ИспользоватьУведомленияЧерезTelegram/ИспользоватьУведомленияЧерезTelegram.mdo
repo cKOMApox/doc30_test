@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cb3f7703-6d29-4a7c-b2f9-a8db773e81cf">
+  <producedTypes>
+    <managerType typeId="24d0c99a-828e-4537-b820-a210ef60c0ed" valueTypeId="e4aa7cca-e58d-4834-8f49-e2f1d89ce7d7"/>
+    <valueManagerType typeId="ba9ae9b2-0e90-4494-9622-1e502df493a4" valueTypeId="c8937b65-b1e2-42d5-a7de-5a844eb57dfd"/>
+    <valueKeyType typeId="38beeedf-a8ed-4cf5-bd99-4279813299a2" valueTypeId="fd6b6a46-056b-4c67-a418-3b2bb9699dd6"/>
+  </producedTypes>
+  <name>ИспользоватьУведомленияЧерезTelegram</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать уведомления через Telegram</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

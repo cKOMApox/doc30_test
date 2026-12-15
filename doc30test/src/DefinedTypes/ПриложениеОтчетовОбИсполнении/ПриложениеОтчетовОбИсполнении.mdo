@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ba3e8d59-f57b-4d9d-ae2c-857338bdbcca">
+  <producedTypes>
+    <containerType typeId="7002b503-dafa-45f5-b085-67f476b270bb" valueTypeId="fec2fa77-4d42-46fe-8a52-e9583582df3b"/>
+  </producedTypes>
+  <name>ПриложениеОтчетовОбИсполнении</name>
+  <synonym>
+    <key>ru</key>
+    <value>Приложение отчетов об исполнении</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.ТемыОбсуждений</types>
+    <types>CatalogRef.Сотрудники</types>
+    <types>CatalogRef.Контрагенты</types>
+    <types>CatalogRef.Проекты</types>
+    <types>CatalogRef.ПротоколыМероприятий</types>
+    <types>DocumentRef.ВходящееПисьмо</types>
+    <types>DocumentRef.ИсходящееПисьмо</types>
+    <types>CatalogRef.Файлы</types>
+    <types>DocumentRef.Бронь</types>
+    <types>CatalogRef.ДокументыПредприятия</types>
+    <types>CatalogRef.СообщенияОбсуждений</types>
+    <types>CatalogRef.Мероприятия</types>
+    <types>CatalogRef.ПроектныеЗадачи</types>
+  </type>
+</mdclass:DefinedType>

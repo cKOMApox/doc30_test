@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6a3ae990-cb49-44ff-aa8c-bab54f82bfe6">
+  <name>НастройкаУсловияСхемыДляКомплексногоПроцесса</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройка условия</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+</mdclass:CommonForm>

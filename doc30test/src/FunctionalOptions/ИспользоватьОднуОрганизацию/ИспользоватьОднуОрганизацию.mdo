@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d02fe5f5-412c-4c4f-bfc7-c1d7206cd092">
+  <name>ИспользоватьОднуОрганизацию</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать одну организацию</value>
+  </synonym>
+  <comment>Для показа команд, когда только одна организация</comment>
+  <location>Constant.ИспользоватьОднуОрганизацию</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.Организации.Command.РеквизитыОрганизации</content>
+  <content>Catalog.Организации.Command.ДобавитьОрганизацию</content>
+</mdclass:FunctionalOption>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e31cfc1d-37a8-4f08-8ae8-437feb955a81">
+  <producedTypes>
+    <refType typeId="3925d745-f287-4d7b-9705-fe2ba616426f" valueTypeId="aa047604-478b-4ba5-878b-0e738cb5cc29"/>
+    <listType typeId="c757e4bb-0fc4-474c-aaa1-a4ff1bc155c0" valueTypeId="ce7deb96-2516-4af6-8ed8-a2a786cbe4e6"/>
+    <managerType typeId="3782fc32-c37d-49b7-934b-3184cbe7d0e9" valueTypeId="9c981932-e57f-4f87-bda5-36f2dd6d3ce9"/>
+  </producedTypes>
+  <name>ВидыКадровыхСобытий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды кадровых событий</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="16f46c64-a6d8-44b5-bf4e-c8691347c503">
+    <name>Прием</name>
+    <synonym>
+      <key>ru</key>
+      <value>Прием</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="cd2eeade-0e04-401d-b4d9-ed94ed2aedc1">
+    <name>Перемещение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Перемещение</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="118a7cd9-bc1e-41f2-8d09-d3a94a28f9dc">
+    <name>Увольнение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Увольнение</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="074e2a0d-02e4-4813-9561-c6d3bc05891e">
+    <name>НачальныеДанные</name>
+    <synonym>
+      <key>ru</key>
+      <value>Начальные данные</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f05006cf-be88-4700-a373-30594d9290fa">
+  <producedTypes>
+    <managerType typeId="51afd4db-d57d-4887-8622-514068a8f8b1" valueTypeId="c428da85-ee1b-4a3e-8516-921ded27f910"/>
+    <valueManagerType typeId="cebdee1a-979d-4286-9474-b5c998808037" valueTypeId="aab1f92a-8f48-4d6d-a40d-533cfd2e4708"/>
+    <valueKeyType typeId="30a780f4-283c-44d6-bdf2-25e9d47981f3" valueTypeId="1c7ab633-17dc-40eb-8185-4cb95c1294d6"/>
+  </producedTypes>
+  <name>ДатаОбработкаHTMLКСогласованию</name>
+  <synonym>
+    <key>ru</key>
+    <value>Дата обработка HTMLКСогласованию</value>
+  </synonym>
+  <type>
+    <types>Date</types>
+    <dateQualifiers/>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

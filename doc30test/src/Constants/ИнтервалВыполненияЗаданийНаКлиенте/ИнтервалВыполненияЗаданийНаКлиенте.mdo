@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="426ed4b2-d951-4f17-99ff-14a5c6ad2b64">
+  <producedTypes>
+    <managerType typeId="bb519cce-42ac-4d17-b9ed-9136756ffab0" valueTypeId="5aeac6de-e10c-4e4c-8002-af27e477e18c"/>
+    <valueManagerType typeId="5ddbd412-5fa6-4dc3-ab66-2d17ea2b0f26" valueTypeId="7b240654-6323-40a5-8491-99666aab032c"/>
+    <valueKeyType typeId="3a9a0716-6f76-4559-8264-485152e5ea23" valueTypeId="804db88a-7807-4429-acda-dd5f1f9fa458"/>
+  </producedTypes>
+  <name>ИнтервалВыполненияЗаданийНаКлиенте</name>
+  <synonym>
+    <key>ru</key>
+    <value>Интервал выполнения заданий на клиенте</value>
+  </synonym>
+  <comment>сек</comment>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>3</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

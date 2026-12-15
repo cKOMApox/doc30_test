@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4f6d4db0-f85d-4ad0-8dcd-8a7c2c1dad05">
+  <producedTypes>
+    <managerType typeId="5e95c33f-71a8-45bd-bc1c-c07d982a62b9" valueTypeId="ea38bc29-9361-46dc-83ac-e8b5cff5c37c"/>
+    <valueManagerType typeId="e5cccd92-bc72-47bc-8d9a-87ce60d52551" valueTypeId="3156f3c2-bf9e-4354-8e56-7f5725eb269a"/>
+    <valueKeyType typeId="d0832e25-cafe-4127-8f25-c2a49f4ecb45" valueTypeId="710ea574-4781-4177-8933-7a9d60fe66bd"/>
+  </producedTypes>
+  <name>ВариантАвтосозданияУведомленийМЭДО</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вариант автосоздания уведомлений МЭДО</value>
+  </synonym>
+  <type>
+    <types>EnumRef.ВариантыАвтосозданияУведомленийМЭДО</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <toolTip>
+    <key>ru</key>
+    <value>Вариант автоматического создания уведомлений МЭДО</value>
+  </toolTip>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <fillChecking>ShowError</fillChecking>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

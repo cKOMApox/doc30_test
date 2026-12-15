@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7caafeea-f74a-4d64-8693-f15abd64166d">
+  <name>РаботаСТематикамиДокументовПовтИсп</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работа с тематиками документов (повторного использования)</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+  <returnValuesReuse>DuringSession</returnValuesReuse>
+</mdclass:CommonModule>

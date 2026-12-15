@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ebb3f7f9-25c7-4e73-a4bc-ae933a96fb8f">
+  <producedTypes>
+    <selectionType typeId="bf13e400-6b62-42e4-9a1b-e5902ff5405e" valueTypeId="47e9b583-7582-48f1-959e-c5a2bbada9b9"/>
+    <listType typeId="87345a9a-7fa0-422e-b114-508d1a376242" valueTypeId="5b7b4b59-acc4-46ce-9eb1-f15298179ca1"/>
+    <managerType typeId="048cc9a9-e1bf-4034-86ca-9ccecd447bb4" valueTypeId="a2c31bbe-46a2-453d-8d7f-2c77614ae1fd"/>
+    <recordSetType typeId="62ecb70e-291f-4985-812b-9ccd87a72e5a" valueTypeId="140952ba-2ac5-45f7-b3db-266993d563cc"/>
+    <recordKeyType typeId="3196ea93-a0c5-43a1-8eb8-e762c2f05738" valueTypeId="df6d78dd-68be-4c34-a383-63c4b0698135"/>
+    <recordType typeId="1ecdf5c8-2008-48a8-b212-560763b29f25" valueTypeId="ab5b18f0-0a9f-41c4-8a9e-7979ce64157c"/>
+    <recordManagerType typeId="1c780f0d-9654-4298-9477-c2fa9d75ad49" valueTypeId="04247af5-34e7-4f5c-9ba4-ccc69ffebfb6"/>
+  </producedTypes>
+  <name>ЗанятыеФайлы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Занятые файлы</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="77712eb1-1c31-4413-8414-786db931a74f">
+    <name>ИндексКартинки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Индекс картинки</value>
+    </synonym>
+    <comment>Индекс иконки, соответствующей расширению файла, для показа в списке</comment>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Индекс иконки, соответствующей расширению файла, для показа в списке</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+  </resources>
+  <resources uuid="062dac00-94f4-446f-be15-ac03ba96c0db">
+    <name>Описание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Описание</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>255</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="a3a15b80-5c63-44a7-b4cf-666aca9486d0">
+    <name>ТекущаяВерсияРазмер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текущая версия размер</value>
+    </synonym>
+    <comment>Размер файла версии</comment>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Размер файла версии</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+    <indexing>Index</indexing>
+  </resources>
+  <resources uuid="4904f9d5-f709-46b7-92d1-6a2834b6dedb">
+    <name>ХранитьВерсии</name>
+    <synonym>
+      <key>ru</key>
+      <value>Хранить версии</value>
+    </synonym>
+    <comment>Хранить версии - если Ложь, у файла всегда одна версия - активная</comment>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Хранить версии - если Ложь, у файла всегда одна версия - активная</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:BooleanValue"/>
+  </resources>
+  <resources uuid="56970143-90c7-4c83-b1ae-d84a7f875fb3">
+    <name>ТекущаяВерсия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текущая версия</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВерсииФайлов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </resources>
+  <resources uuid="0ad4f41b-d14a-4275-8a40-439259612f87">
+    <name>ТекущаяВерсияРасширение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текущая версия расширение</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <dimensions uuid="c5a19268-7656-4b2a-bf05-0269996b96d4">
+    <name>Редактирует</name>
+    <synonym>
+      <key>ru</key>
+      <value>Редактирует</value>
+    </synonym>
+    <comment>Пользователь, занявший файл для редактирования</comment>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Кто редактирует файл сейчас</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <quickChoice>DontUse</quickChoice>
+    <createOnInput>Use</createOnInput>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:ReferenceValue">
+      <value>Catalog.Пользователи.EmptyRef</value>
+    </fillValue>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="739fc901-c245-4dae-95b9-0f91f1aef6c9">
+    <name>Наименование</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наименование</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>255</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </dimensions>
+  <dimensions uuid="6be51995-9efd-48c7-8082-3eb3a4296841">
+    <name>Файл</name>
+    <synonym>
+      <key>ru</key>
+      <value>Файл</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Файлы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="58b3a69c-06c4-462d-84d8-9ce447c12df2">
+    <name>ВладелецФайла</name>
+    <synonym>
+      <key>ru</key>
+      <value>Владелец</value>
+    </synonym>
+    <comment>Владелец файла</comment>
+    <type>
+      <types>CatalogRef.Контрагенты</types>
+      <types>BusinessProcessRef.РешениеВопросовВыполненияЗадач</types>
+      <types>BusinessProcessRef.Исполнение</types>
+      <types>DocumentRef.УдалитьПроизвольныйЭД</types>
+      <types>CatalogRef.ПапкиФайлов</types>
+      <types>DocumentRef.ТранспортныйКонтейнерЭДО</types>
+      <types>DocumentRef.ВходящееПисьмо</types>
+      <types>BusinessProcessRef.Приглашение</types>
+      <types>DocumentRef.ИсходящееПисьмо</types>
+      <types>DocumentRef.Задача</types>
+      <types>CatalogRef.Должности</types>
+      <types>BusinessProcessRef.Утверждение</types>
+      <types>CatalogRef.ДокументыПредприятия</types>
+      <types>CatalogRef.СообщенияОбсуждений</types>
+      <types>DocumentRef.ДействиеЗадачи</types>
+      <types>BusinessProcessRef.КомплексныйПроцесс</types>
+      <types>BusinessProcessRef.Рассмотрение</types>
+      <types>CatalogRef.СообщениеЭДОПрисоединенныеФайлы</types>
+      <types>CatalogRef.Мероприятия</types>
+      <types>BusinessProcessRef.Согласование</types>
+      <types>BusinessProcessRef.Ознакомление</types>
+      <types>BusinessProcessRef.Регистрация</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Владелец файла</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:ReferenceValue">
+      <value>Catalog.ПапкиФайлов.EmptyRef</value>
+    </fillValue>
+    <master>true</master>
+  </dimensions>
+</mdclass:InformationRegister>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="99dff83f-02fc-460f-9d10-53ce14306319">
+  <producedTypes>
+    <managerType typeId="dc9d911c-2a89-4a25-a1fd-c4351f052184" valueTypeId="204481d7-37c8-4e73-bd94-5e2adcf3b0e4"/>
+    <valueManagerType typeId="35fa16bb-687c-4f66-bc4f-8e898e23b629" valueTypeId="523472a5-03b1-4cf5-a8aa-79605ffcf7d5"/>
+    <valueKeyType typeId="ff468a3a-a0f9-407a-a1ae-fd17f2890766" valueTypeId="f4f37927-f9d3-4d2e-bc66-6d61712b3137"/>
+  </producedTypes>
+  <name>ИспользоватьПредпросмотрФайлов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать предпросмотр файлов</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

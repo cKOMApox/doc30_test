@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="185f13fa-c639-4188-a8fe-75cc59609b8a">
+  <producedTypes>
+    <refType typeId="f4a5b83a-2c64-4603-bb19-45cca055b955" valueTypeId="9ae189f3-f1e2-4505-ab4a-8191ec6868f6"/>
+    <listType typeId="7c5f2e42-9f75-4ce5-859b-86b9666a908e" valueTypeId="d7d02658-0c50-4237-817f-56004a1b1e6b"/>
+    <managerType typeId="ccb5c0aa-5526-4106-b70f-d359cd4a91c2" valueTypeId="6d79bb17-2c9d-41e0-9fd3-f757a9af715b"/>
+  </producedTypes>
+  <name>ВариантыДоступностиИзмененияДействий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Варианты доступности изменения действий</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="5bc6cd5f-fd1d-47a3-8dd5-b1c38941fc7d">
+    <name>Запрещено</name>
+    <synonym>
+      <key>ru</key>
+      <value>Запрещено</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a90d934d-66b2-4631-9b16-4ac1867e0fdc">
+    <name>Разрешено</name>
+    <synonym>
+      <key>ru</key>
+      <value>Разрешено</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="99000e16-d78c-4b04-a7ed-ace9f17d1178">
+    <name>Авто</name>
+    <synonym>
+      <key>ru</key>
+      <value>Разрешено, если не заданы в настройках</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b0f8ca05-d2f4-4872-b226-5599d8d12cba">
+    <name>РазрешеноДобавлять</name>
+    <synonym>
+      <key>ru</key>
+      <value>Разрешено только добавлять</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

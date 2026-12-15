@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="458f53e8-08fc-4840-a6fc-9c4ece9fd491">
+  <producedTypes>
+    <refType typeId="c45332ac-12de-4368-8a25-c2bbf4cb7d43" valueTypeId="1045d80d-5147-407f-b1cf-386616cc196e"/>
+    <listType typeId="9268946a-08df-4687-b4b3-c2a87c319504" valueTypeId="07450928-ee86-43b7-a1a1-ae97738d9aba"/>
+    <managerType typeId="8bb861a4-3c4b-4888-a491-c27614f5b2f4" valueTypeId="c05e1e06-b67c-4813-b1e3-60fd4911815d"/>
+  </producedTypes>
+  <name>РазрезыПравилОбработкиДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Разрезы правил обработки документов</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="71482a46-309d-4e8d-b976-4f3ffc772b32">
+    <name>ЭлементВидовогоСостава</name>
+    <synonym>
+      <key>ru</key>
+      <value>Видовой состав</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="112eca1a-552e-4f35-af90-d890ed61f19a">
+    <name>Тематика</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тематика</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

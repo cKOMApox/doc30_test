@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="10716a3a-f891-476e-a4ba-448679d662aa">
+  <producedTypes>
+    <managerType typeId="c5ce990c-3d7c-4677-bd74-0c19ac858ca0" valueTypeId="0b778733-0bc0-4189-a87b-43952cfe0dd0"/>
+    <valueManagerType typeId="0c03407d-aa96-4e42-a501-a6870672439c" valueTypeId="e334fa6e-d14b-4c87-854b-098ded5f1696"/>
+    <valueKeyType typeId="8318a034-f107-4ee0-adc4-8984f1963162" valueTypeId="80540e73-ee47-4512-b208-e2e39a175a54"/>
+  </producedTypes>
+  <name>ВремяХраненияЖурналаВыгрузокВССТУ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Время хранения записей журнала выгрузок в ССТУ</value>
+  </synonym>
+  <comment>Число дней</comment>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>6</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <toolTip>
+    <key>ru</key>
+    <value>Выгрузки в ССТУ старше этого срока автоматически удаляются. 0 - удаление отключено.</value>
+  </toolTip>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

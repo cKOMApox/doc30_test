@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ea5777b8-733c-4d81-a738-f13291405836">
+  <name>ОбработкаОчередиРасширенияРабочихГрупп</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обработка очереди расширения рабочих групп (общая)</value>
+  </synonym>
+  <methodName>CommonModule.РаботаСРабочимиГруппами.ОбработкаОчередиРасширенияРабочихГрупп</methodName>
+  <use>true</use>
+  <predefined>true</predefined>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

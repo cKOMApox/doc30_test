@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dd87cf90-ee83-44df-9c02-3acad5854a15">
+  <name>ТаймлистОбработкаЗаданий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Таймлист обработка заданий</value>
+  </synonym>
+  <methodName>CommonModule.Таймлист.ОбработатьЗадания</methodName>
+  <predefined>true</predefined>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

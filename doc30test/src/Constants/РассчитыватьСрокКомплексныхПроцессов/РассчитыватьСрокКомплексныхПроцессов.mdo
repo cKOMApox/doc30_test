@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ad150808-061e-4860-b756-682281a450ba">
+  <producedTypes>
+    <managerType typeId="bf4e224a-56d9-43a3-b5b0-5dd40fcec08d" valueTypeId="ba139cb3-c0d6-422e-b398-fee0c7e8c6c8"/>
+    <valueManagerType typeId="5496fb44-4f59-4b48-86f4-89629f528ccd" valueTypeId="71bc29f7-2af2-45a6-9e7e-540bbe9dd52b"/>
+    <valueKeyType typeId="e204c38f-33db-44d8-b350-5530c6db6683" valueTypeId="3543a5a1-6d54-4041-b24b-9c0e92fa7603"/>
+  </producedTypes>
+  <name>РассчитыватьСрокКомплексныхПроцессов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Рассчитывать срок комплексных процессов</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

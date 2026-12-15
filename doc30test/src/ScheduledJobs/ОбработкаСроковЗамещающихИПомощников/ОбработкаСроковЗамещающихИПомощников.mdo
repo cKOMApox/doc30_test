@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="279c2790-ec68-4751-90e6-d79522db8f91">
+  <name>ОбработкаСроковЗамещающихИПомощников</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обработка сроков замещающих и помощников</value>
+  </synonym>
+  <methodName>CommonModule.ЗамещающиеИПомощники.ОбработкаСроковЗамещающихИПомощников</methodName>
+  <use>true</use>
+  <predefined>true</predefined>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

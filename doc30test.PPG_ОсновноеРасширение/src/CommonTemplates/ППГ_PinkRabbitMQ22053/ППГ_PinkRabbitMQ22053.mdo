@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonTemplate xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="470ed0e0-313c-4050-b2ea-9c289f2fd291">
+  <name>ППГ_PinkRabbitMQ22053</name>
+  <synonym>
+    <key>ru</key>
+    <value>ППГ pink rabbit m q v2.2.0.53</value>
+  </synonym>
+  <templateType>BinaryData</templateType>
+</mdclass:CommonTemplate>

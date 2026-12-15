@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4cdb1b36-26b1-4bb8-bdfd-b4ad88a1a5ea">
+  <producedTypes>
+    <selectionType typeId="99af3036-cf28-4fb9-bda6-10ffb097326a" valueTypeId="687c9c33-dcf4-4cce-be46-d1f5bdbd43b0"/>
+    <listType typeId="05b70cef-4ad9-4286-b0fd-ec0e9429083d" valueTypeId="e77e127c-d532-4ce0-aaf0-c522e17dd558"/>
+    <managerType typeId="7039fa59-d4f1-48f0-91ff-1e1419032194" valueTypeId="a2b56fd4-35e3-4467-af92-1c6963c7678d"/>
+    <recordSetType typeId="96c8b9b5-5dfe-444e-abfc-ba10c2eaf03a" valueTypeId="ebff7f6e-bc57-4cb7-b78f-3c11b4b08486"/>
+    <recordKeyType typeId="d1f23a2c-7c01-4f1b-8121-0161c3b421bf" valueTypeId="ce5e5a0d-bc36-479e-85b9-15a2ce5a0105"/>
+    <recordType typeId="98f18856-fd2f-4909-94a0-4a131d73fc81" valueTypeId="ebfea00f-d42d-45c8-acce-86a599772d69"/>
+    <recordManagerType typeId="d8275c42-24d6-4e74-84af-18e176bade14" valueTypeId="d5bde120-17de-4695-bbb7-dd16f9adfe87"/>
+  </producedTypes>
+  <name>ФайлыСКомментариямиWord</name>
+  <synonym>
+    <key>ru</key>
+    <value>Файлы с комментариями word</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <dimensions uuid="5b6bb788-9e7d-4772-b617-081345c137ab">
+    <name>Файл</name>
+    <synonym>
+      <key>ru</key>
+      <value>Файл</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Файлы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="b98905ee-9972-48db-b2dd-279df6251509">
+    <name>НомерИтерации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номер итерации</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b30c45cd-d036-4e06-b0af-4d7f95b38bd8">
+  <producedTypes>
+    <managerType typeId="d962c4b2-aa31-4d57-a2c6-14d48a0d40cc" valueTypeId="78691a7b-bf04-40c4-8df3-b617d503e349"/>
+    <valueManagerType typeId="4f573554-4313-4f12-be39-8287ab0f13d6" valueTypeId="7871eaf3-97fe-495a-a15e-20339b2d5c4f"/>
+    <valueKeyType typeId="18ccaacc-c284-4d8b-b2d7-d3cb65158551" valueTypeId="a100371f-d85b-4a6b-8d51-c21047573a3d"/>
+  </producedTypes>
+  <name>ИспользоватьПравилаКоммуникаций</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать правила коммуникаций</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

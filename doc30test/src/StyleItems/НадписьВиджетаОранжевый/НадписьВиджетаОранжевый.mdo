@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:StyleItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7a973b3b-dc25-4314-a708-906d8e8d9c0c">
+  <name>НадписьВиджетаОранжевый</name>
+  <synonym>
+    <key>ru</key>
+    <value>Надпись виджета оранжевый</value>
+  </synonym>
+  <value xsi:type="core:ColorValue">
+    <value xsi:type="core:ColorDef">
+      <red>80</red>
+      <green>80</green>
+      <blue>80</blue>
+    </value>
+  </value>
+</mdclass:StyleItem>

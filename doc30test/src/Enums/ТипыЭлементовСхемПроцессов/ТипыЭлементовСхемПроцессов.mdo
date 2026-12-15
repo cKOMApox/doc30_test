@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="197cc196-8f2c-4735-8f0b-22e8a26210ee">
+  <producedTypes>
+    <refType typeId="5cc224c4-c808-42ca-b1aa-a4b93b7b7154" valueTypeId="14c63665-de88-4dff-b1f8-b347ecba29dc"/>
+    <listType typeId="a96d5ab3-e251-424a-9ad8-a9ffa70f44c8" valueTypeId="49f26dcf-ee99-4ffb-a791-cfe4d4a08f62"/>
+    <managerType typeId="6e071b80-b545-4076-a634-df8bffdb7f55" valueTypeId="74f3d20e-214f-4bfe-a6c9-5a38f4f70b0b"/>
+  </producedTypes>
+  <name>ТипыЭлементовСхемПроцессов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы элементов схем процессов</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="2a026ff8-4d63-4a23-9d10-a41fc52fedef">
+    <name>ВложенныйПроцесс</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вложенный процесс</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="41111f9a-3851-4d31-b9b4-84c62f702fc7">
+    <name>Действие</name>
+    <synonym>
+      <key>ru</key>
+      <value>Действие</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7dce85f1-7fcb-4170-9548-cc5497507079">
+    <name>ДекоративнаяЛиния</name>
+    <synonym>
+      <key>ru</key>
+      <value>Декоративная линия</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f4fd3657-8e6a-4a7f-9add-d3f216aee43f">
+    <name>Декорация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Декорация</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d85ff073-866e-44f8-82cc-b1e774d008a0">
+    <name>Завершение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Завершение</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="58551814-f5d1-474d-b7ab-add62073e450">
+    <name>Разделение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Разделение</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3bc331d0-798c-4219-9344-5c77d86bb708">
+    <name>Скрипт</name>
+    <synonym>
+      <key>ru</key>
+      <value>Скрипт</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="84ea796d-e2e6-4b27-a03b-410050af9240">
+    <name>Слияние</name>
+    <synonym>
+      <key>ru</key>
+      <value>Слияние</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e1a9b1b9-95b8-4d4f-8110-0c28bf1f7d30">
+    <name>Старт</name>
+    <synonym>
+      <key>ru</key>
+      <value>Старт</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="deb9b163-f296-455b-95d9-7cea533a3e42">
+    <name>Условие</name>
+    <synonym>
+      <key>ru</key>
+      <value>Условие</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

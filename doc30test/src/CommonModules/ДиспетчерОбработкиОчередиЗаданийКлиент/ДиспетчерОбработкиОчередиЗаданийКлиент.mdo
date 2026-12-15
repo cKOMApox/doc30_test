@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2584bb25-d265-4762-8bb3-1f8c149e1175">
+  <name>ДиспетчерОбработкиОчередиЗаданийКлиент</name>
+  <synonym>
+    <key>ru</key>
+    <value>Диспетчер обработки очереди заданий (клиент)</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

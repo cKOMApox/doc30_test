@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="da5aa0b6-5433-4054-8d8d-4969078b5e35">
+  <name>ЗаписыватьЗамерыВремениВоВнешнийБуферДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Записывать замеры времени во внешний буфер данных</value>
+  </synonym>
+  <location>Constant.ЗаписыватьЗамерыВремениВоВнешнийБуферДанных</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

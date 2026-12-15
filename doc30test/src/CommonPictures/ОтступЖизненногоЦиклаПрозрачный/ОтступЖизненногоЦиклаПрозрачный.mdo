@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bd367297-d6a2-4f00-8222-1d6a6de17226">
+  <name>ОтступЖизненногоЦиклаПрозрачный</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отступ жизненного цикла прозрачный</value>
+  </synonym>
+</mdclass:CommonPicture>

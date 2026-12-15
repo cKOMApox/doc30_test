@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="68136b3a-948e-4766-94dd-4ce2cd13ffd6" extendedConfigurationObject="479f7b6c-de22-408e-84e0-0a86bb8ed60d">
+  <producedTypes>
+    <objectType typeId="04446ef4-2ae8-4bb7-9614-b5fea182ba9a" valueTypeId="8ad35ddb-0c36-4838-8bb6-2489a2250b93"/>
+    <refType typeId="77e39cd4-8d55-41fc-b15a-0c8d35e4a673" valueTypeId="608216b0-3f01-4df5-8445-4ef44ee525e7"/>
+    <selectionType typeId="4f1d9705-e226-41d8-a256-151c3dc75556" valueTypeId="cdbb83ee-5555-4b21-b8c9-41f54081b1c1"/>
+    <listType typeId="af96ffa9-05c7-45a8-9987-16a6681a8e3c" valueTypeId="d6e89adc-3833-4950-a0e5-39273ee311b9"/>
+    <managerType typeId="3569417c-30ae-4a73-8cc3-0977f820bed0" valueTypeId="bf280e81-8377-4dae-aa3f-01f685b9cc25"/>
+  </producedTypes>
+  <name>КлассификаторПолномочийМЧД003</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <forms uuid="a4a91467-a5a9-4e44-824b-114e851fd6ae" extendedConfigurationObject="af2f02d1-0326-4b89-bd56-18da7202f23f">
+    <name>ФормаВыбора</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Catalog>

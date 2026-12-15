@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e8275cfa-1ab1-46aa-a80a-d6ecfc8b157c">
+  <name>ОтступЖизненногоЦиклаКрасный</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отступ жизненного цикла красный</value>
+  </synonym>
+</mdclass:CommonPicture>

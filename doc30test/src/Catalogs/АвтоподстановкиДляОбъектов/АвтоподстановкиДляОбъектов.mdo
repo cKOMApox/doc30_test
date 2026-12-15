@@ -1,0 +1,463 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2c03cd64-3ff5-495f-ab69-b51dee54de2d">
+  <producedTypes>
+    <objectType typeId="b550f6ee-b0da-4c5a-bf02-2eeb07c80de0" valueTypeId="abefafdb-4d30-458f-a6d1-bec690d47f70"/>
+    <refType typeId="646b0c9c-3adb-4a0d-9905-653bd95104ae" valueTypeId="d59c6aac-6cef-4d7c-a572-964510645ccd"/>
+    <selectionType typeId="cf15a8e8-048a-4f0e-be49-33c43edfc6e8" valueTypeId="ea353ee2-af6a-427b-bfdf-4e0205e94497"/>
+    <listType typeId="92c12cab-ee13-407d-9a4a-b29f95f563f4" valueTypeId="0f199277-1c65-4c82-81b9-df42ab591388"/>
+    <managerType typeId="8f898c51-e57a-4beb-8f38-6e53ca5bb3e5" valueTypeId="7c9dfac3-6f93-4796-a515-6c7d4b5f7089"/>
+  </producedTypes>
+  <name>АвтоподстановкиДляОбъектов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Автоподстановки для объектов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.АвтоподстановкиДляОбъектов.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>PredefinedDataName</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Predefined</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>IsFolder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Owner</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Parent</name>
+    <synonym>
+      <key>ru</key>
+      <value>Группа</value>
+    </synonym>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:ReferenceValue">
+      <value>Catalog.АвтоподстановкиДляОбъектов.EmptyRef</value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Description</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Code</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Автоподстановка для объектов</value>
+  </objectPresentation>
+  <hierarchical>true</hierarchical>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="e961faf2-9aee-43e1-a5eb-1bf96b2f9510">
+      <name>АдресатДокумента</name>
+      <description>Адресат документа</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="cf23ff19-d3c0-43cf-9634-2ff3323423b0">
+      <name>ВсеКоллегиОтветственногоЗаДокумент</name>
+      <description>Все коллеги ответственного за документ</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b5d9b118-4aba-49cd-b520-38a063fc1391">
+      <name>ВсеКоллегиПодготовившегоДокумент</name>
+      <description>Все коллеги подготовившего документ</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="82b1de31-4cd7-423a-a8a1-75e82664cb02">
+      <name>ВсеПодчиненныеОтветственногоЗаДокумент</name>
+      <description>Все подчиненные ответственного за документ</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="60851581-a252-4188-a234-3295e69bb85e">
+      <name>ВсеПодчиненныеПодготовившегоДокумент</name>
+      <description>Все подчиненные подготовившего документ</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7146b710-af5a-47e6-83da-06d91a93ff64">
+      <name>ВсеПодчиненныеТекущегоПользователя</name>
+      <description>Все подчиненные текущего пользователя</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b6caee8c-403e-4f67-9a91-ff6b6e53265e">
+      <name>ВсеРуководителиОтветственногоЗаДокумент</name>
+      <description>Все руководители ответственного за документ</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="3b8216f4-c7f4-46ad-b1ff-1ce9ee38bdf8">
+      <name>ВсеРуководителиПодготовившегоДокумент</name>
+      <description>Все руководители подготовившего документ</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="96b876fc-47a6-4882-9da6-895294c0206c">
+      <name>ВсеРуководителиТекущегоПользователя</name>
+      <description>Все руководители текущего пользователя</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a3aaf372-7edd-4215-95e2-45802ab73b4f">
+      <name>ВсеСогласовавшиеДокумент</name>
+      <description>Все согласовавшие документ</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0b8344a4-0914-4a1b-ad20-210f6f358921">
+      <name>ЗарегистрировалДокумент</name>
+      <description>Зарегистрировал документ</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4ee2a076-17fc-4203-89ed-6d10b7ce2d0b">
+      <name>НепосредственныйРуководительОтветственногоЗаДокумент</name>
+      <description>Непосредственный руководитель ответственного за документ</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="274a6fd6-bef4-4ab3-8bef-354d213a1bcd">
+      <name>НепосредственныйРуководительПодготовившегоДокумент</name>
+      <description>Непосредственный руководитель подготовившего документ</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="447ced70-6d74-4036-bec5-3289f1b2b576">
+      <name>НепосредственныйРуководительТекущегоПользователя</name>
+      <description>Непосредственный руководитель текущего пользователя</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="cf34fd97-a8c3-4e69-a8f3-c743ee788e64">
+      <name>ОтветственныйЗаДокумент</name>
+      <description>Ответственный за документ</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d700424d-fd26-4cb9-bebf-615638ce83eb">
+      <name>ПодготовилДокумент</name>
+      <description>Подготовил документ</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="29397a45-d777-48c4-84d2-cf1f8015f9c5">
+      <name>ПодразделениеПодготовившегоДокумент</name>
+      <description>Подразделение подготовившего документ</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7e0822b5-1724-4807-bf68-a543be2611ad">
+      <name>РуководительОрганизации</name>
+      <description>Руководитель организации</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c8b8c997-b982-4588-9b11-a9a601e8bcf8">
+      <name>РуководительПодразделенияДокумента</name>
+      <description>Руководитель подразделения документа</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="04c70f3a-e5b4-42e4-9013-bd43f50e0770">
+      <name>ТекущийПользователь</name>
+      <description>Текущий пользователь</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2e2c4e77-6d75-4de3-9dfa-5bd6b0977922">
+      <name>ПредседательМероприятия</name>
+      <description>Председатель мероприятия</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f75c1008-8eea-441e-9113-bb8a061b7002">
+      <name>СекретарьМероприятия</name>
+      <description>Секретарь мероприятия</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6a5229d3-518c-43ae-92be-ba9f515e6856">
+      <name>ОрганизаторМероприятия</name>
+      <description>Организатор мероприятия</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f6ec84d3-2940-4f66-b231-758f18c00543">
+      <name>КураторМероприятия</name>
+      <description>Куратор мероприятия</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f194f9be-d69c-4053-853b-80aad2d2b227">
+      <name>ОтветственныеЗаПрограммуМероприятия</name>
+      <description>Ответственные за программу мероприятия</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="11635f27-a1ef-45d7-80f5-a2997825bad8">
+      <name>УчастникиМероприятия</name>
+      <description>Участники мероприятия</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f7378e16-cef3-412a-9790-007e0b1f0e63">
+      <name>ИсполнителиПротоколаМероприятия</name>
+      <description>Исполнители протокола мероприятия</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="93a77368-eb3e-40b0-a4de-b332d5f4e3a8">
+      <name>ИсполнителиПротоколаМероприятияДляКоторыхТребуетсяИсполнение</name>
+      <description>Исполнители протокола мероприятия, для которых требуется исполнение</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="766001ce-3b6c-4ad0-87d6-71e695addce9">
+      <name>НепосредственныйРуководительИсполнителя</name>
+      <description>Непосредственный руководитель исполнителя</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d6893f21-7372-453f-b3fe-2c73b2983829">
+      <name>ВсеНеСогласовавшиеДокумент</name>
+      <description>Все не согласовавшие документ</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="89e74c1e-a64a-4ae0-939a-a0dd4f755534">
+      <name>РуководительПроекта</name>
+      <description>Руководитель проекта</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.АвтоподстановкиДляОбъектов.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.АвтоподстановкиДляОбъектов.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="6d334019-e877-4255-9fa9-47da2333a83d">
+    <name>Выражение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выражение</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="2d3b3ca5-611b-4f7d-9923-33f37b6e42a1">
+    <name>ДатаИзменения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Изменена</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="37098cae-b015-465b-87e3-21db9b5e9a98">
+    <name>ДатаСоздания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Создана</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="77466a43-77d6-4b89-af43-8f852083d517">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="4ed0999d-c995-4768-b51c-141bd81dc06e">
+    <name>ТипОбъекта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип объекта</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ТипыОбъектов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <choiceParameters>
+      <name>Потребитель</name>
+      <value xsi:type="core:ReferenceValue">
+        <value>Catalog.АвтоподстановкиДляОбъектов.EmptyRef</value>
+      </value>
+    </choiceParameters>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <use>ForFolderAndItem</use>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="6b20483e-f7a6-410e-9010-a90792c5279b">
+    <name>ФормаПроверки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма проверки</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="d22751a8-3f60-4acf-ad8e-13dda7b15154">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="34c6bdca-68fb-4a65-84b4-e1a55aab7fe6">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <commands uuid="8ad84f67-9743-4d8c-802b-20b776142958">
+    <name>Проверить</name>
+    <synonym>
+      <key>ru</key>
+      <value>Проверить...</value>
+    </synonym>
+    <group>FormCommandBarImportant</group>
+    <commandParameterType>
+      <types>CatalogRef.АвтоподстановкиДляОбъектов</types>
+    </commandParameterType>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:Catalog>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6b8b9e70-1009-4599-a066-d028a818d103">
+  <name>СинхронизацияДанныхЧерезУниверсальныйФорматРегистрацияНабора</name>
+  <synonym>
+    <key>ru</key>
+    <value>Синхронизация данных через универсальный формат регистрация набора</value>
+  </synonym>
+  <source>
+    <types>InformationRegisterRecordSet.ДокументыФизическихЛиц</types>
+  </source>
+  <event>BeforeWrite</event>
+  <handler>CommonModule.ОбменДаннымиСобытияДокументооборот.СинхронизацияДанныхЧерезУниверсальныйФорматПередЗаписьюРегистра</handler>
+</mdclass:EventSubscription>

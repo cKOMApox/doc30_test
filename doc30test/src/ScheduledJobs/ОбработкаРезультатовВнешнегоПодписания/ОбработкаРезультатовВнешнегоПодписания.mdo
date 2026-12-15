@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="03476843-d3e5-404c-a19e-0c9f4a24892e">
+  <name>ОбработкаРезультатовВнешнегоПодписания</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обработка результатов внешнего подписания</value>
+  </synonym>
+  <methodName>CommonModule.РаботаСВнешнимПодписанием.ОбработкаРезультатовВнешнегоПодписания</methodName>
+  <key>ОбработкаРезультатовВнешнегоПодписания</key>
+  <use>true</use>
+  <predefined>true</predefined>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

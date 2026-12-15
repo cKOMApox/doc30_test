@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4b027b25-24b5-4890-822e-dba49eac86aa">
+  <name>ИспользоватьСервис1сShare</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать сервис &quot;1С:Share&quot;</value>
+  </synonym>
+  <location>Constant.ИспользоватьСервис1сShare</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>DataProcessor.СервисShare.Command.ЗагрузитьДокументПоСсылке</content>
+  <content>Subsystem.ЭлектронноеВзаимодействие.Subsystem.СервисShare</content>
+  <content>DataProcessor.СервисShare</content>
+  <content>CommonForm.Сервис1СShareФайлыДляОтправки</content>
+  <content>CommonCommand.ПоделитьсяДокументомShare</content>
+  <content>InformationRegister.Сервис1СShareКэшФайловОтправки</content>
+  <content>CommonCommand.Сервис1СShareЗагрузитьДокументПоСсылке</content>
+  <content>CommonForm.Сервис1СShareФайлыДляЗагрузки</content>
+  <content>InformationRegister.Сервис1СShareКэшВидовДокументов</content>
+</mdclass:FunctionalOption>

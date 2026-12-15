@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="60b593d0-5fbf-498f-b322-7741d8b38cb6">
+  <name>ГраницаКонтейнераВиджетаЗеленый</name>
+  <synonym>
+    <key>ru</key>
+    <value>Граница контейнера виджета зеленый</value>
+  </synonym>
+</mdclass:CommonPicture>

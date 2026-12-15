@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9c44699b-76a9-467b-a594-5f4020cdea81">
+  <name>СозданиеИсходящегоЭДВРучномРежиме</name>
+  <synonym>
+    <key>ru</key>
+    <value>Создание Исходящего электронного документа</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+</mdclass:CommonForm>

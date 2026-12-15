@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="43813680-ffa9-4a24-a098-34654399ce17">
+  <producedTypes>
+    <managerType typeId="687568a1-c2bf-4308-b101-06c5dfa6cf83" valueTypeId="8138c344-fa47-43e0-807a-0625bbde9b31"/>
+    <valueManagerType typeId="a81d14a8-9a7a-49ab-8e29-ba8f098a7deb" valueTypeId="b28cd30d-ff07-4e15-adff-f5f388a37c73"/>
+    <valueKeyType typeId="1b102b0f-a27b-4661-8c13-ed3f2c636d13" valueTypeId="adc2ab95-0ad2-449a-99b9-2b683109ccde"/>
+  </producedTypes>
+  <name>ИспользоватьРеестры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать реестры</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

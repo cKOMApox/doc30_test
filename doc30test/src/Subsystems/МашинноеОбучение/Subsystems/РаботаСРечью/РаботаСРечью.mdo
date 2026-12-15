@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b0d62176-201c-4664-ae19-b308d0909881">
+  <name>РаботаСРечью</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работа с речью</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>CommonPicture.МодельРаспознаванияРечиДоступна</content>
+  <content>CommonPicture.МодельРаспознаванияРечиЛокальная</content>
+  <content>CommonPicture.МодельРаспознаванияРечиНеДоступна</content>
+  <content>CommonPicture.МодельРаспознаванияРечиОблачная</content>
+  <content>CommonPicture.МодельРаспознаванияРечиСкачать</content>
+  <content>CommonPicture.ЧерныйМикрофон</content>
+  <content>CommonPicture.КрасныйМикрофон</content>
+  <content>CommonModule.ПоляВводаКлиент</content>
+  <content>CommonModule.ОбработкаРаспознанногоТекстаКлиентСервер</content>
+  <content>DataProcessor.ПанельАдминистрированияРаботыСРечью</content>
+  <content>Constant.НастройкиРаботыСРечью</content>
+  <content>CommonModule.ПараметрыРаспознаванияРечи</content>
+  <content>CommonModule.ПараметрыРаспознаванияРечиКлиент</content>
+  <content>DataProcessor.ПараметрыРаспознаванияРечи</content>
+  <content>Constant.ТокенСеансаРаботыСРечью</content>
+  <content>Constant.ОбщаяГрамматикаРаботыСРечью</content>
+  <content>StyleItem.ЦветНедоступногоТекста</content>
+  <content>Role.БазовыеПраваРаботаСРечью</content>
+  <content>CommonModule.ОбработкаРаспознанногоТекстаКлиентСерверПовтИсп</content>
+  <content>InformationRegister.ПараметрыРаспознаванияРечи</content>
+  <content>CommonModule.РаботаСРечьюБМОСервер</content>
+  <content>CommonModule.РаботаСРечьюБМОКлиент</content>
+  <content>CommonModule.РаботаСРечьюБМОКлиентТолько8323</content>
+  <content>CommonModule.РаботаСРечьюЖурналированиеКлиент</content>
+  <content>CommonModule.РаботаСРечьюЖурналированиеВызовСервера</content>
+  <content>CommonForm.ПожаловатьсяНаРезультатРаспознаванияРечи</content>
+  <content>CommonModule.РаботаСРечьюБМОСерверТолько8323</content>
+  <content>CommonPicture.ДиалогВосклицания16</content>
+  <content>CommonModule.СемантическийАнализ</content>
+  <content>CommonModule.РаботаСРечьюБМОКлиентСервер</content>
+  <content>CommonPicture.РаспознаваниеРечи72</content>
+  <parentSubsystem>Subsystem.МашинноеОбучение</parentSubsystem>
+</mdclass:Subsystem>

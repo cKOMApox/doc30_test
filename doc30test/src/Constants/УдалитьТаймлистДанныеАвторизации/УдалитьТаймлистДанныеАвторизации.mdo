@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d5a09574-0197-4171-82eb-d76f722c82b1">
+  <producedTypes>
+    <managerType typeId="8c9b6505-5256-4cbb-ab73-ff55cca806f4" valueTypeId="2bdbfed1-3a87-4631-98fd-3b1decc56309"/>
+    <valueManagerType typeId="fd4e5e1a-dd62-4182-97bb-8663898479fa" valueTypeId="e19b05c8-3d1e-4443-8e73-4fb5a6975e7b"/>
+    <valueKeyType typeId="80c9cc4a-e350-41f8-b561-02843b59cfc9" valueTypeId="e8ea9702-40f6-4c84-abd8-c6206d682154"/>
+  </producedTypes>
+  <name>УдалитьТаймлистДанныеАвторизации</name>
+  <synonym>
+    <key>ru</key>
+    <value>(не используется) Таймлист данные авторизации</value>
+  </synonym>
+  <comment>Удалено в релизе 3.0.17</comment>
+  <type>
+    <types>ValueStorage</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

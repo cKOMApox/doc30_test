@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="aa032a5e-b0fb-4343-a1d0-00504909c765">
+  <name>ЗагрузкаЗамеровВремени</name>
+  <synonym>
+    <key>ru</key>
+    <value>Загрузка замеров времени</value>
+  </synonym>
+  <methodName>CommonModule.ОценкаПроизводительностиДокументооборот.ЗагрузитьЗамерыИзВнешнегоБуфера</methodName>
+  <predefined>true</predefined>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

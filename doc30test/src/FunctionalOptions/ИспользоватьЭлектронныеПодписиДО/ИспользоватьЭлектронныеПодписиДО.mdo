@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="251d8db9-540f-4679-a382-bb4e59f63518">
+  <name>ИспользоватьЭлектронныеПодписиДО</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать электронные подписи (Документооборот)</value>
+  </synonym>
+  <location>Constant.ИспользоватьЭлектронныеПодписи</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.ДанныеОзнакомленияПодПодпись.Attribute.Подписана</content>
+  <content>Catalog.Мероприятия.Attribute.ПодписанЭП</content>
+  <content>Catalog.ДействияСогласования.Attribute.ПодписыватьУЭП</content>
+  <content>Catalog.НастройкиДействийСогласования.Attribute.ПодписыватьУЭП</content>
+  <content>Catalog.ДействияИсполнения.Attribute.ПодписыватьРезолюцииЭП</content>
+  <content>BusinessProcess.Согласование.Attribute.ПодписыватьЭП</content>
+  <content>Catalog.ДокументыПредприятия.Attribute.ПодписанЭП</content>
+  <content>Catalog.ШаблоныУтверждения.Attribute.ПодписыватьЭП</content>
+  <content>Catalog.ШаблоныСогласования.Attribute.ПодписыватьЭП</content>
+  <content>Catalog.ВизыСогласования.Attribute.Подписана</content>
+  <content>Catalog.НастройкиДействийОзнакомления.Attribute.ПодписыватьУЭП</content>
+  <content>BusinessProcess.Утверждение.Attribute.ПодписыватьЭП</content>
+  <content>InformationRegister.ДанныеДокументовПредприятия.Resource.ПодписанЭП</content>
+  <content>Catalog.Резолюции.Attribute.Подписана</content>
+  <content>Catalog.НастройкиДействийИсполнения.Attribute.ПодписыватьРезолюцииЭП</content>
+  <content>Catalog.ДействияОзнакомления.Attribute.ПодписыватьУЭП</content>
+  <content>Catalog.ШаблоныПриглашения.Attribute.ПодписыватьЭП</content>
+</mdclass:FunctionalOption>

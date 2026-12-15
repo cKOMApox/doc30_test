@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5c3228fb-8e88-495f-901a-21cf7934e999">
+  <producedTypes>
+    <managerType typeId="b59966a1-06e3-48fd-bd68-73f5e9afec55" valueTypeId="cadb8a9d-bf94-4e9d-8fe0-8d9a8a3c9b08"/>
+    <valueManagerType typeId="4238df2f-2444-4982-9426-fa8565e3b811" valueTypeId="955aa0a5-6cfe-4db4-9b10-921873085f56"/>
+    <valueKeyType typeId="a037231b-aa94-4eb2-ac80-a7e19cb0e814" valueTypeId="f2cf1dc4-b225-4732-bc5d-7c4ea0bc7afe"/>
+  </producedTypes>
+  <name>ЧислоПотоковЗагрузкиИз21</name>
+  <synonym>
+    <key>ru</key>
+    <value>Число потоков загрузки из21</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>3</precision>
+    </numberQualifiers>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

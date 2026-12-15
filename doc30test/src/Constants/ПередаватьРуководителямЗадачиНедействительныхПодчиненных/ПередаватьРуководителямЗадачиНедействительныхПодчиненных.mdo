@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9c2355c1-d002-4802-8c74-ff18bc6a83a9">
+  <producedTypes>
+    <managerType typeId="09a1f237-afbb-4b63-851d-d4861481a3d7" valueTypeId="5abe340d-d08f-43a7-8579-991cbbfb6909"/>
+    <valueManagerType typeId="3d394a7d-4773-48f2-bc68-1e7f30f31430" valueTypeId="7da6a459-46ec-4dbe-b978-ff2d2aead6cc"/>
+    <valueKeyType typeId="699a31ff-4629-4539-a5fe-7c3dbe9ad613" valueTypeId="56b8b462-ec20-42c4-93fb-a890b530153b"/>
+  </producedTypes>
+  <name>ПередаватьРуководителямЗадачиНедействительныхПодчиненных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Передавать руководителям задачи недействительных подчиненных</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

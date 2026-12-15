@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c4836e6e-9a9e-4425-bf07-4a75f7ff9535">
+  <name>МК_КарточкаСхемыОбработки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Мобильный клиент карточка схемы обработки</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+</mdclass:CommonForm>

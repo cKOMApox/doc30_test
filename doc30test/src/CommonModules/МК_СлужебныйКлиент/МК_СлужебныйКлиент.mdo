@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="eb67632e-d0d9-47be-ac93-c916005d1310">
+  <name>МК_СлужебныйКлиент</name>
+  <synonym>
+    <key>ru</key>
+    <value>М к служебный клиент</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+</mdclass:CommonModule>

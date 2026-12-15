@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a3bcceab-3b27-40ce-afc2-acf1b98d5cce">
+  <producedTypes>
+    <selectionType typeId="953b1b63-3551-4254-8075-44dc10220276" valueTypeId="7c5806c7-861c-424a-9af5-825368408df5"/>
+    <listType typeId="6277b812-9d35-47ab-a96a-fbb559e5800e" valueTypeId="0103d4cf-1ec1-4f10-954a-4821114a7616"/>
+    <managerType typeId="0f667aef-f996-4476-86db-23c81e31d438" valueTypeId="2d0fad5e-d31f-4246-a19f-e386464af689"/>
+    <recordSetType typeId="a0308b27-bf93-4ed0-8b53-55f720a18c10" valueTypeId="4ca43887-593c-4220-8bbe-8e721e36b3a3"/>
+    <recordKeyType typeId="fdbdac39-a549-4c72-b0a1-44400a70c5be" valueTypeId="b7918585-4482-409a-af6c-43b124f3a5d9"/>
+    <recordType typeId="277543b3-5ada-4485-bd2c-c5c1598e4d2c" valueTypeId="07913cba-84f9-4f6e-b9a2-bd6bb855b07a"/>
+    <recordManagerType typeId="899457a1-1809-4879-88ae-3e961c33dfc1" valueTypeId="b88d55c5-0f8f-4877-8f48-0e46ade38942"/>
+  </producedTypes>
+  <name>ВидыДокументовДля1СШтамп</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды документов передаваемые в 1С Штамп</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <dimensions uuid="e8eab428-4281-4a8e-a77c-4dc04b2003d7">
+    <name>ВидДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид документа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВидыДокументов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <choiceFoldersAndItems>FoldersAndItems</choiceFoldersAndItems>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

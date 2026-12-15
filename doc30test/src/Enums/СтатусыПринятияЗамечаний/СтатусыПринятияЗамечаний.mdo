@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="80844422-1185-4ada-9835-a67fea43213f">
+  <producedTypes>
+    <refType typeId="e1d6c261-dc74-4e81-834a-006166951baa" valueTypeId="f7da8de7-a0b1-48e8-9a33-bf6c31815744"/>
+    <listType typeId="41feb880-417a-4f0c-9618-d3b32783a7ce" valueTypeId="03e474cb-8477-4805-8e92-7b2bd2821a66"/>
+    <managerType typeId="424866ab-d88d-4d72-9b9e-40f397cf30f2" valueTypeId="d715276e-3a95-44e0-9ab7-b80defd41f93"/>
+  </producedTypes>
+  <name>СтатусыПринятияЗамечаний</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы принятия замечаний</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="06567a33-a244-4d78-883c-e393de59df9d">
+    <name>Принята</name>
+    <synonym>
+      <key>ru</key>
+      <value>Принята</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="74d96c03-c0ac-4b31-ab7e-c7142b89d7a4">
+    <name>НеПринята</name>
+    <synonym>
+      <key>ru</key>
+      <value>Не принята</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="c299d545-053a-416a-8bff-ec322652b1d5">
+    <name>ПринятаЧастично</name>
+    <synonym>
+      <key>ru</key>
+      <value>Принята частично</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

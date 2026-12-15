@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f87dc1c2-58f5-4de0-a3e4-002687b0d955">
+  <producedTypes>
+    <managerType typeId="3e7ddbde-a586-4bf6-9396-ef0fda74eda1" valueTypeId="609e561c-27e3-4398-9c38-8d8033482e2a"/>
+    <valueManagerType typeId="094dfb29-153c-465f-b7ff-4a316cb5ef85" valueTypeId="5d6e351e-82b3-4f41-894c-0211917d0d36"/>
+    <valueKeyType typeId="7ec3406c-b9c6-4d6b-be0a-9fa571bcd481" valueTypeId="3efa83e2-9094-4869-81f9-cb2faa89d0ba"/>
+  </producedTypes>
+  <name>ГотовитьПредставленияФайловДляПредпросмотраНаКлиенте</name>
+  <synonym>
+    <key>ru</key>
+    <value>Готовить представления файлов для предпросмотра на клиенте</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

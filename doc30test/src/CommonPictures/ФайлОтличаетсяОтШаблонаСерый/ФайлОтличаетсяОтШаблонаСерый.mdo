@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b5b1dea0-57e1-46f6-8466-f96907737428">
+  <name>ФайлОтличаетсяОтШаблонаСерый</name>
+  <synonym>
+    <key>ru</key>
+    <value>Файл отличается от шаблона серый</value>
+  </synonym>
+</mdclass:CommonPicture>

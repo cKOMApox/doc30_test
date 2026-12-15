@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1d90c2b8-349f-41fd-91ca-184dc8ed7e92">
+  <producedTypes>
+    <selectionType typeId="92a5fdca-97e2-4be3-aa2a-e12ade914923" valueTypeId="a372f65a-a3e3-4a94-ba75-ce2304cb0fe8"/>
+    <listType typeId="8af37296-9db6-400c-ab04-8b0dac2d7928" valueTypeId="ce3bdee4-898d-4618-a108-b29e520bf4e0"/>
+    <managerType typeId="44c6d3fb-efc5-40de-b4d7-de9b93dcad98" valueTypeId="dacd7de4-f5bc-49b8-bbef-3f822d531271"/>
+    <recordSetType typeId="31d2eb2c-9186-4ec8-9969-49375170f24f" valueTypeId="c2d63cfc-5f63-41e9-972e-bda6ec043242"/>
+    <recordKeyType typeId="85876eed-1c07-48ed-bd5b-0d52ec6cb4f3" valueTypeId="4a123de1-0309-4fe6-b2dc-9124c4ba5c26"/>
+    <recordType typeId="68c5e4f9-4289-4d26-9703-94fdd32fdc18" valueTypeId="9bca218c-863d-45ac-93ee-005b6e126c04"/>
+    <recordManagerType typeId="5533e647-a0e1-44ae-a804-0a4b2258519b" valueTypeId="a80b85bb-104e-4d80-8789-484806012542"/>
+  </producedTypes>
+  <name>МаксимальныеДатыЗамеровМетрик</name>
+  <synonym>
+    <key>ru</key>
+    <value>Максимальные даты замеров метрик</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="2766f039-0047-493f-8d3a-5a957a8cd8ec">
+    <name>Дата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="009e27bb-5170-4117-85c2-353d9e74d6b5">
+    <name>Метрика</name>
+    <synonym>
+      <key>ru</key>
+      <value>Метрика</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Метрики</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

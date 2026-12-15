@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="57b2f22f-b374-4e79-8689-719c5b9302e4">
+  <producedTypes>
+    <refType typeId="73afd523-1ba4-4146-930a-d824279f3086" valueTypeId="a6dddc15-f041-414d-80ec-35dfbef99a4a"/>
+    <listType typeId="c0ea2961-7a51-486c-b79c-5a86adf53120" valueTypeId="9e9ebbc0-76e3-4b9b-9b06-3f23b79fb1f0"/>
+    <managerType typeId="9b0ffb5e-cd78-4a11-a887-6c8a63adbb23" valueTypeId="93a90423-6aed-40ae-b7d9-4fc1eb7d8508"/>
+  </producedTypes>
+  <name>ВидыЗамещения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды замещения</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="2c78bac7-db7a-4409-8b9d-4cf5b0e7da61">
+    <name>Замещающие</name>
+    <synonym>
+      <key>ru</key>
+      <value>Замещающие</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="38ff3d9e-87f0-4d63-a01f-2db312a213f3">
+    <name>Помощники</name>
+    <synonym>
+      <key>ru</key>
+      <value>Помощники</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

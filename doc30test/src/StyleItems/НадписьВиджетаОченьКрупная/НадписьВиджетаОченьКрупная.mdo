@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:StyleItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8eda519c-0752-4a9d-b209-8b43fdcf1c3c">
+  <name>НадписьВиджетаОченьКрупная</name>
+  <synonym>
+    <key>ru</key>
+    <value>Надпись виджета очень крупная</value>
+  </synonym>
+  <type>Font</type>
+  <value xsi:type="core:FontValue">
+    <value xsi:type="core:FontRef">
+      <font>Style.ExtraLargeTextFont</font>
+    </value>
+  </value>
+</mdclass:StyleItem>

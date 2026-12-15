@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1c9298d8-3a65-454a-a8f8-065c7c1a0125">
+  <name>Таймлист</name>
+  <synonym>
+    <key>ru</key>
+    <value>Таймлист</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>CommonModule.Таймлист</content>
+  <content>CommonModule.ТаймлистВызовСервера</content>
+  <content>CommonModule.ТаймлистКлиент</content>
+  <content>CommonModule.ТаймлистКлиентСервер</content>
+  <content>Role.РаспознаваниеТаймлист</content>
+  <content>ScheduledJob.ТаймлистОбработкаЗаданий</content>
+  <content>FunctionalOption.ИспользуетсяРаспознаваниеТаймлист</content>
+  <content>CommonForm.ТаймлистСпикеры</content>
+  <content>CommonPicture.ТаймлистЛоготип</content>
+  <content>Constant.ИспользуетсяРаспознаваниеТаймлист</content>
+  <content>Constant.ТаймлистАдресСервиса</content>
+  <content>Constant.УдалитьТаймлистДанныеАвторизации</content>
+  <content>Constant.ТаймлистСписокРасширенийФайлов</content>
+  <content>Constant.ТаймлистТокен</content>
+  <content>Enum.ТаймлистСтатусы</content>
+  <content>Enum.ТаймлистТипыЗаданий</content>
+  <content>InformationRegister.ТаймлистДанныеРаботыСервиса</content>
+  <content>InformationRegister.ТаймлистОшибкиРаботыССервисом</content>
+  <content>InformationRegister.ТаймлистФайлыВОбработке</content>
+  <content>CommonModule.ТаймлистПовтИсп</content>
+  <content>CommonModule.ТаймлистВызовСервераПовтИсп</content>
+  <content>CommonPicture.Таймлист48</content>
+  <content>Constant.ТаймлистЗащищенноеСоединение</content>
+  <content>Constant.ТаймлистПорт</content>
+  <content>CommonForm.ТаймлистРедактор</content>
+  <content>CommonForm.ТаймлистРазделениеСтрокиРасшифровки</content>
+  <content>CommonTemplate.ТаймлистАвтопротокол</content>
+  <content>CommonModule.ТаймлистВызовСервераЛокализация</content>
+  <content>CommonModule.ОбновлениеИнформационнойБазыТаймлист</content>
+  <content>CommonModule.ТаймлистКлиентПовтИсп</content>
+  <parentSubsystem>Subsystem.СервисыИскусственногоИнтеллекта</parentSubsystem>
+</mdclass:Subsystem>

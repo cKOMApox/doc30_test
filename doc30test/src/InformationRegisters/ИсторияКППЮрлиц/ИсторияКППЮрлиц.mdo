@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ccffd6a2-28b0-48ef-8dae-0271f820877b">
+  <producedTypes>
+    <selectionType typeId="f5ebe715-70f5-4a6d-8efa-bf992f143e23" valueTypeId="31b37b8b-8404-46fa-8ea4-ce709b354872"/>
+    <listType typeId="189dfc48-3a5b-4d2b-9bd6-0367b9932c15" valueTypeId="b25b1e1c-2524-4b5f-bac0-a4eccde33f06"/>
+    <managerType typeId="05eebfe7-2261-461a-ad38-759930950fb9" valueTypeId="5c065691-f71b-4832-97d3-70fe60f8a643"/>
+    <recordSetType typeId="14abfd5f-1dd2-4578-99eb-0f0d3035de6c" valueTypeId="f5b957ff-bab2-42fb-8236-ee57398193f3"/>
+    <recordKeyType typeId="9af7e9d5-83d3-49fe-b72f-6cd407f92551" valueTypeId="29ddccf8-d823-474d-b5aa-90239bd4835e"/>
+    <recordType typeId="a9a713ec-b7b2-4940-a404-7cf4d207bb38" valueTypeId="e23e150f-867a-4b2e-9135-ded17004db7a"/>
+    <recordManagerType typeId="f21c0466-78b8-48cf-ab8c-e138d1f6f623" valueTypeId="8b0f646e-53c6-4753-8237-c580fdcd9732"/>
+  </producedTypes>
+  <name>ИсторияКППЮрлиц</name>
+  <synonym>
+    <key>ru</key>
+    <value>История КПП юрлиц</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <informationRegisterPeriodicity>Day</informationRegisterPeriodicity>
+  <mainFilterOnPeriod>true</mainFilterOnPeriod>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Запись истории КПП юрлиц</value>
+  </recordPresentation>
+  <resources uuid="ced0646a-dede-4ded-95a3-b41b09708733">
+    <name>КПП</name>
+    <synonym>
+      <key>ru</key>
+      <value>КПП</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>9</length>
+      </stringQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Код причины постановки на учет</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+    <indexing>Index</indexing>
+  </resources>
+  <dimensions uuid="7838a53b-4dfd-455c-b414-985ab8fa4814">
+    <name>Юрлицо</name>
+    <synonym>
+      <key>ru</key>
+      <value>Юрлицо</value>
+    </synonym>
+    <type>
+      <types>DefinedType.Юрлицо</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c7243e49-d16e-4118-8b6e-647e791f3a89">
+  <producedTypes>
+    <refType typeId="6ca16d8b-6e54-47c2-b533-e6117ad1512c" valueTypeId="840bc362-ca5b-47ca-b263-7df64dc5d64d"/>
+    <listType typeId="dfd689ee-bfbb-4fae-a976-2facbb75bc9a" valueTypeId="565febb0-9047-4534-9399-c276695ea1da"/>
+    <managerType typeId="c18f3a1a-02b8-4b90-89f7-9218e50092ba" valueTypeId="08d88daa-4d7f-4642-a679-b489bdb2a63b"/>
+  </producedTypes>
+  <name>ТипыРасположенияИнформационнойБазы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы расположения информационной базы</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="276fc69f-dc7f-47f1-8819-17e851da799f">
+    <name>НаДанномКомпьютере</name>
+    <synonym>
+      <key>ru</key>
+      <value>На данном компьютере</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a3f325e5-adf6-429c-bfa2-8baa0c54a1a0">
+    <name>НаКомпьютереВЛокальнойСети</name>
+    <synonym>
+      <key>ru</key>
+      <value>На компьютере в локальной сети</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="2b542e35-c565-4731-8f85-33672e02f426">
+    <name>НаВебСервере</name>
+    <synonym>
+      <key>ru</key>
+      <value>На веб-сервере</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="889033ee-7b79-4142-9a54-39bfe163df69">
+    <name>НаСервере1СПредприятия</name>
+    <synonym>
+      <key>ru</key>
+      <value>На сервере 1С:Предприятия</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="df43de68-6686-49e5-9057-7fbc961b5306">
+  <name>ДокументооборотИспользоватьОграничениеПравДоступа</name>
+  <synonym>
+    <key>ru</key>
+    <value>Документооборот использовать ограничение прав доступа</value>
+  </synonym>
+  <location>Constant.ДокументооборотИспользоватьОграничениеПравДоступа</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.ДескрипторыДоступаРегистров</content>
+  <content>DataProcessor.УправлениеРасчетомПрав</content>
+  <content>Catalog.УдалитьОбластиДелегированияПрав</content>
+  <content>Catalog.УдалитьДелегированиеПрав</content>
+  <content>CommonForm.НастройкиПравПапок</content>
+  <content>CommonForm.НастройкиПравПапокПредупреждение</content>
+  <content>DataProcessor.ОбновлениеПравДоступа</content>
+  <content>DataProcessor.ЛокальныеАдминистраторы</content>
+  <content>Catalog.КоллекцииЗначенийДоступа</content>
+  <content>Catalog.УровниДоступа</content>
+  <content>InformationRegister.ДескрипторыДляОбъектов</content>
+  <content>InformationRegister.ПраваПоДескрипторамДоступаОбъектов</content>
+  <content>InformationRegister.ПраваПоДескрипторамДоступаРегистров</content>
+  <content>InformationRegister.РазрешенияДляЛокальныхАдминистраторов</content>
+  <content>InformationRegister.УдалитьРазрешенияДоступаОбщие</content>
+  <content>InformationRegister.УдалитьРазрешенияДоступаИсключительные</content>
+  <content>InformationRegister.РазрешенияДляРазрезовДоступа</content>
+  <content>CommonCommand.ЛокальныеАдминистраторы</content>
+  <content>Catalog.ШаблоныДокументов.Attribute.ЗапретитьАвтоматическоеРасширениеДоступа</content>
+  <content>Constant.ГрупповойРасчетПравДоступаРазмерПорции</content>
+  <content>Constant.КоличествоПотоковОчередиПрав</content>
+  <content>Constant.ПороговыйКоэффициентДляЗаписиПравПоштучно</content>
+</mdclass:FunctionalOption>

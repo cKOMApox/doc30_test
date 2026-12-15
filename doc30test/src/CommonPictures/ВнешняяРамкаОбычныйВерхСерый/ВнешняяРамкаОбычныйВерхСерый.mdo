@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2b1282e4-dc41-4265-b79f-78482e7b3979">
+  <name>ВнешняяРамкаОбычныйВерхСерый</name>
+  <synonym>
+    <key>ru</key>
+    <value>Внешняя рамка обычный верх серый</value>
+  </synonym>
+</mdclass:CommonPicture>

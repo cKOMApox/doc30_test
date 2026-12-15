@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d2a0426c-dde6-45e9-803c-3614c1c2fa39">
+  <name>НайтиАдресатов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Найти адресатов</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+</mdclass:CommonForm>

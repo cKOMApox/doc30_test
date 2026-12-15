@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d94e28f8-f530-4d03-a5b8-57190130ff35">
+  <producedTypes>
+    <containerType typeId="b6767955-0b5e-4f5d-a220-396f4f770da8" valueTypeId="8319db53-6c1c-4493-8661-0e6e6e205358"/>
+  </producedTypes>
+  <name>ПапкиОбъект</name>
+  <synonym>
+    <key>ru</key>
+    <value>Папки объект</value>
+  </synonym>
+  <type>
+    <types>CatalogObject.ПапкиДокументов</types>
+    <types>CatalogObject.ПапкиФайлов</types>
+    <types>CatalogObject.ПапкиФорума</types>
+    <types>CatalogObject.ПапкиПроектов</types>
+    <types>CatalogObject.ПапкиПисем</types>
+    <types>CatalogObject.ПапкиМероприятий</types>
+  </type>
+</mdclass:DefinedType>

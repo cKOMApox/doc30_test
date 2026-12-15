@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="795b70ea-dd53-4f39-8465-70e07a1931fd">
+  <producedTypes>
+    <selectionType typeId="ac0f2c30-e086-425b-a5b9-5eed606a46b4" valueTypeId="9e6cf9c2-b788-40d9-9c5d-1d791d336fb7"/>
+    <listType typeId="bbd500e4-c0ff-402b-a4af-cfae1493b1a6" valueTypeId="ca191ab5-87ef-48e6-aebd-a1bff2cba6c4"/>
+    <managerType typeId="5c6e26f7-9fcc-4665-adab-00aa15567852" valueTypeId="eb61fb6c-f405-4c12-b623-a06b714a2e9c"/>
+    <recordSetType typeId="8b09d4f1-abd2-4de6-817e-8f0392ec2df9" valueTypeId="28d6f90e-573d-4ba3-8b5b-c4b320de246d"/>
+    <recordKeyType typeId="7e5e2611-d2de-4b9e-8f4e-e209c5e10f2f" valueTypeId="d2842b32-5250-4865-b535-8b5c06419f19"/>
+    <recordType typeId="6f25acb7-1ed3-4b6f-a80c-1d0f2ccd7abf" valueTypeId="2e4ed9ae-d825-48a5-923b-ccc891785e34"/>
+    <recordManagerType typeId="0ae7fafb-bd8a-464d-b2fc-55ab8e843692" valueTypeId="08eb18f0-8c11-4e54-abeb-23d2f0387f92"/>
+  </producedTypes>
+  <name>ПоступившиеОбновленияЗадач</name>
+  <synonym>
+    <key>ru</key>
+    <value>Поступившие обновления задач</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Поступившее обновление задачи</value>
+  </recordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Поступившие обновления задач</value>
+  </listPresentation>
+  <dimensions uuid="fe22c98f-e38f-4cf6-8a69-e9f8d0e45861">
+    <name>ДействиеЗадачи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Действие задачи</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ДействиеЗадачи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="15d92a1d-7380-49e0-ba6c-b03bd81cc6fa">
+    <name>СобытиеОбновления</name>
+    <synonym>
+      <key>ru</key>
+      <value>Событие обновления</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СобытияОбновленияЗадач</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <commands uuid="8715031a-a47c-4622-8fcc-68b721b17898">
+    <name>ВосстановитьПоступившиеОбновленияЗадач</name>
+    <synonym>
+      <key>ru</key>
+      <value>Восстановить поступившие обновления задач</value>
+    </synonym>
+    <group>FormCommandBarImportant</group>
+    <commandParameterType>
+      <types>CatalogRef.Пользователи</types>
+    </commandParameterType>
+    <parameterUseMode>Multiple</parameterUseMode>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:InformationRegister>

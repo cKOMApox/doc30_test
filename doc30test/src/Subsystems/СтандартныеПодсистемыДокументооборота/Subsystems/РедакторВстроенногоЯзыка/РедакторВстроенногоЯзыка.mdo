@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fc2a0495-8739-435d-8c00-a9a043c83ff7">
+  <name>РедакторВстроенногоЯзыка</name>
+  <synonym>
+    <key>ru</key>
+    <value>Редактор встроенного языка</value>
+  </synonym>
+  <content>Constant.ИспользоватьРедакторВстроенногоЯзыка</content>
+  <content>FunctionalOption.ИспользоватьРедакторВстроенногоЯзыка</content>
+  <content>CommonTemplate.РедакторВстроенногоЯзыка</content>
+  <content>CommonModule.РедакторВстроенногоЯзыка</content>
+  <content>CommonModule.РедакторВстроенногоЯзыкаКлиент</content>
+  <content>CommonModule.РедакторВстроенногоЯзыкаВызовСервера</content>
+  <content>CommonForm.РаспаковкаРедактораВстроенногоЯзыка</content>
+  <content>CommonTemplate.РедакторВстроенногоЯзыкаГлобальныеМодули</content>
+  <content>CommonTemplate.РедакторВстроенногоЯзыкаОбщиеМодули</content>
+  <content>CommonTemplate.РедакторВстроенногоЯзыкаМодулиОбъектов</content>
+  <content>CommonTemplate.РедакторВстроенногоЯзыкаМодулиМенеджеров</content>
+  <content>CommonModule.РедакторВстроенногоЯзыкаПовтИсп</content>
+  <content>CommonTemplate.РедакторВстроенногоЯзыкаHTML</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

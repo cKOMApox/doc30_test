@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="55948d9c-3987-4c42-b235-0326381f0065">
+  <producedTypes>
+    <managerType typeId="93e64e99-5048-4f62-8a5f-44cb64512954" valueTypeId="d6919a15-9177-4a82-98f4-47f57e579349"/>
+    <valueManagerType typeId="701e26fb-9de5-4531-b61a-036b3d495b1a" valueTypeId="f45144da-4fac-433f-8738-da430bc20d75"/>
+    <valueKeyType typeId="23af99a2-e04e-497f-b023-769459caa58d" valueTypeId="61120e55-e2f1-4e58-9980-aeaf7b599d1f"/>
+  </producedTypes>
+  <name>ПоказыватьPdfСредствами1С</name>
+  <synonym>
+    <key>ru</key>
+    <value>Показывать pdf средствами 1С</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

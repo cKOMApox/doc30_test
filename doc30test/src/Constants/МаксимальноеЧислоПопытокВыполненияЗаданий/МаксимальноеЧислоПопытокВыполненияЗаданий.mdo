@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a3218e3a-e31d-4aa4-b963-8936e216fc5a">
+  <producedTypes>
+    <managerType typeId="48404152-d076-41e9-a3a9-e0c098732006" valueTypeId="15fd3ca8-a8a5-47b7-9393-0d8dcff67b31"/>
+    <valueManagerType typeId="636a6d35-edaa-42e6-b7e0-b5a4ba2434ff" valueTypeId="523730b2-4417-47d0-a896-24f136928d04"/>
+    <valueKeyType typeId="65dacf45-ff74-446c-bdd8-c9fe1f3bf1ca" valueTypeId="f9fbf918-7b5e-4fe0-8195-4fbab9210048"/>
+  </producedTypes>
+  <name>МаксимальноеЧислоПопытокВыполненияЗаданий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Максимальное число попыток выполнения заданий</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>10</precision>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1b1068dc-92d2-4a6a-a480-9d8e144a9cf7">
+  <name>АвтозаполнениеШаблоновФайловВызовСервераПовтИсп</name>
+  <synonym>
+    <key>ru</key>
+    <value>Автозаполнение шаблонов файлов вызов сервера повт исп</value>
+  </synonym>
+  <server>true</server>
+  <serverCall>true</serverCall>
+  <returnValuesReuse>DuringSession</returnValuesReuse>
+</mdclass:CommonModule>

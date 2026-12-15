@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="26462035-18cd-49fa-a1c7-e52bbd652be4">
+  <producedTypes>
+    <managerType typeId="3923151b-aa98-4b66-84ed-04c5f9eddcb9" valueTypeId="733fff1e-be14-4782-a7b7-051974b56cb1"/>
+    <valueManagerType typeId="80a98924-e6b4-46e4-bc6d-ec647df61c5d" valueTypeId="6eb1286b-60c5-42ed-91b2-8ec23336a947"/>
+    <valueKeyType typeId="c0d1969a-2f14-4845-a5d4-40ed0ab0a5b9" valueTypeId="cb372356-5a4a-4e60-a46e-7da09b1abe9f"/>
+  </producedTypes>
+  <name>ИспользоватьСервис1сShare</name>
+  <synonym>
+    <key>ru</key>
+    <value>1C:Share</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

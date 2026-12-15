@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4e0f7f87-1857-468a-8e81-aea11ca0a885">
+  <producedTypes>
+    <selectionType typeId="859e80ce-3256-433a-a843-f1a9815b458d" valueTypeId="979e2f4e-1ec0-4bde-96b3-0991174e046a"/>
+    <listType typeId="0604ab86-7785-4d3b-86be-499a5f663815" valueTypeId="2ee81a5e-84ae-403f-9430-16cf03245fef"/>
+    <managerType typeId="7082519b-23bb-4692-8047-54ccef39f6b7" valueTypeId="26b878de-0369-4998-8352-49677ddb8213"/>
+    <recordSetType typeId="5d3fe5cb-c953-48fa-97c4-f5ad8e7718ff" valueTypeId="4562d17b-1aae-4ded-89d3-113942d6d0ca"/>
+    <recordKeyType typeId="768f0864-d291-44ad-b4ad-5fcd9e5d375c" valueTypeId="5bbcefbc-698b-4fe4-b909-2b2219e916f8"/>
+    <recordType typeId="07ad1f2d-6468-4a43-99da-46ac940d614b" valueTypeId="f96c08fa-effe-4f48-86ca-0e6f97df8f87"/>
+    <recordManagerType typeId="4cddbd04-c2ce-471e-87d9-3f6b18ac404f" valueTypeId="411aee29-b445-432f-90dd-c8f13357a69c"/>
+  </producedTypes>
+  <name>РолиФайловДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Роли файлов документов</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <dimensions uuid="8c2dece7-3fa6-43c9-a7f0-0fe3df0e62a9">
+    <name>Файл</name>
+    <synonym>
+      <key>ru</key>
+      <value>Файл</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Файлы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="910a2434-23b5-4291-b50c-99b9f6f585f4">
+    <name>Роль</name>
+    <synonym>
+      <key>ru</key>
+      <value>Роль</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.РолиФайлов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

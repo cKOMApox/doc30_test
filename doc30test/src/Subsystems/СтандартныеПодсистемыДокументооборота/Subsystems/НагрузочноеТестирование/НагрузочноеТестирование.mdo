@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="85ddf435-d8b1-42e5-bd7c-5797eeecac71">
+  <name>НагрузочноеТестирование</name>
+  <synonym>
+    <key>ru</key>
+    <value>Нагрузочное тестирование</value>
+  </synonym>
+  <content>CommonModule.НагрузочноеТестированиеДействияКлиент</content>
+  <content>CommonModule.НагрузочноеТестированиеКлиент</content>
+  <content>CommonModule.НагрузочноеТестированиеГлобальный</content>
+  <content>CommonModule.НагрузочноеТестирование</content>
+  <content>CommonModule.НагрузочноеТестированиеСценарииВызовСервера</content>
+  <content>CommonModule.НагрузочноеТестированиеСценарииСтандартные</content>
+  <content>Report.ЗамерыПроизводительности</content>
+  <content>SessionParameter.ЭтоНагрузочноеТестирование</content>
+  <content>CommonModule.НагрузочноеТестированиеВызовСервера</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

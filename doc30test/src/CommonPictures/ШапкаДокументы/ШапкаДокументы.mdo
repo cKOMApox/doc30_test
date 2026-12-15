@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="aecd5bca-8f9d-4fc9-8978-c35769cae123">
+  <name>ШапкаДокументы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Шапка документы</value>
+  </synonym>
+</mdclass:CommonPicture>

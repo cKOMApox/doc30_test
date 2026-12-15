@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7b6322bf-ec5f-4c31-bf9d-c68259570190">
+  <name>НастройкаОтложенногоНачалаВыполнения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройка отложенного начала выполнения</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+</mdclass:CommonForm>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7aaa2688-f006-4776-905f-bc3b737bc663">
+  <producedTypes>
+    <managerType typeId="565585b7-2b6a-4ad6-8843-4a0b0a87f54e" valueTypeId="796816b6-bb8d-4f47-b1f3-24f2abde7061"/>
+    <valueManagerType typeId="c0f9dc47-9a52-434c-a52a-f31ebd8f7375" valueTypeId="829e3355-02c7-4cbb-b035-d8ac9ade6435"/>
+    <valueKeyType typeId="de290ae2-1b07-4fc4-8d69-3e25a6748c8b" valueTypeId="0a5c9254-fe91-439d-89b8-2841f7a37fc4"/>
+  </producedTypes>
+  <name>ИмяБотаTelegram</name>
+  <synonym>
+    <key>ru</key>
+    <value>Имя бота telegram</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>150</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

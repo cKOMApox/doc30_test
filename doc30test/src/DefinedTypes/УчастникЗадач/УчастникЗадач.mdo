@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="857e2956-bc33-42bc-a968-426b87dbea08">
+  <producedTypes>
+    <containerType typeId="835684d5-a1a0-4400-bfc5-20eac04637f9" valueTypeId="48d10896-2c35-4bd3-baeb-14de37307dea"/>
+  </producedTypes>
+  <name>УчастникЗадач</name>
+  <synonym>
+    <key>ru</key>
+    <value>Участник задач</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.Сотрудники</types>
+    <types>CatalogRef.ПолныеРоли</types>
+  </type>
+</mdclass:DefinedType>

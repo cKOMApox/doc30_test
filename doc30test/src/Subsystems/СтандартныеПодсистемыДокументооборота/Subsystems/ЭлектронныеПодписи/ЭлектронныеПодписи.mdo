@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8ad48dcb-24e5-4d04-b9b5-401df4ba5ede">
+  <name>ЭлектронныеПодписи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Электронные подписи</value>
+  </synonym>
+  <content>InformationRegister.ЭлектронныеПодписи</content>
+  <content>FunctionalOption.ИспользоватьЭлектронныеПодписи</content>
+  <content>Catalog.ПрофилиГруппДоступа</content>
+  <content>Catalog.УдалитьСертификатыЭП</content>
+  <content>CommonModule.РаботаСЭПВызовСервера</content>
+  <content>CommonModule.РаботаСЭП</content>
+  <content>CommonModule.РаботаСЭПКлиент</content>
+  <content>CommonModule.РаботаСЭПКлиентСервер</content>
+  <content>CommonModule.РаботаСЭППереопределяемый</content>
+  <content>Constant.РазрешитьГрупповоеВыполнениеЗадачСЭП</content>
+  <content>FunctionalOption.РазрешитьГрупповоеВыполнениеЗадачСЭП</content>
+  <content>Constant.АвтовизуализацияЭП</content>
+  <content>InformationRegister.ДоверенностиЭлектронныхПодписей</content>
+  <content>Enum.СтраницаВставкиКартинки</content>
+  <content>CommonModule.МашиночитаемыеДоверенностиДокументооборот</content>
+  <content>CommonModule.РаботаСМЧДДокументооборот</content>
+  <content>CommonModule.ЭлектроннаяПодписьДокументооборотСобытияКлиент</content>
+  <content>CommonModule.ЭлектроннаяПодписьДокументооборотСобытия</content>
+  <content>CommonModule.ЭлектроннаяПодписьДокументооборотКлиентСервер</content>
+  <content>CommonModule.ЭлектроннаяПодписьДокументооборотКлиент</content>
+  <content>CommonModule.ЭлектроннаяПодписьДокументооборотВызовСервера</content>
+  <content>CommonModule.ЭлектроннаяПодписьДокументооборот</content>
+  <content>CommonModule.РаботаСЭПЛокализация</content>
+  <content>Role.ДобавлениеИзменениеЭлектронныхПодписейИШифрование</content>
+  <content>Role.УдалитьВыполнениеОбменаЭД</content>
+  <content>Role.УдалитьНастройкаПараметровЭД</content>
+  <content>Role.УдалитьЧтениеЭД</content>
+  <content>Role.УсовершенствованиеЭлектронныхПодписей</content>
+  <content>FunctionalOption.АвтовизуализацияЭП</content>
+  <content>FunctionalOption.ИспользоватьОзнакомлениеСУЭП</content>
+  <content>FunctionalOption.ИспользоватьВизыСогласования</content>
+  <content>FunctionalOption.ИспользоватьРезолюцииВДокументах</content>
+  <content>CommonModule.РаботаСЭПКлиентЛокализация</content>
+  <content>CommonPicture.ПодписанЭП24</content>
+  <content>CommonPicture.ПодписанЭПВерна24</content>
+  <content>CommonPicture.ПодписанЭПНеактивна24</content>
+  <content>CommonPicture.ПодписанЭПНеВерна24</content>
+  <content>CommonPicture.ПодписанЭПСерая</content>
+  <content>CommonPicture.СтатусыПроверкиЭП24</content>
+  <content>Enum.СтатусПроверкиЭП</content>
+  <content>CommonPicture.СтатусПроверкиЭП</content>
+  <content>CommonPicture.СтатусПроверкиЭПДляСписка</content>
+  <content>StyleItem.ФонПодписьНеверна</content>
+  <content>StyleItem.ФонПодписьВерна</content>
+  <content>CommonPicture.СправкаВнимание</content>
+  <content>CommonModule.ЗаявлениеНаСертификатДокументооборот</content>
+  <content>CommonModule.ЗаявлениеНаСертификатДокументооборотЛокализация</content>
+  <content>FunctionalOption.ИспользоватьЭлектронныеПодписиДО</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

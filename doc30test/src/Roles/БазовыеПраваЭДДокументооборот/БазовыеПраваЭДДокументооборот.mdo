@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7c99c8ad-f4fa-437c-b36d-3b39f917c697">
+  <name>БазовыеПраваЭДДокументооборот</name>
+  <synonym>
+    <key>ru</key>
+    <value>Базовые права по электронным документам (Документооборот)</value>
+  </synonym>
+  <comment>Это базовые права БЭД, которые должны быть у пользователя. Версия для подсистемы прав Документооборота.</comment>
+</mdclass:Role>

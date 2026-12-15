@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1f8fd40a-f6fa-404b-9c3d-8c7a2d54504c">
+  <name>Задачи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Задачи</value>
+  </synonym>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.ВидыДействийЗадач</content>
+  <content>Catalog.ВидыЗадач</content>
+  <content>Catalog.ВидыУчастниковЗадач</content>
+  <content>Catalog.ГруппировкиЗадач</content>
+  <content>Catalog.НаборыСостоянийЗадач</content>
+  <content>Catalog.РезультатыДействийЗадач</content>
+  <content>Catalog.РезультатыЗадач</content>
+  <content>Catalog.СостоянияЗадач</content>
+  <content>Catalog.СостоянияУчастниковЗадач</content>
+  <content>Document.ДействиеЗадачи</content>
+  <content>Document.Задача</content>
+  <content>Catalog.ПриоритетыЗадач</content>
+  <content>InformationRegister.ВсеИсполнителиДействийЗадач</content>
+  <parentSubsystem>Subsystem.НастройкаИАдминистрирование</parentSubsystem>
+</mdclass:Subsystem>

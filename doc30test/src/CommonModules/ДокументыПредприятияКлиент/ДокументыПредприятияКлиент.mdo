@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f34a7eeb-286a-47fb-93e8-eee6ffb8c863">
+  <name>ДокументыПредприятияКлиент</name>
+  <synonym>
+    <key>ru</key>
+    <value>Документы предприятия клиент</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

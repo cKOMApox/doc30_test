@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c1b7f376-8323-44c7-99ad-62e851ccdff1">
+  <producedTypes>
+    <selectionType typeId="febd9149-ce54-4f69-8c57-bea69f696bde" valueTypeId="2047a8ed-7d73-4a5e-9bd1-0517310b7dc5"/>
+    <listType typeId="9e73180c-8b0b-4dc6-a722-82bd2941d66b" valueTypeId="4884b04e-815a-4aef-aba1-8f6d582138e1"/>
+    <managerType typeId="d28f2e96-3c6b-44d0-95e4-d164601336bc" valueTypeId="b0207d6c-d696-415b-9572-92fb9c043eaf"/>
+    <recordSetType typeId="6f81a761-52bf-41eb-be1d-dc7e862de642" valueTypeId="5daabcc0-9718-4ed8-8f97-c5e65314539b"/>
+    <recordKeyType typeId="52cc2094-6c76-42e3-9ebe-cbd9caf58be8" valueTypeId="354fc676-6b0b-432d-bdac-526f36816c76"/>
+    <recordType typeId="041fd144-046e-48ec-98e9-f4089356f1e2" valueTypeId="d50fbf93-7d6e-403b-82f3-d2167ae6d47c"/>
+    <recordManagerType typeId="b0e1c21e-d05e-4258-b98a-c28ed0e31f4a" valueTypeId="30d0231f-f978-40c0-9c4d-2b5fd0b1c024"/>
+  </producedTypes>
+  <name>ДанныеИнтегрированныхСистем</name>
+  <synonym>
+    <key>ru</key>
+    <value>Данные интегрированных систем</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="686b8943-6e80-4dd0-98ed-68ea83d22478">
+    <name>ИмяПользователя</name>
+    <synonym>
+      <key>ru</key>
+      <value>Имя пользователя</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1024</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="68f4d941-ceab-431f-862c-2a5feeb800d2">
+    <name>Пароль</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пароль</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1024</length>
+      </stringQualifiers>
+    </type>
+    <passwordMode>true</passwordMode>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <dimensions uuid="6f412337-e237-4b88-b509-f9434e9e3979">
+    <name>УзелИнтегрированнойСистемы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Узел интегрированной системы</value>
+    </synonym>
+    <type>
+      <types>ExchangePlanRef.ИнтегрированныеСистемы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

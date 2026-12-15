@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b5660648-f77f-4626-b7a8-a043d7b36c0c">
+  <name>ПротоколированиеРаботыСотрудниковВызовСервера</name>
+  <synonym>
+    <key>ru</key>
+    <value>Протоколирование работы сотрудников вызов сервера</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+  <serverCall>true</serverCall>
+</mdclass:CommonModule>

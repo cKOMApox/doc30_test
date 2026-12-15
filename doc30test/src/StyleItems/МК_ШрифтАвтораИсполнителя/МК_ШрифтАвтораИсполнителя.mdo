@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:StyleItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ed2ce90f-82f5-4286-9f74-ee606dbeedc9">
+  <name>МК_ШрифтАвтораИсполнителя</name>
+  <synonym>
+    <key>ru</key>
+    <value>Моб. клиент шрифт автора исполнителя</value>
+  </synonym>
+  <type>Font</type>
+  <value xsi:type="core:FontValue">
+    <value xsi:type="core:FontRef">
+      <font>Style.SmallTextFont</font>
+    </value>
+  </value>
+</mdclass:StyleItem>

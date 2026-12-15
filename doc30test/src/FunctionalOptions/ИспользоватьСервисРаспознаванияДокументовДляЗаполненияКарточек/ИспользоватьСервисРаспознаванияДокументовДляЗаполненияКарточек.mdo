@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="32fa218c-fd7d-40e6-8474-4f82c802212b">
+  <name>ИспользоватьСервисРаспознаванияДокументовДляЗаполненияКарточек</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать сервис распознавания документов для заполнения карточек</value>
+  </synonym>
+  <location>Constant.ИспользоватьСервисРаспознаванияДокументовДляЗаполненияКарточек</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>CommonCommand.ИмпортФайлов</content>
+  <content>InformationRegister.ВерификацияРеквизитовРаспознанныхДокументов</content>
+  <content>InformationRegister.ВерификацияРеквизитовТЧРаспознанныхДокументов</content>
+  <content>InformationRegister.РезультатыРаспознаванияДокументов</content>
+  <content>InformationRegister.СоответствиеВидовРаспознаваемыхДокументов</content>
+  <content>InformationRegister.СостоянияРаспознаваемыхДокументов</content>
+  <content>InformationRegister.ФайлыДокументовНаРаспознавании</content>
+  <content>InformationRegister.СписокВыбораТабличныхЧастейРаспознаваниеДокументов</content>
+  <content>InformationRegister.СписокВыбораРеквизитовРаспознаваниеДокументов</content>
+  <content>InformationRegister.РаспознанныеДанные</content>
+  <content>InformationRegister.РаспознанныеДанныеТаблиц</content>
+  <content>CommonForm.СообщениеПриОтправкеДокументаНаРаспознавание</content>
+</mdclass:FunctionalOption>

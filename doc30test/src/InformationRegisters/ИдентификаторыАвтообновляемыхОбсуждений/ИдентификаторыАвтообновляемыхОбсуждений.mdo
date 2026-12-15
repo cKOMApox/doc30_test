@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ddf7e786-489b-4352-ac99-e6dbf94fa9e8">
+  <producedTypes>
+    <selectionType typeId="ca0aecb7-9cdf-43a7-be06-4222ca1cfe24" valueTypeId="c2d055a0-4ae1-4c1a-91b6-cc66650cac38"/>
+    <listType typeId="f97fda68-c510-483f-b01b-d344acfe155c" valueTypeId="32999957-9763-44d9-9f46-6562ff0f24e4"/>
+    <managerType typeId="7b53e218-9b65-4041-a17b-3dd64e1d9549" valueTypeId="5dfbb6ff-e520-479b-82a8-e8320f833341"/>
+    <recordSetType typeId="3e6d99ee-9d12-4133-8546-c077a79503f1" valueTypeId="bc19cfff-fd98-4aa9-a45d-935401461692"/>
+    <recordKeyType typeId="8301f349-9654-414b-9a88-02ad27bece41" valueTypeId="f1fbccf7-a2eb-4645-9b38-ec759a52efde"/>
+    <recordType typeId="942c279c-323f-49bf-b354-4b14af5aeae9" valueTypeId="2e19cda8-4a1a-45b5-841c-1d1508e069b3"/>
+    <recordManagerType typeId="08cd899c-afd0-4e49-835b-c17577117e42" valueTypeId="353cc0a0-5dd8-4129-8607-e3189d4e0bf7"/>
+  </producedTypes>
+  <name>ИдентификаторыАвтообновляемыхОбсуждений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Идентификаторы автообновляемых обсуждений</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="3590690c-de57-4497-be4d-8630b2c008bd">
+    <name>ИдентификаторОбсуждения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор обсуждения</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>36</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="edbb37e2-10a6-482f-89cd-de191961df3c">
+    <name>КонтейнерСотрудников</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контейнер сотрудников</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Проекты</types>
+      <types>CatalogRef.СтруктураПредприятия</types>
+      <types>CatalogRef.РабочиеГруппы</types>
+      <types>CatalogRef.Мероприятия</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="cd3da4b6-18ac-4e04-94b2-628a3df5fd45">
+    <name>СНижестоящими</name>
+    <synonym>
+      <key>ru</key>
+      <value>С нижестоящими</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

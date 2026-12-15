@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="49f73979-945f-4b6f-933e-2e21eab95bc6">
+  <producedTypes>
+    <objectType typeId="69bdcdfb-68f6-4627-a0ed-9469379d0b2f" valueTypeId="c32bdef5-c994-42ba-8f13-53fd384577ea"/>
+    <refType typeId="67bb4922-6b6c-4dc4-a9f1-d2a48b5e55ec" valueTypeId="04a0228f-9b5f-4e7a-8083-e390612f264a"/>
+    <selectionType typeId="f59338da-f0b5-440f-bc33-888798ce9155" valueTypeId="40935573-b8f6-4dfd-9ec3-8745abe31cf9"/>
+    <listType typeId="52983649-0235-42c2-baa4-cd139e57fb8e" valueTypeId="12043e6d-4b37-418a-b227-e7fff4b26e8a"/>
+    <managerType typeId="5576cf40-14ad-4348-9277-b7bd2772b1ea" valueTypeId="0e30c2c4-6507-41c2-a408-71f75f6070b3"/>
+  </producedTypes>
+  <name>Реестры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Реестры</value>
+  </synonym>
+  <inputByString>Catalog.Реестры.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>PredefinedDataName</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Predefined</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>IsFolder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Owner</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Parent</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Description</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Code</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Реестр</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Реестры</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.Реестры.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.Реестры.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="366f985f-3282-4b89-848a-d528699e2918">
+    <name>ДанныеРеестра</name>
+    <synonym>
+      <key>ru</key>
+      <value>Данные реестра</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ДанныеРеестров</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:ReferenceValue">
+      <value>Enum.ДанныеРеестров.EnumValue.ДокументыПредприятия</value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="daba5486-6e35-4223-bb5c-42eca1974150">
+    <name>Источник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Источник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВидыМероприятий</types>
+      <types>CatalogRef.ВидыДокументов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="4b2791b0-cebc-4221-bffb-faa0b9beb58a">
+    <name>КомандаОткрыть</name>
+    <synonym>
+      <key>ru</key>
+      <value>Команда открыть</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.КомандыВиджетов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="dbbb7eda-f5ca-4ce8-81f4-b18d16fbc465">
+    <name>КомандаСоздать</name>
+    <synonym>
+      <key>ru</key>
+      <value>Команда создать</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.КомандыВиджетов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="45af5250-88d3-4421-a98d-8c27cbe06f0d">
+    <producedTypes>
+      <objectType typeId="16397bc6-3d4b-419e-add7-df9430a3c52a" valueTypeId="8a54f476-2337-4c38-b179-7fb1a5875ea0"/>
+      <rowType typeId="9d5b60e2-7cbb-449c-a106-42be38f4e3f4" valueTypeId="d3eac775-5f8c-4c6b-a278-9e92aea98eb0"/>
+    </producedTypes>
+    <name>ВидыЭлементовРеестра</name>
+    <synonym>
+      <key>ru</key>
+      <value>Виды элементов реестра</value>
+    </synonym>
+    <fillChecking>ShowError</fillChecking>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="c0a530c0-d404-40a4-a6dc-d646c79e1773">
+      <name>ВидЭлементовРеестра</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вид элементов реестра</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ВидыМероприятий</types>
+        <types>CatalogRef.ВидыДокументов</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <indexing>Index</indexing>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="9b8aad8a-32e5-43a2-bc07-4e4c6df6acf2">
+    <producedTypes>
+      <objectType typeId="11b26620-12b5-42da-a41f-6277051672a1" valueTypeId="f08f20d6-af98-4ed0-b508-c955df700ea1"/>
+      <rowType typeId="75328ce0-ba96-45cc-8b10-d1c240bc88c4" valueTypeId="3f4dca7d-3633-486e-b730-e76aada1895b"/>
+    </producedTypes>
+    <name>Доступ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Доступ</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="f13ec70d-8738-43b6-b9ad-13303ca3611d">
+      <name>Контейнер</name>
+      <synonym>
+        <key>ru</key>
+        <value>Контейнер</value>
+      </synonym>
+      <type>
+        <types>DefinedType.КонтейнерыСотрудников</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <indexing>Index</indexing>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <forms uuid="8a419010-3dd4-474d-8b3a-ccd563208c6d">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="08f852b8-d6b4-4eaa-b218-54c342d58069">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <commands uuid="81ea2788-4d6c-4441-8a51-8ad2ae6af017">
+    <name>НастройкиРеестров</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки реестров</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <representation>Auto</representation>
+  </commands>
+  <commands uuid="e11cae39-77a7-4791-af83-1688e4b1d077">
+    <name>ОткрытьСписокРеестра</name>
+    <synonym>
+      <key>ru</key>
+      <value>Открыть список реестра</value>
+    </synonym>
+    <group>FormCommandBarImportant</group>
+    <commandParameterType>
+      <types>CatalogRef.Реестры</types>
+    </commandParameterType>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:Catalog>

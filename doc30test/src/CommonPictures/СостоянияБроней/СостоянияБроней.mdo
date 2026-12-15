@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="83de47e7-e21f-40cc-bfd0-b16641daa4ad">
+  <name>СостоянияБроней</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояния броней</value>
+  </synonym>
+</mdclass:CommonPicture>

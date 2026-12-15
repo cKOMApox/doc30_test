@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c4acb8e3-0860-4292-b696-5f3e1ade29cb">
+  <producedTypes>
+    <selectionType typeId="2471d753-215e-4473-8fe6-92fab7673dbf" valueTypeId="726ed1d4-4de8-4cbd-989c-b01076ed590f"/>
+    <listType typeId="5dc07af1-4bd2-4f17-9d71-5d73bbbc4a6f" valueTypeId="dff4831b-4c79-45c4-a76f-9fea97b18462"/>
+    <managerType typeId="7abfe4b0-c70c-4e1e-b381-a8929a9b9a28" valueTypeId="6e20972f-b2d5-486a-80bc-6a8a4789e960"/>
+    <recordSetType typeId="33387a04-45e4-4c6a-b4e9-141975386117" valueTypeId="1e57a930-6e4f-4ecb-99b5-26701e27b268"/>
+    <recordKeyType typeId="3c0aee25-6b54-44fc-a2dc-fdfe69c90fed" valueTypeId="e63b6d89-cefd-46e2-8cfe-3e7dd944b8fe"/>
+    <recordType typeId="274d2679-6092-4427-8f0a-bc1ced1087b5" valueTypeId="703b50fe-29b2-49c8-b013-20943ec64ba0"/>
+    <recordManagerType typeId="543bf280-8e09-48ae-b81f-ba56ea38682f" valueTypeId="376c6b3f-d502-4abd-a59d-1a26d8f7df9b"/>
+  </producedTypes>
+  <name>КоличествоПисемВПапкахИтоги</name>
+  <synonym>
+    <key>ru</key>
+    <value>Количество писем в папках. Итоги</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="cc132c58-a802-4a44-9b26-0fb29ad42009">
+    <name>Всего</name>
+    <synonym>
+      <key>ru</key>
+      <value>Всего</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>9</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="67aa8fd0-bd20-40a9-85b8-abc3b6c7414e">
+    <name>Прочтенных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Прочтенных</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>9</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="59f27d87-abd9-422a-acce-6a81a3f142c4">
+    <name>Папка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Папка</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ПапкиПисем</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="c081e757-58d0-4b8d-889e-568146346e2d">
+    <name>Пользователь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пользователь</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="8f3b3c65-8e40-4695-8d11-c4f8a5d4c251">
+    <name>Идентификатор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор</value>
+    </synonym>
+    <type>
+      <types>UUID</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <templates uuid="8294e915-349b-410a-be89-dd17fef2a4da">
+    <name>Сверка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сверка</value>
+    </synonym>
+  </templates>
+</mdclass:InformationRegister>

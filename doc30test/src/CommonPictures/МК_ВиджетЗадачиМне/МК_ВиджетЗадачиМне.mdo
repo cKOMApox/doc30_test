@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="06592ed0-4c05-43a7-bba8-7acf75d430c9">
+  <name>МК_ВиджетЗадачиМне</name>
+  <synonym>
+    <key>ru</key>
+    <value>М к виджет задачи мне</value>
+  </synonym>
+</mdclass:CommonPicture>

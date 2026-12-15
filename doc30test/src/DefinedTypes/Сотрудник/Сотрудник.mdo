@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cbcb2adf-942e-4662-b994-9fdcec9a59b6">
+  <producedTypes>
+    <containerType typeId="746197ca-db20-44ad-bd76-3dd171a5da5c" valueTypeId="82a0cfcb-efc6-43c3-8b5e-4a62263c1798"/>
+  </producedTypes>
+  <name>Сотрудник</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сотрудник</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.Сотрудники</types>
+  </type>
+</mdclass:DefinedType>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a66e0912-780f-4133-8f36-85af878787f5">
+  <name>АктуализацияДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Актуализация данных</value>
+  </synonym>
+  <content>Constant.ИспользоватьАктуализациюДанных</content>
+  <content>FunctionalOption.ИспользоватьАктуализациюДанных</content>
+  <content>Constant.ПередаватьРуководителямЗадачиНедействительныхПодчиненных</content>
+  <content>ScheduledJob.АктуализацияДанных</content>
+  <content>InformationRegister.ПротоколАктуализацииДанных</content>
+  <content>Enum.ПравилаАктуализации</content>
+  <content>CommonModule.АктуализацияДанных</content>
+  <content>DefinedType.АктуализируемыйОбъект</content>
+  <content>InformationRegister.ИсполнителиВместоНедействительных</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ef5a6f31-8bcd-4eba-9ed8-368d5f2cc66c">
+  <producedTypes>
+    <objectType typeId="fae807c3-78be-4000-8ac2-f70a45c8aab0" valueTypeId="9930b216-8afb-4e68-92b5-4813895e6b69"/>
+    <managerType typeId="745017ae-9573-4577-ac11-89718bb10347" valueTypeId="c7b4be4f-4f35-4b0a-8e17-87a892ccfac2"/>
+  </producedTypes>
+  <name>ПечатьЛистаСогласования</name>
+  <synonym>
+    <key>ru</key>
+    <value>Печать листа согласования</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <templates uuid="16a7093c-8254-416f-8d60-ceadeb405ac2">
+    <name>ПФ_MXL_ЛистСогласования</name>
+    <synonym>
+      <key>ru</key>
+      <value>П ф MXL лист согласования</value>
+    </synonym>
+  </templates>
+</mdclass:DataProcessor>

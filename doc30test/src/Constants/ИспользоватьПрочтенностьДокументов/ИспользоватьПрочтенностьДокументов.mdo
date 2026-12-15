@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8ee9f349-eb0c-4025-b833-a0a6def04f44">
+  <producedTypes>
+    <managerType typeId="43788a5e-d291-4185-b7bd-1410a72598cf" valueTypeId="3b7b2d85-3579-4c0d-99e4-9092bec6851f"/>
+    <valueManagerType typeId="0fea53c1-fb01-4413-a911-08cdcb04e433" valueTypeId="a0173f7d-f5bd-42e3-a481-91b8b36ca047"/>
+    <valueKeyType typeId="4052d67b-9508-4fc2-9d2b-1ed03cd90b77" valueTypeId="82a7a745-0add-4159-8b27-49c60bdb6735"/>
+  </producedTypes>
+  <name>ИспользоватьПрочтенностьДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать прочтенность документов</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>
